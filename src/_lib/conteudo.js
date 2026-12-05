@@ -49,6 +49,18 @@ const linkify = (t) => md.renderInline(String(t || ""));
 // Tipos de conteúdo e o valor usado no filtro e no endereço (conteudos.html#artigos).
 const TIPOS = { "Artigo": "artigos", "Na imprensa": "artigos", "Comentário": "artigos", "Opinião": "opiniao" };
 
+// Temas fixos de Conteúdos (filtro por tema). A ordem é a dos botões.
+export const TEMAS = ["Societário", "Contratos e arbitragem", "Propriedade intelectual", "Recuperação judicial e falência", "Tributário", "Startups e investimentos", "Trabalhista", "Execução e processo", "Gestão jurídica"];
+const slugTema = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const listaTemas = (x) => (Array.isArray(x.temas) ? x.temas : x.tema ? [x.tema] : []).map((t) => String(t).trim()).filter(Boolean);
+// "Tributário e societário"; com três ou mais, vírgulas.
+const textoTemas = (l) => {
+  if (!l.length) return "";
+  const r = l.map((t, i) => (i ? t.charAt(0).toLowerCase() + t.slice(1) : t));
+  if (r.length === 2 && !r[0].includes(" e ") && !r[1].includes(" e ")) return `${r[0]} e ${r[1]}`;
+  return r.join(", ");
+};
+
 export default function carregar() {
   const equipe = ler("equipe").sort((a, b) => (a.ordem || 99) - (b.ordem || 99)).map((p) => ({
     slug: p.slug, name: p.nome, assinatura: p.nome_assinatura || p.nome, initials: iniciais(p.nome),
@@ -73,12 +85,13 @@ export default function carregar() {
       const ext = String(a.link_externo || "").trim();
       const palavras = String(a.corpo || "").split(/\s+/).filter(Boolean).length;
       const min = Math.max(1, Math.round(palavras / 210));
-      const detalhe = a.tema || a.veiculo || "";
+      const temas = listaTemas(a);
+      const detalhe = [textoTemas(temas), !ext && a.veiculo ? a.veiculo : ""].filter(Boolean).join(" · ");
       const corpoHtml = ext ? "" : notasNoTexto(md.render(String(a.corpo || "")));
       return {
         slug: a.slug, title: a.titulo, summary: a.resumo || "", lede: a.linha_fina || "",
         kicker: [tipo, detalhe].filter(Boolean).join(" · "),
-        tipoFiltro: TIPOS[tipo],
+        tipoFiltro: TIPOS[tipo], temas, temasSlug: temas.map(slugTema).join(" "),
         iso: isoDe(a.data).slice(0, 10), dateLong: dataLonga(a.data), date: imprensa ? a.veiculo : dataLonga(a.data),
         author: p.assinatura || "Empresarial Direito", authorPhoto: p.photo || "/assets/img/logo-color.png", authorBio: p.bio || "",
         ext: !!ext, int: !ext, href: ext || `/artigos/${a.slug}.html`, source: a.veiculo || "",
@@ -97,22 +110,27 @@ export default function carregar() {
       const p = pessoa(j.autor || "flavio-juanes") || {};
       const tribunal = j.tribunal === "Outro" ? (j.tribunal_outro || "Outro tribunal") : (TRIB[j.tribunal] || j.tribunal || "");
       const palavras = String(j.corpo || "").split(/\s+/).filter(Boolean).length;
+      const temas = listaTemas(j);
       return {
         juris: true, slug: j.slug, title: j.titulo, summary: j.resumo || "", lede: "",
         kicker: ["Jurisprudência comentada", tribunal].filter(Boolean).join(" · "),
-        tipoFiltro: "jurisprudencia",
+        tipoFiltro: "jurisprudencia", temas, temasSlug: temas.map(slugTema).join(" "),
         iso: isoDe(j.data).slice(0, 10), dateLong: dataLonga(j.data), date: dataLonga(j.data),
         author: p.assinatura || "Empresarial Direito", authorPhoto: p.photo || "/assets/img/logo-color.png", authorBio: p.bio || "",
         ext: false, int: true, href: `/jurisprudencia/${j.slug}.html`, source: "",
         go: "Ler o comentário",
         meta: `${dataLonga(j.data)} · ${Math.max(1, Math.round(palavras / 210))} min de leitura`,
         tribunal, orgao: j.orgao || "", processo: j.processo || "", relator: j.relator || "",
-        julgamento: j.data_julgamento ? dataLonga(j.data_julgamento) : "", tema: j.tema || "",
+        julgamento: j.data_julgamento ? dataLonga(j.data_julgamento) : "", tema: textoTemas(temas),
         ementa: String(j.ementa || "").trim(), link: j.link_inteiro_teor || "",
         html: md.render(String(j.corpo || "")),
       };
     });
   const conteudos = [...artigos, ...jurisprudencia].sort((a, b) => b.iso.localeCompare(a.iso));
+  // Temas usados em pelo menos um conteúdo, na ordem da lista fixa (os fora da lista vão para o fim).
+  const usados = new Set(conteudos.flatMap((c) => c.temas));
+  const temasConteudos = [...TEMAS.filter((t) => usados.has(t)), ...[...usados].filter((t) => !TEMAS.includes(t)).sort()]
+    .map((t) => ({ nome: t, slug: slugTema(t) }));
 
   const temaSlug = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   const noticias = ler("noticias").filter((n) => !n.rascunho)
@@ -145,5 +163,5 @@ export default function carregar() {
       };
     });
 
-  return { equipe, cursos, areasCursos, artigos: conteudos, artigosHome: conteudos, artigosInternos: artigos.filter((a) => a.int), jurisprudencia, noticias, temasNoticias, treinamentos };
+  return { equipe, cursos, areasCursos, artigos: conteudos, artigosHome: conteudos, artigosInternos: artigos.filter((a) => a.int), jurisprudencia, temasConteudos, noticias, temasNoticias, treinamentos };
 }

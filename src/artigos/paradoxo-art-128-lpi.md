@@ -3,7 +3,8 @@ titulo: "O paradoxo do art. 128 da LPI: quando a prudência vira obstáculo ao r
 data: "2026-10-29"
 autor: "patrick-battaiola"
 tipo: "Artigo"
-tema: "Propriedade intelectual"
+temas:
+  - "Propriedade intelectual"
 veiculo: ""
 link_externo: ""
 resumo: "A exigência de comprovação de atividade no exame de marcas inverte a lógica declaratória do art. 128, §1.º, da LPI e penaliza justamente o empreendedor que se planeja antes de operar."

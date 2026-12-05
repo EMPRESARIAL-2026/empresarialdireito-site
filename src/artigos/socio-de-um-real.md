@@ -3,7 +3,9 @@ titulo: "O sócio de um real: arbitragem, dependência econômica e os limites d
 data: "2026-10-29"
 autor: "patrick-battaiola"
 tipo: "Artigo"
-tema: "Contratos e arbitragem"
+temas:
+  - "Contratos e arbitragem"
+  - "Societário"
 veiculo: ""
 link_externo: ""
 resumo: "Quando a cláusula arbitral imposta ao sócio de participação simbólica deixa de escolher um foro e passa a funcionar como barreira de acesso à justiça."
