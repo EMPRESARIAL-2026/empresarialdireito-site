@@ -99,7 +99,7 @@ export default function carregar() {
 
   // Treinamentos abertos: aparecem enquanto a data não passou (data de Brasília no momento da publicação do site).
   const hojeSP = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date());
-  const DIAS = ["domingo", "segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado"];
+  const DIAS = ["Domingo", "Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado"];
   const treinamentos = ler("treinamentos").filter((t) => !t.rascunho && t.data)
     .map((t) => ({ ...t, iso: isoDe(t.data).slice(0, 10) }))
     .filter((t) => t.iso >= hojeSP)

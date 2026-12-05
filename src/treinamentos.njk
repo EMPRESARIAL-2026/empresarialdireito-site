@@ -83,8 +83,8 @@ a:focus-visible{outline:2px solid #C4FF00;outline-offset:3px}
 .tr-ag-k{display:block;font-size:14px;font-weight:700;color:#017A70}
 .tr-ag-info h3{margin:6px 0 0;font-weight:800;font-size:clamp(21px,2vw,25px);line-height:1.22;letter-spacing:-0.015em;color:#001250}
 .tr-ag-desc{margin:8px 0 0;font-size:16px;line-height:1.55;color:#4B5575;max-width:680px}
-.tr-ag-meta{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:#3E4868}
-.tr-ag-meta li::first-letter{text-transform:uppercase}
+.tr-ag-meta{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 28px;font-size:15px;color:#3E4868}
+.tr-ag-meta li{display:inline-flex;align-items:center;gap:8px}.tr-ag-meta svg{flex:none;color:#017A70}
 .tr-ag-cta{background:#001250;color:#fff !important;text-decoration:none;font-weight:700;font-size:15px;padding:14px 22px;border-radius:4px;white-space:nowrap}
 .tr-ag-conv{display:inline-flex;align-items:center;padding:13px 20px;background:#F1F2F5;border-radius:4px;font-weight:700;font-size:15px;color:#5B6380;white-space:nowrap}
 .tr-ag-cta:hover{background:#0A2370}
@@ -211,8 +211,8 @@ html{scroll-behavior:smooth}
 <h3>{{ t.title }}</h3>
 {% if t.desc %}<p class="tr-ag-desc">{{ t.desc }}</p>{% endif %}
 <ul class="tr-ag-meta">
-<li><span class="vh">Data: </span>{{ t.semana }}, {{ t.dateLong }}{% if t.hora %}, {{ t.hora }}{% else %} · horário a confirmar{% endif %}</li>
-<li><span class="vh">Local: </span>{% if t.local %}{{ t.local }}{% if t.cidade %}, {{ t.cidade }}{% endif %}{% elif t.cidade %}{{ t.cidade }} · local a confirmar{% else %}Local a confirmar{% endif %}</li>
+<li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M16 3v4M8 3v4M3 10h18"></path></svg><span><span class="vh">Data: </span>{{ t.semana }}, {{ t.dateLong }}{% if t.hora %}, às {{ t.hora }}{% else %} (horário a confirmar){% endif %}</span></li>
+<li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><span><span class="vh">Local: </span>{% if t.local %}{{ t.local }}{% if t.cidade %}, {{ t.cidade }}{% endif %}{% elif t.cidade %}{{ t.cidade }} (local a confirmar){% else %}Local a confirmar{% endif %}</span></li>
 {% if t.profs %}<li>Com {{ t.profs }}</li>{% endif %}
 {% if t.valor %}<li>{{ t.valor }}</li>{% endif %}
 </ul>
