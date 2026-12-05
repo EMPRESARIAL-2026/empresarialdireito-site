@@ -47,7 +47,7 @@ const notasNoTexto = (html) => html.replace(/\(\((\d+)\)\)/g, (_, n) =>
 const linkify = (t) => md.renderInline(String(t || ""));
 
 // Tipos de conteúdo e o valor usado no filtro e no endereço (conteudos.html#artigos).
-const TIPOS = { "Artigo": "artigos", "Na imprensa": "artigos", "Comentário": "comentarios", "Opinião": "opiniao" };
+const TIPOS = { "Artigo": "artigos", "Na imprensa": "artigos", "Comentário": "artigos", "Opinião": "opiniao" };
 
 export default function carregar() {
   const equipe = ler("equipe").sort((a, b) => (a.ordem || 99) - (b.ordem || 99)).map((p) => ({

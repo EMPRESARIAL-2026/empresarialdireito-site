@@ -58,7 +58,7 @@ collections:
       - { label: Título, name: titulo, widget: string }
       - { label: Data de publicação, name: data, widget: datetime, format: "YYYY-MM-DD", picker_utc: false, time_format: false }
       - { label: Autor, name: autor, widget: relation, collection: equipe, value_field: "{{slug}}", search_fields: [nome], display_fields: [nome] }
-      - { label: Tipo, name: tipo, widget: select, options: ["Artigo", "Comentário", "Opinião"], default: "Artigo", hint: "Jurisprudência comentada tem coleção própria, logo abaixo." }
+      - { label: Tipo, name: tipo, widget: select, options: ["Artigo", "Opinião"], default: "Artigo", hint: "Jurisprudência comentada tem coleção própria, logo abaixo." }
       - { label: Tema, name: tema, widget: string, required: false, hint: "Ex.: Propriedade intelectual, Societário. Aparece ao lado do tipo." }
       - { label: Veículo, name: veiculo, widget: string, required: false, hint: "Para textos publicados em outro site ou revista (ConJur, Migalhas, Revista Atenção)." }
       - { label: Link externo, name: link_externo, widget: string, required: false, hint: "Preencha só se o artigo foi publicado em outro site. Nesse caso, o card leva para lá e o texto abaixo fica de fora." }
