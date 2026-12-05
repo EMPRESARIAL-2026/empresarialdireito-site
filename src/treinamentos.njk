@@ -71,6 +71,7 @@ a:focus-visible{outline:2px solid #C4FF00;outline-offset:3px}
 .vh{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:900px){.pg{padding:40px 20px 8px}}
 
+.grifo{background:linear-gradient(transparent 58%,#C4FF00 58%,#C4FF00 92%,transparent 92%);padding:0 4px;margin:0 -4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .tr-ag{margin:48px 0 0;font-family:"Hanken Grotesk",system-ui,sans-serif}
 .tr-ag-head h2,.tr-sep{margin:0;font-weight:800;font-size:clamp(28px,3vw,38px);line-height:1.1;letter-spacing:-0.025em;color:#001250}
 .tr-ag-head p{margin:10px 0 0;font-size:17px;line-height:1.6;color:#4B5575}
@@ -193,7 +194,7 @@ html{scroll-behavior:smooth}
 <main class="pg">
 <div class="pg-top"><div><h1>Treinamentos</h1><p>Participe de um dos nossos encontros abertos ou leve um programa sob medida para o seu escritório ou a sua empresa.</p></div></div>
 {% endraw %}<section class="tr-ag" aria-labelledby="tr-t0">
-<div class="tr-ag-head"><h2 id="tr-t0">Próximos treinamentos abertos</h2><p>Com data marcada e abertos a qualquer pessoa interessada.</p></div>
+<div class="tr-ag-head"><h2 id="tr-t0">Próximos treinamentos <span class="grifo">abertos</span></h2><p>Com data marcada e abertos a qualquer pessoa interessada.</p></div>
 {% if site.treinamentos.length %}<ul class="tr-ag-list">{% for t in site.treinamentos %}<li>
 <time class="tr-ag-date" datetime="{{ t.iso }}"><b>{{ t.dia }}</b><span>{{ t.mes }}</span></time>
 <div class="tr-ag-info">
@@ -210,7 +211,7 @@ html{scroll-behavior:smooth}
 <a class="tr-ag-cta" href="{{ t.link or '/contato.html?assunto=treinamento' }}"{% if t.link %} target="_blank" rel="noopener"{% endif %}>{{ 'Inscrever-se' if t.link else 'Quero participar' }}{% if t.link %}<span class="vh"> (abre em nova aba)</span>{% endif %}</a>
 </li>{% endfor %}</ul>{% else %}<p class="tr-ag-empty">Nenhum treinamento aberto com data marcada no momento. Os próximos são anunciados aqui e no <a href="https://www.instagram.com/empresarial.direito/" target="_blank" rel="noopener">Instagram</a>.</p>{% endif %}
 </section>
-<h2 class="tr-sep">Sob medida para sua equipe</h2>{% raw %}
+<h2 class="tr-sep"><span class="grifo">Sob medida</span> para sua equipe</h2>{% raw %}
 <section class="tr-intro" aria-labelledby="tr-t1">
 <div class="tr-photo"><img src="/assets/img/treinamentos-reuniao.jpg" alt="Professor apresenta conteúdo no quadro para uma equipe reunida em volta da mesa"></div>
 <div>
