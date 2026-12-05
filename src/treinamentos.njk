@@ -105,11 +105,19 @@ a:focus-visible{outline:2px solid #C4FF00;outline-offset:3px}
 .tr-more{display:inline-block;margin-top:24px;font-weight:700;font-size:15px;color:#001250;text-underline-offset:5px}
 .tr-sec{margin:80px 0 0;font-family:"Hanken Grotesk",system-ui,sans-serif}
 .tr-sec>p{margin:12px 0 0;font-size:17px;line-height:1.6;color:#4B5575;max-width:640px}
-.tr-temas{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px}
-.tr-temas li{padding-top:16px;border-top:2px solid #C9CDD8}
-.tr-temas h3,.tr-passos h3{margin:0;font-weight:800;font-size:19px;line-height:1.3;color:#001250}
-.tr-temas p,.tr-passos p{margin:8px 0 0;font-size:16px;line-height:1.55;color:#4B5575}
-.tr-obs{margin:24px 0 0 !important;font-size:15.5px !important;color:#5B6380 !important}
+.tr-passos h3{margin:0;font-weight:800;font-size:19px;line-height:1.3;color:#001250}
+.tr-passos p{margin:8px 0 0;font-size:16px;line-height:1.55;color:#4B5575}
+.tr-temas-sec{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:24px 64px;align-items:start}
+.tr-temas-l{position:sticky;top:120px}
+.tr-temas-l p{margin:12px 0 0;font-size:17px;line-height:1.6;color:#4B5575}
+.tr-temas{list-style:none;margin:0;padding:0;border-bottom:1px solid #D9DCE4}
+.tr-temas li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:6px 32px;padding:20px 0;border-top:1px solid #D9DCE4}
+.tr-temas h3{margin:0;font-weight:800;font-size:18px;line-height:1.35;color:#001250}
+.tr-temas p{margin:0;font-size:16px;line-height:1.55;color:#4B5575}
+.tr-temas-outro h3{color:#017A70}
+.tr-temas-outro a{font-weight:700;color:#001250;text-underline-offset:4px;white-space:nowrap}
+@media (max-width:1000px){.tr-temas-sec{grid-template-columns:1fr}.tr-temas-l{position:static}}
+@media (max-width:640px){.tr-temas li{grid-template-columns:1fr;padding:16px 0}}
 .tr-passos{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px;counter-reset:passo}
 .tr-passos li{padding:24px 26px 26px;background:#F1F2F5;border-radius:6px;counter-increment:passo}
 .tr-passos li::before{content:counter(passo);display:block;margin-bottom:12px;font-weight:800;font-size:15px;color:#017A70}
@@ -119,8 +127,8 @@ a:focus-visible{outline:2px solid #C4FF00;outline-offset:3px}
 .tr-cta a{background:#029B8E;color:#fff !important;text-decoration:none;font-weight:700;font-size:16px;padding:16px 26px;border-radius:4px;white-space:nowrap}
 .tr-cta a:hover{background:#017A70}
 .tr-cta a:focus-visible,.tr-more:focus-visible{outline:2px solid #C4FF00;outline-offset:3px}
-@media (max-width:1000px){.tr-intro{grid-template-columns:1fr;gap:32px}.tr-temas,.tr-passos{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:640px){.tr-intro{margin-top:32px}.tr-sec{margin-top:56px}.tr-temas,.tr-passos{grid-template-columns:1fr;gap:20px}.tr-cta{margin-top:56px;padding:28px 24px}.tr-cta a{white-space:normal}}
+@media (max-width:1000px){.tr-intro{grid-template-columns:1fr;gap:32px}.tr-passos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.tr-intro{margin-top:32px}.tr-sec{margin-top:56px}.tr-passos{grid-template-columns:1fr;gap:20px}.tr-cta{margin-top:56px;padding:28px 24px}.tr-cta a{white-space:normal}}
 
 .af-l{display:inline-flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
 .ed-hdr{font-family:'Hanken Grotesk',system-ui,sans-serif}
@@ -221,18 +229,20 @@ html{scroll-behavior:smooth}
 <a class="tr-more" href="/professores.html">Conheça quem ensina</a>
 </div>
 </section>
-<section class="tr-sec" aria-labelledby="tr-t2">
+<section class="tr-sec tr-temas-sec" aria-labelledby="tr-t2">
+<div class="tr-temas-l">
 <h2 id="tr-t2">Temas que podemos trabalhar</h2>
 <p>O programa é montado com você. Estes são alguns pontos de partida.</p>
+</div>
 <ul class="tr-temas">
-<li><h3>Sociedades e governança</h3><p>Acordo de sócios, tomada de decisão, entrada e saída de sócios.</p></li>
-<li><h3>Contratos empresariais</h3><p>Negociação, cláusulas de risco e gestão dos contratos do dia a dia.</p></li>
-<li><h3>Proteção do patrimônio</h3><p>Holdings, organização patrimonial e sucessão na empresa.</p></li>
-<li><h3>Planejamento tributário</h3><p>Escolhas tributárias da empresa e a reforma tributária na prática.</p></li>
-<li><h3>Marcas e propriedade intelectual</h3><p>Registro no INPI, proteção da marca e uso indevido por terceiros.</p></li>
-<li><h3>Crédito e recuperação judicial</h3><p>Como agir quando um cliente ou fornecedor entra em crise ou pede recuperação judicial.</p></li>
+<li><h3>Sociedades e governança</h3><p>Acordo de sócios, tomada de decisão e o que fazer quando um sócio quer entrar ou sair.</p></li>
+<li><h3>Contratos empresariais</h3><p>Como negociar, ler as cláusulas de risco e acompanhar os contratos do dia a dia.</p></li>
+<li><h3>Proteção do patrimônio</h3><p>Holdings, organização do patrimônio e sucessão na empresa familiar.</p></li>
+<li><h3>Planejamento tributário</h3><p>As escolhas tributárias da empresa e o que muda com a reforma tributária.</p></li>
+<li><h3>Marcas e propriedade intelectual</h3><p>Registro no INPI, proteção da marca e o que fazer diante do uso indevido.</p></li>
+<li><h3>Crédito e recuperação judicial</h3><p>Como proteger o crédito quando um cliente ou fornecedor entra em crise ou pede recuperação judicial.</p></li>
+<li class="tr-temas-outro"><h3>Outro tema?</h3><p>Conte o que a sua equipe precisa. <a href="/contato.html?assunto=treinamento">Falar com a gente</a></p></li>
 </ul>
-<p class="tr-obs">Outros temas podem entrar conforme a necessidade da sua equipe.</p>
 </section>
 <section class="tr-sec" aria-labelledby="tr-t3">
 <h2 id="tr-t3">Como funciona</h2>
