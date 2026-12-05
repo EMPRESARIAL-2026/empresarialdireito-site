@@ -125,6 +125,18 @@ html{scroll-behavior:smooth}
 <link rel="canonical" href="https://empresarialdireito.com.br/contato">
 
 <!-- /og -->
+<style>
+.dd{position:relative;display:inline-flex}
+.dd>a{display:inline-flex !important;align-items:center;gap:6px}
+.dd>a svg{margin:0 -4px 0 -2px;transition:transform .15s}
+.dd-p{position:absolute;top:100%;left:50%;transform:translateX(-50%);padding-top:6px;display:none;z-index:60}
+.dd-p ul{list-style:none;margin:0;padding:8px;background:#fff;border:1px solid #E4E4E4;border-radius:8px;box-shadow:0 14px 34px rgba(0,18,80,.14);min-width:250px}
+.dd-p a{display:block;padding:10px 14px;border-radius:6px;color:#001250;text-decoration:none;font-size:15px;font-weight:600;white-space:nowrap}
+.dd-p a:hover,.dd-p a:focus-visible{background:#F1F2F5;color:#017A70;outline:none}
+.dd:hover .dd-p,.dd:focus-within .dd-p{display:block}
+.dd:hover>a svg,.dd:focus-within>a svg{transform:rotate(180deg)}
+@media (prefers-reduced-motion:reduce){.dd>a svg{transition:none}}
+</style>
 </head>
 <body>
   <header class="ed-hdr" style="position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.97); border-bottom: 1px solid #E4E4E4; box-shadow: 0 6px 24px rgba(0,18,80,0.06); backdrop-filter: saturate(1.4) blur(8px)">
@@ -138,7 +150,7 @@ html{scroll-behavior:smooth}
         <a href="/cursos.html" style="color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Cursos</a>
         <a href="/treinamentos.html" style="color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Treinamentos</a>
         <a href="professores.html" style="color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Quem ensina</a>
-        <a href="conteudos.html" style="color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Conteúdos</a>
+        <div class="dd"><a href="conteudos.html" style="color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Conteúdos<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></a><div class="dd-p"><ul aria-label="Tipos de conteúdo"><li><a href="/conteudos.html#artigos">Artigos</a></li><li><a href="/conteudos.html#comentarios">Comentários</a></li><li><a href="/conteudos.html#opiniao">Opinião</a></li><li><a href="/conteudos.html#jurisprudencia">Jurisprudência comentada</a></li></ul></div></div>
       </nav>
       <div style="display: flex; align-items: center; gap: 12px; flex: 0 0 auto; margin-left: auto">
         <a href="index.html#cursos" aria-label="Buscar cursos e conteúdos" class="hide-sm" style="width: 44px; height: 44px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: #001250; background: #F1F2F5">
@@ -159,7 +171,7 @@ html{scroll-behavior:smooth}
       <a href="/cursos.html" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0; border-bottom: 1px solid #E4E4E4">Cursos</a>
       <a href="/treinamentos.html" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0; border-bottom: 1px solid #E4E4E4">Treinamentos</a>
       <a href="professores.html" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0; border-bottom: 1px solid #E4E4E4">Quem ensina</a>
-      <a href="conteudos.html" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0">Conteúdos</a>
+      <a href="conteudos.html" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0">Conteúdos</a><div class="mnav-sub" style="padding: 0 0 4px 16px; border-left: 2px solid #E4E4E4; margin: 0 0 6px 2px"><a href="/conteudos.html#artigos" style="display: block; color: #3E4868; text-decoration: none; font-size: 15.5px; font-weight: 600; padding: 9px 0">Artigos</a><a href="/conteudos.html#comentarios" style="display: block; color: #3E4868; text-decoration: none; font-size: 15.5px; font-weight: 600; padding: 9px 0">Comentários</a><a href="/conteudos.html#opiniao" style="display: block; color: #3E4868; text-decoration: none; font-size: 15.5px; font-weight: 600; padding: 9px 0">Opinião</a><a href="/conteudos.html#jurisprudencia" style="display: block; color: #3E4868; text-decoration: none; font-size: 15.5px; font-weight: 600; padding: 9px 0">Jurisprudência comentada</a></div>
       <div class="mnav-acts" style="display: flex; gap: 10px; padding-top: 16px">
         <a href="/area-do-aluno" style="flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 48px; border: 1.5px solid #001250; border-radius: 4px; color: #001250; text-decoration: none; font-size: 16px; font-weight: 700"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg>Área do aluno</a>
         <a href="/contato.html" style="flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 48px; background: #001250; border-radius: 4px; color: #ffffff; text-decoration: none; font-size: 16px; font-weight: 700"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v10H8l-4 4z"></path></svg>Contato</a>

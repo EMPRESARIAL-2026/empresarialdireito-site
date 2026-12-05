@@ -2,7 +2,7 @@
 titulo: "A assessoria jurídica como estrutura de crescimento empresarial"
 data: "2026-10-25"
 autor: "patrick-battaiola"
-tipo: "Na imprensa"
+tipo: "Artigo"
 tema: ""
 veiculo: "Revista Atenção"
 link_externo: ""

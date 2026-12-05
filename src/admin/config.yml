@@ -58,9 +58,9 @@ collections:
       - { label: Título, name: titulo, widget: string }
       - { label: Data de publicação, name: data, widget: datetime, format: "YYYY-MM-DD", picker_utc: false, time_format: false }
       - { label: Autor, name: autor, widget: relation, collection: equipe, value_field: "{{slug}}", search_fields: [nome], display_fields: [nome] }
-      - { label: Tipo, name: tipo, widget: select, options: ["Artigo", "Na imprensa"], default: "Artigo" }
+      - { label: Tipo, name: tipo, widget: select, options: ["Artigo", "Comentário", "Opinião"], default: "Artigo", hint: "Jurisprudência comentada tem coleção própria, logo abaixo." }
       - { label: Tema, name: tema, widget: string, required: false, hint: "Ex.: Propriedade intelectual, Societário. Aparece ao lado do tipo." }
-      - { label: Veículo, name: veiculo, widget: string, required: false, hint: "Para artigos publicados em outro site (ConJur, Migalhas) ou para \"Na imprensa\"." }
+      - { label: Veículo, name: veiculo, widget: string, required: false, hint: "Para textos publicados em outro site ou revista (ConJur, Migalhas, Revista Atenção)." }
       - { label: Link externo, name: link_externo, widget: string, required: false, hint: "Preencha só se o artigo foi publicado em outro site. Nesse caso, o card leva para lá e o texto abaixo fica de fora." }
       - { label: Resumo, name: resumo, widget: text, hint: "Aparece nos cards e na lista de Conteúdos." }
       - { label: Linha fina, name: linha_fina, widget: text, required: false, hint: "Frase de abertura abaixo do título do artigo." }
@@ -72,6 +72,36 @@ collections:
         hint: "No texto, marque a chamada com ((1)), ((2))…; o conteúdo da nota vai aqui, na mesma ordem."
       - { label: Texto, name: body, widget: markdown, required: false }
       - { label: Rascunho, name: rascunho, widget: boolean, default: false, required: false }
+
+  - name: jurisprudencia
+    label: Jurisprudência comentada
+    label_singular: Jurisprudência comentada
+    description: "Ficha do julgado e comentário do Flávio. A rodada semanal deixa as fichas como rascunho: confira os dados, escreva o comentário e desmarque Rascunho para publicar."
+    folder: src/jurisprudencia
+    extension: md
+    format: frontmatter
+    create: true
+    delete: true
+    slug: "{{fields.data}}-{{slug}}"
+    identifier_field: titulo
+    summary: "{{rascunho | ternary('Rascunho · ', '')}}{{tribunal}} · {{titulo}}"
+    sortable_fields: [data, titulo, tribunal]
+    fields:
+      - { label: Título (a tese em uma frase), name: titulo, widget: string }
+      - { label: Data de publicação no site, name: data, widget: datetime, format: "YYYY-MM-DD", picker_utc: false, time_format: false }
+      - { label: Tribunal, name: tribunal, widget: select, options: [STF, STJ, TST, TJSP, TRF3, TRT2, TRT15, Outro], default: STJ }
+      - { label: Outro tribunal, name: tribunal_outro, widget: string, required: false, hint: "Só se escolher Outro. Ex.: TJMG" }
+      - { label: Órgão julgador, name: orgao, widget: string, required: false, hint: "Ex.: Terceira Turma, Segunda Seção, Plenário, 1ª Câmara Reservada de Direito Empresarial" }
+      - { label: Processo, name: processo, widget: string, required: false, hint: "Ex.: REsp 2.263.604/SP" }
+      - { label: Relator(a), name: relator, widget: string, required: false }
+      - { label: Data do julgamento, name: data_julgamento, widget: datetime, format: "YYYY-MM-DD", picker_utc: false, time_format: false, required: false }
+      - { label: Tema, name: tema, widget: string, required: false, hint: "Ex.: Recuperação judicial, Societário, Propriedade intelectual" }
+      - { label: O caso (resumo), name: resumo, widget: text, hint: "Duas ou três frases: o que se discutia e o que o tribunal decidiu. Aparece na lista de Conteúdos." }
+      - { label: Ementa, name: ementa, widget: text, required: false, hint: "Copie a ementa oficial, sem alterar." }
+      - { label: Link do inteiro teor, name: link_inteiro_teor, widget: string, required: false }
+      - { label: Comentário de, name: autor, widget: relation, collection: equipe, value_field: "{{slug}}", search_fields: [nome], display_fields: [nome], default: flavio-juanes }
+      - { label: Comentário, name: body, widget: markdown, required: false }
+      - { label: Rascunho (não publicar), name: rascunho, widget: boolean, default: true, required: false }
 
   - name: treinamentos
     label: Treinamentos abertos
