@@ -84,6 +84,10 @@ input::placeholder{color:#8A91A8}
 .art-sec:has(.art-t2:hover) .art-n2 .art-num,.art-sec:has(.art-t2:focus-visible) .art-n2 .art-num,.art-n2:hover .art-num,
 .art-sec:has(.art-t3:hover) .art-n3 .art-num,.art-sec:has(.art-t3:focus-visible) .art-n3 .art-num,.art-n3:hover .art-num{color:#C4FF00 !important}
 .art-t:hover,.art-t:focus-visible,.art-sec:has(.art-n1:hover) .art-t1,.art-sec:has(.art-n2:hover) .art-t2,.art-sec:has(.art-n3:hover) .art-t3{background:rgba(196,255,0,0.14);text-decoration-color:#C4FF00 !important}
+
+@media (max-width:640px){.crs-tabs{flex-wrap:nowrap !important;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-left:-20px !important;margin-right:-20px !important;padding:2px 20px 4px !important;scroll-padding-left:20px}.crs-tabs::-webkit-scrollbar{display:none}.crs-tabs>*{flex:none;white-space:nowrap}}
+
+@media (max-width:640px){.ed-fab{right:14px !important;bottom:14px !important}#ed-chat-btn{width:52px !important;height:52px !important}[data-slide-inner]{padding-bottom:84px !important}.art-card{flex-basis:84% !important}.art-card-t{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}.art-card{min-height:380px}}
 </style>
 <style>html{scroll-behavior:smooth} @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}} [hidden]{display:none !important}</style>
 <meta property="og:site_name" content="Empresarial Direito">
@@ -137,6 +141,10 @@ input::placeholder{color:#8A91A8}
       <a href="/treinamentos.html" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0; border-bottom: 1px solid #E4E4E4">Treinamentos</a>
       <a href="professores.html" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0; border-bottom: 1px solid #E4E4E4">Quem ensina</a>
       <a href="conteudos.html" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0">Conteúdos</a>
+      <div class="mnav-acts" style="display: flex; gap: 10px; padding-top: 16px">
+        <a href="/area-do-aluno" style="flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 48px; border: 1.5px solid #001250; border-radius: 4px; color: #001250; text-decoration: none; font-size: 16px; font-weight: 700"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg>Área do aluno</a>
+        <a href="/contato.html" style="flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 48px; background: #001250; border-radius: 4px; color: #ffffff; text-decoration: none; font-size: 16px; font-weight: 700"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v10H8l-4 4z"></path></svg>Contato</a>
+      </div>
     </nav>
   </header>
 
@@ -304,7 +312,7 @@ input::placeholder{color:#8A91A8}
       </div>
 
       <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px">
-      <div role="tablist" aria-label="Filtrar cursos por área" style="display: flex; flex-wrap: wrap; gap: 10px">
+      <div role="tablist" aria-label="Filtrar cursos por área" class="crs-tabs" style="display: flex; flex-wrap: wrap; gap: 10px">
         <button type="button" role="tab" class="ed-tab" data-tab="Todos" aria-selected="true" style="height: 44px; padding: 0 18px; border-radius: 999px; font-size: 15px; cursor: pointer">Todos</button>
 {% endraw %}{% for t in site.areasCursos %}<button type="button" role="tab" class="ed-tab" data-tab="{{ t }}" aria-selected="false" style="height: 44px; padding: 0 18px; border-radius: 999px; font-size: 15px; cursor: pointer">{{ t }}</button>{% endfor %}{% raw %}
       </div>
@@ -509,7 +517,7 @@ input::placeholder{color:#8A91A8}
     </div>
   </footer>
 
-  <div style="position: fixed; right: 24px; bottom: 24px; z-index: 80; display: flex; flex-direction: column; align-items: flex-end; gap: 14px">
+  <div class="ed-fab" style="position: fixed; right: 24px; bottom: 24px; z-index: 80; display: flex; flex-direction: column; align-items: flex-end; gap: 14px">
       <section id="ed-chat" hidden role="dialog" aria-label="Assistente da Empresarial Direito" style="width: min(380px, calc(100vw - 32px)); height: min(580px, calc(100vh - 120px)); background: #ffffff; border-radius: 14px; border: 1px solid #E4E4E4; box-shadow: 0 24px 60px rgba(0,18,80,0.28); display: flex; flex-direction: column; overflow: hidden">
         <div style="background: #001250; color: #ffffff; padding: 16px 18px; display: flex; align-items: center; gap: 12px">
           <span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #029B8E; color: #001250; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 15px; flex: 0 0 auto">ED</span>
