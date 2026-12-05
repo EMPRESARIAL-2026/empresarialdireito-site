@@ -98,7 +98,7 @@ collections:
       - { label: Quem ensina, name: professores, widget: relation, collection: equipe, value_field: "{{slug}}", search_fields: [nome], display_fields: [nome], multiple: true, required: false }
       - { label: Valor, name: valor, widget: string, required: false, hint: "Ex.: R$ 150 ou Gratuito" }
       - { label: Link de inscrição, name: link_inscricao, widget: string, required: false, hint: "Em branco, o botão leva ao formulário de contato." }
-      - { label: Apenas para convidados, name: convidados, widget: boolean, default: false, required: false, hint: "Marcado, o treinamento aparece com o aviso \"Apenas para convidados\" e sem botão de inscrição." }
+      - { label: Vagas esgotadas, name: esgotado, widget: boolean, default: false, required: false, hint: "Marcado, o botão de inscrição dá lugar ao aviso \"Vagas esgotadas\"." }
       - { label: Rascunho (não publicar), name: rascunho, widget: boolean, default: false, required: false }
 
   - name: cursos

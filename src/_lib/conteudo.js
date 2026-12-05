@@ -112,7 +112,7 @@ export default function carregar() {
         iso: t.iso, dia: String(d).padStart(2, "0"), mes: MESES[m - 1].slice(0, 3), dateLong: dataLonga(t.iso),
         semana: DIAS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()],
         hora: t.horario || "", cidade: t.cidade || "", local: t.local || "", formato: t.formato || "Presencial",
-        valor: t.valor || "", profs: prof.join(", "), link: t.link_inscricao || "", convidados: !!t.convidados,
+        valor: t.valor || "", profs: prof.join(", "), link: t.link_inscricao || "", esgotado: !!t.esgotado,
       };
     });
 

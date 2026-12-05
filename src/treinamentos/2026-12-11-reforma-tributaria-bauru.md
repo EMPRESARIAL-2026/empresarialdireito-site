@@ -10,6 +10,6 @@ descricao: ""
 professores: []
 valor: ""
 link_inscricao: ""
-convidados: true
+esgotado: true
 rascunho: false
 ---
