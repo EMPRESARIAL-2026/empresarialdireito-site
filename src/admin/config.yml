@@ -17,7 +17,7 @@ collections:
   - name: noticias
     label: Notícias
     label_singular: Notícia
-    description: Notícias da página /noticias e da home. As três mais recentes aparecem na faixa abaixo dos slides; as quatro mais recentes, nos cards da home.
+    description: Notícias da página /noticias e da home (as quatro mais recentes aparecem na home). Só texto, sem imagem.
     folder: src/noticias
     extension: md
     format: frontmatter
@@ -72,6 +72,33 @@ collections:
         hint: "No texto, marque a chamada com ((1)), ((2))…; o conteúdo da nota vai aqui, na mesma ordem."
       - { label: Texto, name: body, widget: markdown, required: false }
       - { label: Rascunho, name: rascunho, widget: boolean, default: false, required: false }
+
+  - name: treinamentos
+    label: Treinamentos abertos
+    label_singular: Treinamento aberto
+    description: Treinamentos com data marcada, abertos ao público. Aparecem na página Treinamentos até o dia do evento e saem sozinhos depois.
+    folder: src/treinamentos
+    extension: md
+    format: frontmatter
+    create: true
+    delete: true
+    slug: "{{fields.data}}-{{slug}}"
+    identifier_field: titulo
+    summary: "{{data}} · {{titulo}}"
+    sortable_fields: [data, titulo]
+    fields:
+      - { label: Título, name: titulo, widget: string }
+      - { label: Data, name: data, widget: datetime, time_format: false, date_format: "DD/MM/YYYY", format: "YYYY-MM-DD" }
+      - { label: Horário, name: horario, widget: string, required: false, hint: "Ex.: 19h às 22h" }
+      - { label: Formato, name: formato, widget: select, options: [Presencial, On-line, Presencial e on-line], default: Presencial }
+      - { label: Cidade, name: cidade, widget: string, required: false, hint: "Ex.: Bauru/SP" }
+      - { label: Local, name: local, widget: string, required: false, hint: "Nome e endereço do lugar. Em branco, aparece \"Local a confirmar\"." }
+      - { label: Tema, name: tema, widget: string, required: false, hint: "Ex.: Tributário" }
+      - { label: Descrição, name: descricao, widget: text, required: false }
+      - { label: Quem ensina, name: professores, widget: relation, collection: equipe, value_field: "{{slug}}", search_fields: [nome], display_fields: [nome], multiple: true, required: false }
+      - { label: Valor, name: valor, widget: string, required: false, hint: "Ex.: R$ 150 ou Gratuito" }
+      - { label: Link de inscrição, name: link_inscricao, widget: string, required: false, hint: "Em branco, o botão leva ao formulário de contato." }
+      - { label: Rascunho (não publicar), name: rascunho, widget: boolean, default: false, required: false }
 
   - name: cursos
     label: Cursos

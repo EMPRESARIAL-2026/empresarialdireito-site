@@ -70,6 +70,28 @@ a:focus-visible{outline:2px solid #C4FF00;outline-offset:3px}
 .vh{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:900px){.pg{padding:40px 20px 8px}}
 
+.tr-ag{margin:48px 0 0;font-family:"Hanken Grotesk",system-ui,sans-serif}
+.tr-ag-head h2,.tr-sep{margin:0;font-weight:800;font-size:clamp(28px,3vw,38px);line-height:1.1;letter-spacing:-0.025em;color:#001250}
+.tr-ag-head p{margin:10px 0 0;font-size:17px;line-height:1.6;color:#4B5575}
+.tr-ag-list{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-direction:column;gap:16px}
+.tr-ag-list>li{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:20px 32px;align-items:center;padding:26px 30px;border:1px solid #E4E4E4;border-left:4px solid #029B8E;border-radius:6px;background:#fff}
+.tr-ag-date{display:flex;flex-direction:column;align-items:center;justify-content:center;width:92px;height:92px;border-radius:6px;background:#001250;color:#fff;line-height:1}
+.tr-ag-date b{font-size:38px;font-weight:800;letter-spacing:-0.02em}
+.tr-ag-date span{margin-top:6px;font-size:14px;font-weight:700;text-transform:lowercase;color:#C4FF00}
+.tr-ag-k{display:block;font-size:14px;font-weight:700;color:#017A70}
+.tr-ag-info h3{margin:6px 0 0;font-weight:800;font-size:clamp(21px,2vw,25px);line-height:1.22;letter-spacing:-0.015em;color:#001250}
+.tr-ag-desc{margin:8px 0 0;font-size:16px;line-height:1.55;color:#4B5575;max-width:680px}
+.tr-ag-meta{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:#3E4868}
+.tr-ag-meta li::first-letter{text-transform:uppercase}
+.tr-ag-cta{background:#001250;color:#fff !important;text-decoration:none;font-weight:700;font-size:15px;padding:14px 22px;border-radius:4px;white-space:nowrap}
+.tr-ag-cta:hover{background:#0A2370}
+.tr-ag-cta:focus-visible{outline:2px solid #029B8E;outline-offset:3px}
+.tr-ag-empty{margin:20px 0 0;padding:22px 26px;background:#F1F2F5;border-radius:6px;font-size:16px;color:#4B5575}
+.tr-ag-empty a{color:#001250;font-weight:700}
+.tr-sep{margin:80px 0 0;padding-top:32px;border-top:1px solid #E4E4E4;font-family:"Hanken Grotesk",system-ui,sans-serif}
+.tr-sep+.tr-intro{margin-top:28px}
+@media (max-width:900px){.tr-ag-list>li{grid-template-columns:72px minmax(0,1fr);padding:22px 20px}.tr-ag-date{width:72px;height:72px}.tr-ag-date b{font-size:30px}.tr-ag-cta{grid-column:1 / -1;justify-self:start}}
+@media (max-width:640px){.tr-sep{margin-top:56px}}
 .tr-intro{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px 64px;align-items:center;margin:48px 0 0;font-family:"Hanken Grotesk",system-ui,sans-serif}
 .tr-photo{position:relative;aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:#001250}
 .tr-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block}
@@ -162,7 +184,26 @@ html{scroll-behavior:smooth}
     </nav>
   </header>
 <main class="pg">
-<div class="pg-top"><div><h1>Treinamentos</h1><p>Programas sob medida para escritórios e empresas. As situações que a sua equipe enfrenta no trabalho orientam os temas, os casos para discussão e a carga horária.</p></div></div>
+<div class="pg-top"><div><h1>Treinamentos</h1><p>Encontros abertos ao público, com data marcada, e programas sob medida para escritórios e empresas.</p></div></div>
+{% endraw %}<section class="tr-ag" aria-labelledby="tr-t0">
+<div class="tr-ag-head"><h2 id="tr-t0">Próximos treinamentos abertos</h2><p>Com data marcada e abertos a qualquer pessoa interessada.</p></div>
+{% if site.treinamentos.length %}<ul class="tr-ag-list">{% for t in site.treinamentos %}<li>
+<time class="tr-ag-date" datetime="{{ t.iso }}"><b>{{ t.dia }}</b><span>{{ t.mes }}</span></time>
+<div class="tr-ag-info">
+<span class="tr-ag-k">{% if t.tema %}{{ t.tema }} · {% endif %}{{ t.formato }}</span>
+<h3>{{ t.title }}</h3>
+{% if t.desc %}<p class="tr-ag-desc">{{ t.desc }}</p>{% endif %}
+<ul class="tr-ag-meta">
+<li><span class="vh">Data: </span>{{ t.semana }}, {{ t.dateLong }}{% if t.hora %}, {{ t.hora }}{% else %} · horário a confirmar{% endif %}</li>
+<li><span class="vh">Local: </span>{% if t.local %}{{ t.local }}{% if t.cidade %}, {{ t.cidade }}{% endif %}{% elif t.cidade %}{{ t.cidade }} · local a confirmar{% else %}Local a confirmar{% endif %}</li>
+{% if t.profs %}<li>Com {{ t.profs }}</li>{% endif %}
+{% if t.valor %}<li>{{ t.valor }}</li>{% endif %}
+</ul>
+</div>
+<a class="tr-ag-cta" href="{{ t.link or '/contato.html?assunto=treinamento' }}"{% if t.link %} target="_blank" rel="noopener"{% endif %}>{{ 'Inscrever-se' if t.link else 'Quero participar' }}{% if t.link %}<span class="vh"> (abre em nova aba)</span>{% endif %}</a>
+</li>{% endfor %}</ul>{% else %}<p class="tr-ag-empty">Nenhum treinamento aberto com data marcada no momento. Os próximos são anunciados aqui e no <a href="https://www.instagram.com/empresarial.direito/" target="_blank" rel="noopener">Instagram</a>.</p>{% endif %}
+</section>
+<h2 class="tr-sep">Para a sua equipe</h2>{% raw %}
 <section class="tr-intro" aria-labelledby="tr-t1">
 <div class="tr-photo"><img src="/assets/img/treinamentos-reuniao.jpg" alt="Professor apresenta conteúdo no quadro para uma equipe reunida em volta da mesa"></div>
 <div>

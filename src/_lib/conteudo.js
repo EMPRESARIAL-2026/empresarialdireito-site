@@ -97,5 +97,24 @@ export default function carregar() {
     }));
   const temasNoticias = [...new Set(noticias.map((n) => n.tema))];
 
-  return { equipe, cursos, areasCursos, artigos, artigosHome: artigos, artigosInternos: artigos.filter((a) => a.int), noticias, temasNoticias };
+  // Treinamentos abertos: aparecem enquanto a data não passou (data de Brasília no momento da publicação do site).
+  const hojeSP = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date());
+  const DIAS = ["domingo", "segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado"];
+  const treinamentos = ler("treinamentos").filter((t) => !t.rascunho && t.data)
+    .map((t) => ({ ...t, iso: isoDe(t.data).slice(0, 10) }))
+    .filter((t) => t.iso >= hojeSP)
+    .sort((a, b) => a.iso.localeCompare(b.iso))
+    .map((t) => {
+      const [y, m, d] = t.iso.split("-").map(Number);
+      const prof = (t.professores || []).map((s) => (pessoa(s) || {}).assinatura || (pessoa(s) || {}).name).filter(Boolean);
+      return {
+        slug: t.slug, title: t.titulo, tema: t.tema || "", desc: t.descricao || "",
+        iso: t.iso, dia: String(d).padStart(2, "0"), mes: MESES[m - 1].slice(0, 3), dateLong: dataLonga(t.iso),
+        semana: DIAS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()],
+        hora: t.horario || "", cidade: t.cidade || "", local: t.local || "", formato: t.formato || "Presencial",
+        valor: t.valor || "", profs: prof.join(", "), link: t.link_inscricao || "",
+      };
+    });
+
+  return { equipe, cursos, areasCursos, artigos, artigosHome: artigos, artigosInternos: artigos.filter((a) => a.int), noticias, temasNoticias, treinamentos };
 }
