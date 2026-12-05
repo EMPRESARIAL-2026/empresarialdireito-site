@@ -83,6 +83,18 @@ a:focus-visible{outline:2px solid #C4FF00;outline-offset:3px}
 .cn-go{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;color:#001250;white-space:nowrap;padding-top:5px}
 .cn-item a:hover .cn-t{color:#017A70}
 .cn-item a:focus-visible{outline:2px solid #029B8E;outline-offset:4px}
+.cn-pub{margin:56px 0 24px;padding:36px 40px;background:#F1F2F5;border-radius:8px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 56px;align-items:start;font-family:"Hanken Grotesk",system-ui,sans-serif;scroll-margin-top:110px}
+.cn-pub h2{margin:0;font-weight:800;font-size:clamp(24px,2.4vw,30px);line-height:1.15;letter-spacing:-0.02em;color:#001250}
+.cn-pub p{margin:12px 0 0;font-size:16.5px;line-height:1.6;color:#3E4868}
+.cn-pub ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px;counter-reset:pub}
+.cn-pub li{display:grid;grid-template-columns:22px 1fr;gap:10px;font-size:15.5px;line-height:1.5;color:#001250;counter-increment:pub}
+.cn-pub li::before{content:counter(pub);font-weight:800;color:#017A70}
+.cn-pub-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:22px}
+.cn-pub-cta a.btn{background:#001250;color:#fff !important;text-decoration:none;font-weight:700;font-size:15px;padding:13px 20px;border-radius:4px}
+.cn-pub-cta a.btn:hover{background:#0A2370}
+.cn-pub-cta span{font-size:14.5px;color:#5B6380}
+.cn-pub-cta span a{color:#001250;font-weight:600}
+@media (max-width:900px){.cn-pub{grid-template-columns:1fr;padding:28px 24px;margin-top:40px}}
 .cn-empty{padding:40px 0;color:#5B6380;font-size:16px}
 @media (max-width:900px){.cn{padding:40px 20px 8px}.cn-item a{grid-template-columns:1fr;gap:6px;padding:26px 0}.cn-date{padding-top:0;order:-1}.cn-go{padding-top:8px}}
 
@@ -158,6 +170,12 @@ html{scroll-behavior:smooth}
 <span><span class="cn-k">{{ a.kicker }}</span><span class="cn-t">{{ a.title }}</span><span class="cn-s">{{ a.summary }}</span><span class="cn-by">Por {{ a.author }}{% if a.ext %} · Publicado no {{ a.source }}{% endif %}</span></span>
 <span class="cn-go">{% if a.ext %}Ler no {{ a.source }} <span class="vh">(abre em nova aba)</span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"></path></svg>{% else %}Ler o artigo <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>{% endif %}</span></a></li>{% endfor %}{% raw %}</ul>
 <p class="cn-empty" id="cn-empty" hidden>Ainda não há conteúdos nesta categoria.</p>
+<section class="cn-pub" id="publique" aria-labelledby="cn-pub-t">
+<div><h2 id="cn-pub-t">Publique na Empresarial Direito</h2>
+<p>Recebemos artigos e textos de colaboradores externos sobre Direito Empresarial e temas relacionados. Todo texto enviado passa pela avaliação do time da Empresarial Direito antes de ser publicado, e podemos sugerir ajustes.</p>
+<div class="cn-pub-cta"><a class="btn" href="mailto:empresarialdireitoblog@gmail.com?subject=Envio%20de%20texto%20para%20publica%C3%A7%C3%A3o">Enviar um texto</a><span>ou escreva para <a href="mailto:empresarialdireitoblog@gmail.com?subject=Envio%20de%20texto%20para%20publica%C3%A7%C3%A3o">empresarialdireitoblog@gmail.com</a></span></div></div>
+<ol><li>Envie o texto em arquivo editável, com título.</li><li>Inclua um minicurrículo curto e o seu contato.</li><li>O time da Empresarial Direito avalia o texto e responde por e-mail.</li><li>Os textos aprovados são publicados com o nome e o minicurrículo do autor.</li></ol>
+</section>
 </main>
 <footer class="af"><div class="af-in"><span class="af-l"><span>© 2026 Empresarial Direito</span><a href="politica-de-privacidade.html">Política de privacidade</a></span><span class="af-l"><a href="mailto:empresarialdireitoblog@gmail.com">empresarialdireitoblog@gmail.com</a><a href="https://www.instagram.com/empresarial.direito/" target="_blank" rel="noopener">@empresarial.direito</a></span></div></footer>
 <script>
