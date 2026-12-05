@@ -1,0 +1,5 @@
+# Área do aluno: leva à página "Meus produtos" do Hotmart Club (Área de Membros "empresarial-direito").
+# Quem já está logado vê os cursos; quem não está vê "Acessar minha conta", que abre a tela de login personalizada.
+# A lista de espera dos cursos continua em /avisos.
+/area-do-aluno       https://alunos.empresarialdireito.com.br/pt-br/club/empresarial-direito/products   302
+/area-do-aluno.html  https://alunos.empresarialdireito.com.br/pt-br/club/empresarial-direito/products   302

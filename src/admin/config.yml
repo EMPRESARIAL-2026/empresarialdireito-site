@@ -1,0 +1,119 @@
+# Área de publicação do site da Empresarial Direito (Sveltia CMS)
+# Endereço: https://empresarialdireito.com.br/admin
+backend:
+  name: github
+  repo: EMPRESARIAL-2026/empresarialdireito-site
+  branch: main
+
+site_url: https://empresarialdireito.com.br
+display_url: https://empresarialdireito.com.br
+logo:
+  src: /assets/img/logo-color.png
+
+media_folder: src/assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: noticias
+    label: Notícias
+    label_singular: Notícia
+    description: Notícias da página /noticias e da home. As três mais recentes aparecem na faixa abaixo dos slides; as quatro mais recentes, nos cards da home.
+    folder: src/noticias
+    extension: md
+    format: frontmatter
+    create: true
+    delete: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    identifier_field: titulo
+    summary: "{{data}} · {{titulo}}"
+    sortable_fields: [data, titulo, tema]
+    fields:
+      - { label: Título, name: titulo, widget: string }
+      - { label: Data e hora, name: data, widget: datetime, format: "YYYY-MM-DD HH:mm", picker_utc: false, hint: "As notícias aparecem da mais recente para a mais antiga." }
+      - label: Tema
+        name: tema
+        widget: select
+        options: ["Societário", "Recuperação judicial", "Propriedade intelectual", "Tributário", "Contratos", "Mercado de capitais", "Mundo corporativo", "Tribunais"]
+      - { label: Veículo (fonte), name: veiculo, widget: string, hint: "Ex.: Valor, ConJur, Migalhas, Bloomberg Línea." }
+      - { label: Link da matéria, name: link, widget: string }
+      - { label: Resumo, name: resumo, widget: text, hint: "Duas ou três frases, com palavras próprias. Não copie trechos da matéria." }
+      - { label: Imagem (endereço), name: imagem, widget: string, required: false, hint: "Endereço da imagem de compartilhamento da matéria. Em branco, entra a imagem padrão do tema." }
+      - { label: Crédito da imagem, name: credito_imagem, widget: string, required: false }
+      - { label: Rascunho, name: rascunho, widget: boolean, default: false, required: false, hint: "Marcado, a notícia fica salva mas não aparece no site." }
+
+  - name: artigos
+    label: Conteúdos
+    label_singular: Artigo
+    description: Artigos da página Conteúdos e do carrossel da home.
+    folder: src/artigos
+    extension: md
+    format: frontmatter
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    identifier_field: titulo
+    summary: "{{data}} · {{titulo}}"
+    sortable_fields: [data, titulo]
+    fields:
+      - { label: Título, name: titulo, widget: string }
+      - { label: Data de publicação, name: data, widget: datetime, format: "YYYY-MM-DD", picker_utc: false, time_format: false }
+      - { label: Autor, name: autor, widget: relation, collection: equipe, value_field: "{{slug}}", search_fields: [nome], display_fields: [nome] }
+      - { label: Tipo, name: tipo, widget: select, options: ["Artigo", "Na imprensa"], default: "Artigo" }
+      - { label: Tema, name: tema, widget: string, required: false, hint: "Ex.: Propriedade intelectual, Societário. Aparece ao lado do tipo." }
+      - { label: Veículo, name: veiculo, widget: string, required: false, hint: "Para artigos publicados em outro site (ConJur, Migalhas) ou para \"Na imprensa\"." }
+      - { label: Link externo, name: link_externo, widget: string, required: false, hint: "Preencha só se o artigo foi publicado em outro site. Nesse caso, o card leva para lá e o texto abaixo fica de fora." }
+      - { label: Resumo, name: resumo, widget: text, hint: "Aparece nos cards e na lista de Conteúdos." }
+      - { label: Linha fina, name: linha_fina, widget: text, required: false, hint: "Frase de abertura abaixo do título do artigo." }
+      - label: Notas
+        name: notas
+        widget: list
+        required: false
+        field: { label: Nota, name: nota, widget: text }
+        hint: "No texto, marque a chamada com ((1)), ((2))…; o conteúdo da nota vai aqui, na mesma ordem."
+      - { label: Texto, name: body, widget: markdown, required: false }
+      - { label: Rascunho, name: rascunho, widget: boolean, default: false, required: false }
+
+  - name: cursos
+    label: Cursos
+    label_singular: Curso
+    description: Cursos da home e da página Cursos, na ordem do campo Ordem.
+    folder: src/cursos
+    extension: md
+    format: frontmatter
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    identifier_field: titulo
+    summary: "{{ordem}} · {{titulo}}"
+    sortable_fields: [ordem, titulo]
+    fields:
+      - { label: Título, name: titulo, widget: string }
+      - { label: Área, name: area, widget: string, hint: "Vira um filtro na home e na página Cursos." }
+      - { label: Formato, name: formato, widget: string, hint: "Ex.: Gravado · 10h · Prático" }
+      - { label: Quando, name: quando, widget: string, hint: "Ex.: Em 2027" }
+      - { label: Descrição, name: descricao, widget: text }
+      - { label: Imagem, name: imagem, widget: image }
+      - { label: Ordem, name: ordem, widget: number, value_type: int, default: 9 }
+      - { label: Link de inscrição, name: link_inscricao, widget: string, required: false, hint: "Link da página de vendas (Hotmart). Em branco, o curso aparece como \"Em breve\" com o botão \"Quero ser avisado\"." }
+      - { label: Ocultar, name: oculto, widget: boolean, default: false, required: false }
+
+  - name: equipe
+    label: Quem ensina
+    label_singular: Professor
+    description: Professores da home, da página Quem ensina e dos autores dos artigos.
+    folder: src/equipe
+    extension: md
+    format: frontmatter
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    identifier_field: nome
+    summary: "{{ordem}} · {{nome}}"
+    sortable_fields: [ordem, nome]
+    fields:
+      - { label: Nome, name: nome, widget: string }
+      - { label: Nome nos artigos, name: nome_assinatura, widget: string, required: false, hint: "Se for diferente (ex.: nome completo). Em branco, usa o Nome." }
+      - { label: Ordem, name: ordem, widget: number, value_type: int, default: 9 }
+      - { label: Foto, name: foto, widget: image, hint: "Retrato vertical (4:5), no mesmo padrão das demais." }
+      - { label: Instagram, name: instagram, widget: string, required: false, hint: "Endereço completo do perfil. Em branco, o card fica sem Instagram." }
+      - { label: Minibio, name: minibio, widget: text }

@@ -1,0 +1,185 @@
+---
+permalink: professores.html
+---
+{% raw %}<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quem ensina | Empresarial Direito</title>
+<meta name="description" content="Conheça os professores da Empresarial Direito.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff;font-family:"Hanken Grotesk",system-ui,sans-serif;color:#001250;-webkit-font-smoothing:antialiased}
+::selection{background:#C4FF00;color:#001250}
+a:focus-visible{outline:2px solid #C4FF00;outline-offset:3px}
+.ah{position:sticky;top:0;z-index:5;background:rgba(255,255,255,0.96);border-bottom:1px solid #E4E4E4;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.ah-in{max-width:1180px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.ah-logo img{display:block;height:46px;width:auto}
+.ah-nav{display:flex;align-items:center;gap:22px}
+.ah-nav a{color:#001250;text-decoration:none;font-size:15px;font-weight:700}
+.ah-nav a.ah-btn{border:1.5px solid #001250;border-radius:4px;padding:10px 16px}
+.art{max-width:720px;margin:0 auto;padding:64px 24px 40px}
+.art-back{display:inline-flex;align-items:center;gap:8px;color:#017A70;text-decoration:none;font-size:15px;font-weight:700}
+.art-kicker{display:block;margin-top:36px;font-size:15px;font-weight:700;color:#017A70}
+.art h1{margin:14px 0 0;font-weight:800;font-size:clamp(32px,4.2vw,48px);line-height:1.08;letter-spacing:-0.03em;text-wrap:balance}
+.art-lede{margin:22px 0 0;font-size:21px;line-height:1.5;color:#3E4868;font-weight:500}
+.art-by{margin-top:30px;padding:18px 0;border-top:1px solid #E4E4E4;border-bottom:1px solid #E4E4E4;display:flex;align-items:center;gap:14px}
+.art-by img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center top}
+.art-by strong{display:block;font-size:16px}
+.art-by span{font-size:14px;color:#5A6482}
+.art-body{margin-top:40px;font-family:"Source Serif 4",Georgia,serif;font-size:19.5px;line-height:1.72;color:#1D2547}
+.art-body p{margin:0 0 1.15em}
+.art-body h2{margin:1.9em 0 .7em;font-family:"Hanken Grotesk",system-ui,sans-serif;font-weight:800;font-size:25px;line-height:1.2;letter-spacing:-0.015em;color:#001250}
+.art-body h3{margin:1.5em 0 .5em;font-family:"Hanken Grotesk",system-ui,sans-serif;font-weight:800;font-size:20px;line-height:1.25;color:#001250}
+.art-src{margin-top:2em !important;padding-top:18px;border-top:1px solid #E4E4E4;font-family:"Hanken Grotesk",system-ui,sans-serif;font-size:15px;font-style:italic;color:#5A6482}
+.art-bio{display:flex;gap:18px;align-items:flex-start;margin:40px 0 0;padding:24px;border:1px solid #E4E4E4;border-radius:8px;font-family:"Hanken Grotesk",system-ui,sans-serif}
+.art-bio img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.art-bio p{margin:0;font-size:15px;line-height:1.6;color:#4B5575}
+.art-bio strong{display:block;font-size:16px;color:#001250;margin-bottom:4px}
+.fn{font-family:"Hanken Grotesk",system-ui,sans-serif;font-size:.62em;line-height:0;font-weight:700;margin-left:1px}
+.fn a{color:#017A70;text-decoration:none;padding:0 2px}
+.fn a:hover{text-decoration:underline}
+.art-notes{margin-top:56px;padding-top:28px;border-top:1px solid #E4E4E4}
+.art-notes h2{margin:0 0 18px;font-size:18px;font-weight:800}
+.art-notes ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:12px}
+.art-notes li{font-size:14.5px;line-height:1.6;color:#3E4868;scroll-margin-top:90px;overflow-wrap:anywhere}
+.art-notes li a{color:#017A70}
+.art-notes .back{margin-left:6px;text-decoration:none;font-weight:700}
+.art-scan{margin:36px 0 0;display:flex;flex-direction:column;gap:28px}
+.art-scan figure{margin:0}
+.art-scan figure{max-width:470px;width:100%;margin:0 auto}
+.art-scan img{display:block;width:100%;height:auto;border:1px solid #E4E4E4;border-radius:4px;box-shadow:0 1px 2px rgba(0,18,80,.06)}
+.art-scan figcaption{margin-top:8px;font-size:13.5px;color:#5A6482}
+.art-cta{margin:56px 0 0;background:#F1F2F5;border-radius:6px;padding:32px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 28px}
+.art-cta strong{display:block;font-size:22px;font-weight:800;letter-spacing:-0.01em}
+.art-cta span{display:block;margin-top:6px;font-size:15.5px;color:#4B5575}
+.art-cta a{display:inline-flex;align-items:center;height:48px;padding:0 22px;border-radius:4px;background:#001250;color:#ffffff;text-decoration:none;font-weight:700;font-size:15px}
+.af{margin-top:72px;background:#001250;color:#C9CFE0}
+.af-in{max-width:1180px;margin:0 auto;padding:28px 32px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:14px}
+.af a{color:#ffffff;text-decoration:none;font-weight:400}
+.art [id^="ref-"]{scroll-margin-top:110px}
+@media (max-width:640px){.ah-in{padding:12px 20px}.ah-logo img{height:38px}.ah-nav{gap:14px}.ah-nav .hide-sm{display:none}.art{padding:40px 20px 24px}.art-body{font-size:18px}.art-lede{font-size:19px}.art-cta{padding:24px 22px}}
+
+[hidden]{display:none !important}
+.pg,.pg *{box-sizing:border-box}
+.pg{max-width:1244px;margin:0 auto;padding:64px 32px 24px}
+.pg-top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;padding-bottom:28px;border-bottom:1px solid #E4E4E4}
+.pg-top h1{margin:0 0 12px;font-family:"Hanken Grotesk",system-ui,sans-serif;font-weight:800;font-size:clamp(40px,4.6vw,60px);line-height:1.02;letter-spacing:-0.03em;color:#001250}
+.pg-top p{margin:0;font-size:18px;line-height:1.6;color:#3E4868;max-width:640px}
+.vh{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:900px){.pg{padding:40px 20px 8px}}
+
+.qe-grid{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:48px 28px;font-family:"Hanken Grotesk",system-ui,sans-serif}
+.qe-card{display:flex;flex-direction:column;gap:20px}
+.qe-photo{position:relative;aspect-ratio:4/5;border-radius:4px;overflow:hidden;background:#E8EBF2}
+.qe-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.qe-head{display:flex;flex-direction:column;gap:4px}
+.qe-role{font-size:13.5px;font-weight:700;color:#017A70}
+.qe-line{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.qe-name{margin:0;font-weight:800;font-size:24px;line-height:1.2;letter-spacing:-0.01em;color:#001250}
+.qe-ig{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:#017A70 !important;text-decoration:none}
+.qe-ig:hover{text-decoration:underline}
+.qe-bio{margin:0;font-size:16px;line-height:1.6;color:#4B5575}
+.qe-soon{margin-top:56px;padding:28px 32px;border:1.5px dashed #C9CDD8;border-radius:8px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;font-family:"Hanken Grotesk",system-ui,sans-serif}
+.qe-soon p{margin:0;font-size:17px;line-height:1.6;color:#3E4868;max-width:620px}
+.qe-soon a{background:#001250;color:#fff !important;text-decoration:none;font-weight:700;font-size:15px;padding:13px 20px;border-radius:4px;white-space:nowrap}
+.qe-soon a:hover{background:#0A2370}
+@media (max-width:1100px){.qe-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){
+ .qe-grid{grid-template-columns:1fr;gap:28px;margin-top:28px}
+ .qe-card{display:grid;grid-template-columns:104px 1fr;column-gap:18px;row-gap:14px;align-items:center}
+ .qe-photo{aspect-ratio:1}.qe-photo img{transform:scale(1.55);transform-origin:50% 6%}
+ .qe-bio{grid-column:1 / -1;font-size:15.5px}.qe-name{font-size:21px}
+ .qe-soon{padding:24px 20px;margin-top:36px}
+}
+
+.af-l{display:inline-flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+.ed-hdr{font-family:'Hanken Grotesk',system-ui,sans-serif}
+.ed-hdr a{color:#001250}.ed-hdr a:hover{color:#017A70}
+.ed-hdr,.ed-hdr *{box-sizing:border-box !important}
+.ed-hdr a[aria-current="page"]{border-bottom-color:#029B8E !important}
+html{scroll-behavior:smooth}
+.nav-burger{display:none}
+@media (max-width:1180px){.nav-main{display:none !important}.nav-burger{display:inline-flex}.aa-txt{display:none}}
+@media (min-width:1181px){.hdr-in{flex-wrap:nowrap !important}}
+@media (min-width:1181px) and (max-width:1320px){.hdr-in{column-gap:28px !important}.nav-main{column-gap:24px !important}.aa-lbl{display:none}}
+@media (max-width:640px){.ed-hdr .hide-sm{display:none !important}}
+@media (min-width:1181px){.mnav{display:none !important}}
+@media (max-width:640px){.hdr-in{padding:12px 20px !important;gap:12px 16px !important;flex-wrap:nowrap !important}.hdr-logo{height:44px !important}.mnav{padding:4px 20px 16px !important}}
+</style>
+<meta property="og:site_name" content="Empresarial Direito">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Quem ensina | Empresarial Direito">
+<meta property="og:description" content="Conheça os professores da Empresarial Direito.">
+<meta property="og:url" content="https://empresarialdireito.com.br/professores">
+<meta property="og:image" content="https://empresarialdireito.com.br/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Empresarial Direito: Direito Empresarial na prática.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://empresarialdireito.com.br/professores">
+</head>
+<body>
+  <header class="ed-hdr" style="position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.97); border-bottom: 1px solid #E4E4E4; box-shadow: 0 6px 24px rgba(0,18,80,0.06); backdrop-filter: saturate(1.4) blur(8px)">
+    <div class="hdr-in" style="max-width: 1280px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px">
+      <a href="index.html" style="display: inline-flex; padding: 4px 0; flex: 0 0 auto">
+        <img src="/assets/img/logo-color.png" alt="Empresarial Direito" class="hdr-logo" style="height: 54px; width: auto; display: block">
+      </a>
+      <nav aria-label="Principal" class="nav-main" style="flex: 1 1 auto; display: flex; flex-wrap: nowrap; align-items: center; justify-content: center; gap: 0 28px; white-space: nowrap">
+        <a href="index.html#sobre" style="color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Sobre</a>
+        <a href="index.html#cursos" style="display: inline-flex; align-items: center; gap: 6px; color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Cursos<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></a>
+        <a href="index.html#empresas" style="color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Treinamentos</a>
+        <a href="professores.html" aria-current="page" style="color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Quem ensina</a>
+        <a href="conteudos.html" style="color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Conteúdos</a>
+        <a href="/noticias.html" style="color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Notícias</a>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 12px; flex: 0 0 auto; margin-left: auto">
+        <a href="index.html#cursos" aria-label="Buscar cursos e conteúdos" class="hide-sm" style="width: 44px; height: 44px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: #001250; background: #F1F2F5">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+        </a>
+        <a href="/area-do-aluno" style="display: inline-flex; align-items: center; gap: 10px; color: #001250; text-decoration: none; font-size: 15px; font-weight: 700; padding: 11px 18px; border: 1.5px solid #001250; border-radius: 4px">
+          <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg><span class="aa-txt aa-lbl">Área do aluno</span></a>
+        <a href="contato.html" style="display: inline-flex; align-items: center; gap: 10px; color: #ffffff; background: #001250; text-decoration: none; font-size: 15px; font-weight: 700; padding: 12.5px 20px; border-radius: 4px">
+          <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v10H8l-4 4z"></path></svg><span class="aa-txt">Contato</span></a>
+        <button type="button" id="ed-burger" class="nav-burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="ed-mnav" style="width: 44px; height: 44px; border: 1.5px solid #001250; border-radius: 4px; background: #ffffff; color: #001250; align-items: center; justify-content: center; cursor: pointer">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="ed-mnav" aria-label="Menu" class="mnav" style="display: none; border-top: 1px solid #E4E4E4; background: #ffffff; padding: 8px 32px 20px">
+      <a href="index.html#sobre" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0; border-bottom: 1px solid #E4E4E4">Sobre</a>
+      <a href="index.html#cursos" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0; border-bottom: 1px solid #E4E4E4">Cursos</a>
+      <a href="index.html#empresas" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0; border-bottom: 1px solid #E4E4E4">Treinamentos</a>
+      <a href="professores.html" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0; border-bottom: 1px solid #E4E4E4">Quem ensina</a>
+      <a href="conteudos.html" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0; border-bottom: 1px solid #E4E4E4">Conteúdos</a>
+      <a href="/noticias.html" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0;">Notícias</a>
+    </nav>
+  </header>
+<main class="pg">
+<div class="pg-top"><div><h1>Quem ensina</h1><p>Os cursos e treinamentos da Empresarial Direito são conduzidos por quem vive o Direito Empresarial no dia a dia.</p></div></div>
+<ul class="qe-grid">{% endraw %}{% for f in site.equipe %}<li class="qe-card">
+<div class="qe-photo"><img src="{{ f.photo }}" alt="Foto de {{ f.name }}"></div>
+<div class="qe-head">
+<div class="qe-line"><h2 class="qe-name">{{ f.name }}</h2>{% if f.hasIg %}<a class="qe-ig" href="{{ f.url }}" target="_blank" rel="noopener" aria-label="Instagram de {{ f.name }}: {{ f.handle }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg>{{ f.handle }}</a>{% endif %}</div></div>
+<p class="qe-bio">{{ f.bio }}</p>
+</li>{% endfor %}{% raw %}</ul>
+<div class="qe-soon"><p>Em breve, novos professores vão se juntar à Empresarial Direito para ampliar os temas dos cursos e treinamentos que oferecemos.</p><a href="contato.html?assunto=parceria">Quero ensinar com vocês</a></div>
+</main>
+<footer class="af"><div class="af-in"><span class="af-l"><span>© 2026 Empresarial Direito</span><a href="politica-de-privacidade.html">Política de privacidade</a></span><span class="af-l"><a href="mailto:empresarialdireitoblog@gmail.com">empresarialdireitoblog@gmail.com</a><a href="https://www.instagram.com/empresarial.direito/" target="_blank" rel="noopener">@empresarial.direito</a></span></div></footer>
+
+<script>
+(function(){
+  var burger=document.getElementById('ed-burger'), mnav=document.getElementById('ed-mnav');
+  if(!burger||!mnav) return;
+  burger.addEventListener('click', function(){
+    var open = mnav.style.display !== 'block';
+    mnav.style.display = open ? 'block' : 'none';
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+})();
+</script>
+</body>
+</html>
+{% endraw %}

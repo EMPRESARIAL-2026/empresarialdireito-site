@@ -1,0 +1,726 @@
+---
+permalink: index.html
+eleventyExcludeFromCollections: true
+---
+{% raw %}<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Empresarial Direito | Cursos e treinamentos em Direito Empresarial</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 fill=%22%23001250%22/><text x=%2216%22 y=%2223%22 font-family=%22Georgia%22 font-size=%2218%22 fill=%22%23029B8E%22 text-anchor=%22middle%22>ED</text></svg>">
+<meta name="description" content="Cursos, aulas e conteúdos sobre Direito Empresarial: societário, propriedade intelectual, mercado de capitais, contratos e mais.">
+<meta name="theme-color" content="#001250">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&amp;family=Hanken+Grotesk:wght@400;500;600;700;800&amp;family=Montserrat:wght@800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#001250}a:hover{color:#017A70}
+*{box-sizing:border-box}
+input,select,button{font-family:'Hanken Grotesk',system-ui,sans-serif}
+:focus-visible{outline:2px solid #C4FF00;outline-offset:3px}
+input:focus-visible,select:focus-visible{outline:2px solid #029B8E;outline-offset:2px}
+::selection{background:#C4FF00;color:#001250}
+
+.art-track::-webkit-scrollbar{display:none}
+.art-card{flex:0 0 calc((100% - 48px) / 3);scroll-snap-align:start;min-width:0}
+.art-card-s{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.art-card:hover .art-card-t{color:#017A70 !important}
+.art-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:2}
+.art-prev{left:-68px}.art-next{right:-68px}@media (max-width:1400px){.art-car{padding:0 60px}.art-prev{left:0}.art-next{right:0}}@media (max-width:640px){.art-car{padding:0}}
+.art-arrow:disabled{opacity:0;pointer-events:none}
+.art-arrow:hover{background:#001250 !important;color:#ffffff !important}
+@media (max-width:1000px){.art-card{flex-basis:calc((100% - 24px) / 2)}}
+@media (max-width:640px){.art-card{flex-basis:86%}.art-arrow{width:40px !important;height:40px !important}.art-prev{left:-14px}.art-next{right:-14px}}
+@media (max-width:1100px){.eq-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
+@media (max-width:640px){.eq-grid{grid-template-columns:1fr !important}}
+@media (max-width:640px){.sobre-h2{font-size:min(30px, 7.5vw) !important}.eq-name{flex-basis:100%;margin-right:0 !important;font-size:21px !important}.eq-ig{border-left:0 !important;padding-left:13px !important}.eq-card{display:grid !important;grid-template-columns:104px 1fr;column-gap:18px;row-gap:14px !important;align-items:center}.eq-photo{width:104px;aspect-ratio:1 !important}.eq-photo img{transform:scale(1.55);transform-origin:50% 6%}.eq-txt{display:contents !important}.eq-head{grid-column:2}.eq-card sc-if,.eq-card > :not(.eq-photo):not(.eq-txt){display:contents}.eq-bio{grid-column:1 / -1;font-size:15.5px !important}}
+@media (max-width:640px){#sobre > div > div,.art-sec > div,#cursos > div,#empresas > div,#professores > div,#conteudos > div{padding-top:52px !important;padding-bottom:56px !important;padding-left:20px !important;padding-right:20px !important;row-gap:28px !important}#sobre > div:first-child > div{padding-top:68px !important}#sobre > div:first-child > div > div:nth-child(2) > p:first-child{font-size:19px !important}#newsletter > div{padding:44px 20px 48px !important;row-gap:24px !important}.sec-head{position:relative;flex-wrap:nowrap !important}#cursos .sec-link{position:absolute;right:0;top:2px;padding:6px 0 !important;font-size:15px !important}#cursos .sec-head h2{padding-right:110px}.art-track,.crs-track{align-items:flex-start !important}.sec-acts{gap:0 !important}.sec-ig{display:none !important}}
+@media (max-width:640px){.art-line{display:inline !important;white-space:normal !important}.art-line:not(:last-child)::after{content:" "}.art-quote{text-wrap:pretty}}
+@media (max-width:640px){#crs-prev,#crs-next,.art-arrow{display:none !important}div:has(> #crs-prev){display:none !important}}
+.sobre-sub .rot{display:inline-block;vertical-align:top;height:1.3em;width:15em;overflow:hidden}.sobre-sub .rot-w{font-size:1em !important;line-height:1.3 !important;color:#001250}
+section[id]{scroll-margin-top:91px}@media (max-width:640px){section[id]{scroll-margin-top:77px}}
+.nav-burger{display:none}
+@media (max-width:1180px){.nav-main{display:none !important}.nav-burger{display:inline-flex}.aa-txt{display:none}}
+@media (min-width:1181px){.hdr-in{flex-wrap:nowrap !important}}
+@media (min-width:1181px) and (max-width:1320px){.hdr-in{column-gap:28px !important}.nav-main{column-gap:24px !important}.aa-lbl{display:none}}
+@media (max-width:640px){.hide-sm{display:none !important}}
+@media (min-width:1181px){.mnav{display:none !important}}
+@keyframes carfill{from{width:0}to{width:100%}}
+#inicio:has(:focus-visible) .car-fill{animation-play-state:paused !important}
+@media (prefers-reduced-motion: reduce){.car-fill{animation:none !important}[aria-current="true"] .car-fill{width:100% !important}}
+@media (min-width:1141px){.art-line{white-space:nowrap}.car-left{max-width:min(760px, calc(100% - min(380px, max(240px, 25vw)) - 64px)) !important}}
+@media (max-width:1140px){.car-logo{display:none}}
+.crs-track{scrollbar-width:none}.crs-track::-webkit-scrollbar{display:none}
+.crs-card{flex:0 0 calc((100% - 56px) / 3);scroll-snap-align:start}
+@media (max-width:1000px){.crs-card{flex-basis:calc((100% - 28px) / 2)}}
+@media (max-width:640px){.crs-card{flex-basis:85%}}
+@media (max-width:640px){.sig-line{display:none}}
+@media (max-width:640px){.hdr-in{padding:12px 20px !important;gap:12px 16px !important;flex-wrap:nowrap !important}.hdr-logo{height:44px !important}.mnav{padding:4px 20px 16px !important}[data-slide-inner]{padding:48px 20px 104px !important;min-height:0 !important}.car-nav{padding:0 20px 16px !important;gap:14px !important}.car-lbl{font-size:13px !important}}
+.hs-0,.hs-1,.hs-2,.hs-3{background-color:#001250;background-size:cover;background-position:center 40%}
+.hs-1{background-image:linear-gradient(90deg,rgba(0,18,80,0.95) 0%,rgba(0,18,80,0.88) 50%,rgba(0,18,80,0.70) 100%),url(/assets/img/hero-towers.jpg)}
+.hs-0{background-image:linear-gradient(90deg,rgba(0,18,80,0.94) 0%,rgba(0,18,80,0.80) 42%,rgba(0,18,80,0.42) 100%),url(/assets/img/hero-proposito-2.jpg)}
+.hs-2{background-image:linear-gradient(90deg,rgba(0,18,80,0.94) 0%,rgba(0,18,80,0.80) 42%,rgba(0,18,80,0.42) 100%),url(/assets/img/hero-cursos.jpg)}
+.hs-3{background-image:linear-gradient(90deg,rgba(0,18,80,0.94) 0%,rgba(0,18,80,0.80) 42%,rgba(0,18,80,0.42) 100%),url(/assets/img/hero-reuniao-blur.jpg)}
+input::placeholder{color:#8A91A8}
+.art-t{cursor:default;outline:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.rot{display:block;position:relative;height:1.12em;overflow:hidden;padding-left:4px;margin-left:-4px}
+.rot-w{position:absolute;left:4px;top:0;white-space:nowrap;padding:0 4px;margin-left:-4px;background:linear-gradient(transparent 58%,#C4FF00 58%,#C4FF00 92%,transparent 92%);opacity:0;transform:translateY(100%);animation:rotw 16s cubic-bezier(.2,.7,.2,1) infinite both}
+.rot-w:nth-child(2){animation-delay:2s}.rot-w:nth-child(3){animation-delay:4s}.rot-w:nth-child(4){animation-delay:6s}.rot-w:nth-child(5){animation-delay:8s}.rot-w:nth-child(6){animation-delay:10s}.rot-w:nth-child(7){animation-delay:12s}.rot-w:nth-child(8){animation-delay:14s}
+@keyframes rotw{0%{opacity:0;transform:translateY(100%)}2.19%,10.31%{opacity:1;transform:translateY(0)}14.69%,100%{opacity:0;transform:translateY(-100%)}}
+@media (prefers-reduced-motion: reduce){.rot-w{animation:none}.rot-w:first-child{opacity:1;transform:none}}
+@media (max-width:640px){.rot-w{font-size:1em;line-height:1.12}}
+
+
+
+
+.art-t:focus-visible{outline:2px solid #C4FF00;outline-offset:3px}
+.art-sec:has(.art-t:hover) .art-n,.art-sec:has(.art-t:focus-visible) .art-n,.art-sec:has(.art-n:hover) .art-n{opacity:.4}
+.art-sec:has(.art-t1:hover) .art-n1,.art-sec:has(.art-t1:focus-visible) .art-n1,.art-n1:hover,
+.art-sec:has(.art-t2:hover) .art-n2,.art-sec:has(.art-t2:focus-visible) .art-n2,.art-n2:hover,
+.art-sec:has(.art-t3:hover) .art-n3,.art-sec:has(.art-t3:focus-visible) .art-n3,.art-n3:hover{opacity:1 !important;background:rgba(255,255,255,0.08);border-top-color:#C4FF00 !important}
+.art-sec:has(.art-t1:hover) .art-n1 .art-num,.art-sec:has(.art-t1:focus-visible) .art-n1 .art-num,.art-n1:hover .art-num,
+.art-sec:has(.art-t2:hover) .art-n2 .art-num,.art-sec:has(.art-t2:focus-visible) .art-n2 .art-num,.art-n2:hover .art-num,
+.art-sec:has(.art-t3:hover) .art-n3 .art-num,.art-sec:has(.art-t3:focus-visible) .art-n3 .art-num,.art-n3:hover .art-num{color:#C4FF00 !important}
+.art-t:hover,.art-t:focus-visible,.art-sec:has(.art-n1:hover) .art-t1,.art-sec:has(.art-n2:hover) .art-t2,.art-sec:has(.art-n3:hover) .art-t3{background:rgba(196,255,0,0.14);text-decoration-color:#C4FF00 !important}
+</style>
+<style>html{scroll-behavior:smooth} @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}} [hidden]{display:none !important}</style>
+<meta property="og:site_name" content="Empresarial Direito">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Empresarial Direito | Cursos e treinamentos em Direito Empresarial">
+<meta property="og:description" content="Cursos, aulas e conteúdos sobre Direito Empresarial: societário, propriedade intelectual, mercado de capitais, contratos e mais.">
+<meta property="og:url" content="https://empresarialdireito.com.br/">
+<meta property="og:image" content="https://empresarialdireito.com.br/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Empresarial Direito: Direito Empresarial na prática.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://empresarialdireito.com.br/">
+{% endraw %}<style>.nw-strip-tt,.nw-card-t{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}.nw-card-s{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}.nw-strip-i:hover .nw-strip-tt,.nw-card:hover .nw-card-t{color:#017A70 !important}.nw-card:focus-visible,.nw-strip-i:focus-visible{outline:2px solid #029B8E;outline-offset:3px}@media (max-width:1100px){.nw-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.nw-strip-in{grid-template-columns:1fr 1fr 1fr !important}.nw-strip-h{grid-column:1 / -1;flex-direction:row !important;justify-content:space-between;align-items:center}}@media (max-width:640px){.nw-grid{grid-template-columns:1fr !important}.nw-strip-in{grid-template-columns:1fr !important;padding:18px 20px !important;gap:14px !important}.nw-strip-i{padding-left:0 !important;border-left:none !important;padding-top:12px;border-top:1px solid #EEF0F4}.nw-strip-i:nth-of-type(n+3){display:none !important}#noticias>div{padding:48px 20px 8px !important}}</style>{% raw %}
+</head>
+<body>
+<div style="font-family: 'Hanken Grotesk', system-ui, sans-serif; color: #001250; background: #ffffff; width: 100%; min-height: 100vh; overflow-x: clip">
+
+  <!-- HEADER -->
+  <header style="position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.97); border-bottom: 1px solid #E4E4E4; box-shadow: 0 6px 24px rgba(0,18,80,0.06); backdrop-filter: saturate(1.4) blur(8px)">
+    <div class="hdr-in" style="max-width: 1280px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px">
+      <a href="#inicio" style="display: inline-flex; padding: 4px 0; flex: 0 0 auto">
+        <img src="/assets/img/logo-color.png" alt="Empresarial Direito" class="hdr-logo" style="height: 54px; width: auto; display: block">
+      </a>
+      <nav aria-label="Principal" class="nav-main" style="flex: 1 1 auto; display: flex; flex-wrap: nowrap; align-items: center; justify-content: center; gap: 0 28px; white-space: nowrap">
+        <a href="#sobre" style="color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Sobre</a>
+        <a href="#cursos" style="display: inline-flex; align-items: center; gap: 6px; color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Cursos<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></a>
+        <a href="#empresas" style="color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Treinamentos</a>
+        <a href="professores.html" style="color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Quem ensina</a>
+        <a href="conteudos.html" style="color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Conteúdos</a>
+        <a href="/noticias.html" style="color: #001250; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 0; border-bottom: 2px solid transparent">Notícias</a>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 12px; flex: 0 0 auto; margin-left: auto">
+        <a href="#cursos" aria-label="Buscar cursos e conteúdos" class="hide-sm" style="width: 44px; height: 44px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: #001250; background: #F1F2F5">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+        </a>
+        <a href="/area-do-aluno" style="display: inline-flex; align-items: center; gap: 10px; color: #001250; text-decoration: none; font-size: 15px; font-weight: 700; padding: 11px 18px; border: 1.5px solid #001250; border-radius: 4px">
+          <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg><span class="aa-txt aa-lbl">Área do aluno</span></a>
+        <a href="contato.html" style="display: inline-flex; align-items: center; gap: 10px; color: #ffffff; background: #001250; text-decoration: none; font-size: 15px; font-weight: 700; padding: 12.5px 20px; border-radius: 4px">
+          <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v10H8l-4 4z"></path></svg><span class="aa-txt">Contato</span></a>
+        <button type="button" id="ed-burger" class="nav-burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="ed-mnav" style="width: 44px; height: 44px; border: 1.5px solid #001250; border-radius: 4px; background: #ffffff; color: #001250; align-items: center; justify-content: center; cursor: pointer">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="ed-mnav" aria-label="Menu" class="mnav" style="display: none; border-top: 1px solid #E4E4E4; background: #ffffff; padding: 8px 32px 20px">
+      <a href="#sobre" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0; border-bottom: 1px solid #E4E4E4">Sobre</a>
+      <a href="#cursos" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0; border-bottom: 1px solid #E4E4E4">Cursos</a>
+      <a href="#empresas" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0; border-bottom: 1px solid #E4E4E4">Treinamentos</a>
+      <a href="professores.html" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0; border-bottom: 1px solid #E4E4E4">Quem ensina</a>
+      <a href="conteudos.html" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0; border-bottom: 1px solid #E4E4E4">Conteúdos</a>
+      <a href="/noticias.html" style="display: block; color: #001250; text-decoration: none; font-size: 17px; font-weight: 600; padding: 14px 0;">Notícias</a>
+    </nav>
+  </header>
+
+  <!-- HERO: carrossel -->
+  <section id="inicio" aria-roledescription="carousel" aria-label="Destaques" style="position: relative; color: #ffffff; background: #001250">
+    <div style="display: grid">
+      <div data-slide="0" class="hs-0" aria-roledescription="slide" aria-label="1 de 3" style="grid-area: 1 / 1; opacity: 1; visibility: visible; transition: opacity 0.9s">
+        <div data-slide-inner="0" style="max-width: 1280px; height: 100%; margin: 0 auto; padding: 72px 32px 128px; min-height: 520px; display: flex; align-items: center; transform: translateY(0); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1)">
+          <div class="car-left" style="width: 100%; max-width: 760px; display: flex; flex-direction: column; gap: 18px">
+            <span style="display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; color: #029B8E">Nosso propósito</span>
+            <h2 style="margin: 0; font-weight: 800; font-size: clamp(38px, 4.4vw, 62px); line-height: 1.02; letter-spacing: -0.035em; color: #ffffff; text-wrap: balance">Direito Empresarial na <span style="color: #C4FF00">prática</span>.</h2>
+            <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #D9DFEE; max-width: 620px">Do texto da lei aos casos reais: sociedades, contratos, marcas<br class="hide-sm"> e M&amp;A explicados com clareza e rigor técnico.</p>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-top: 10px">
+              <a href="#sobre" style="display: inline-flex; align-items: center; height: 52px; padding: 0 26px; border-radius: 4px; background: #029B8E; color: #001250; text-decoration: none; font-size: 16px; font-weight: 700">Conheça a Empresarial Direito</a>
+              <a href="#cursos" style="display: inline-flex; align-items: center; gap: 8px; color: #ffffff; text-decoration: none; font-size: 16px; font-weight: 600; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.4)">Ver os cursos<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-slide="1" class="hs-2" aria-roledescription="slide" aria-label="2 de 3" style="grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.9s, visibility 0s 0.9s">
+        <div data-slide-inner="1" style="max-width: 1280px; height: 100%; margin: 0 auto; padding: 72px 32px 128px; min-height: 520px; display: flex; align-items: center; transform: translateY(16px); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1)">
+          <div class="car-left" style="width: 100%; max-width: 760px; display: flex; flex-direction: column; gap: 18px">
+            <span style="display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; color: #029B8E">Cursos<span aria-hidden="true" style="width: 4px; height: 4px; border-radius: 50%; background: rgba(255,255,255,0.5); display: inline-block"></span><span style="color: #ffffff; background: #C31D40; font-size: 12px; padding: 4px 9px; border-radius: 3px">Inscrições em breve</span></span>
+            <h2 style="margin: 0; font-weight: 800; font-size: clamp(38px, 4.4vw, 62px); line-height: 1.02; letter-spacing: -0.035em; color: #ffffff; text-wrap: balance">Do caso real à <span style="color: #C4FF00">sala de aula</span>.</h2>
+            <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #D9DFEE; max-width: 620px">Cursos on-line com método, exemplos do dia a dia e material de apoio,<br class="hide-sm"> para aplicar o Direito Empresarial com segurança.</p>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-top: 10px">
+              <a href="#cursos" style="display: inline-flex; align-items: center; height: 52px; padding: 0 26px; border-radius: 4px; background: #029B8E; color: #001250; text-decoration: none; font-size: 16px; font-weight: 700">Ver todos os cursos</a>
+              <a href="#newsletter" style="display: inline-flex; align-items: center; gap: 8px; color: #ffffff; text-decoration: none; font-size: 16px; font-weight: 600; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.4)">Receber o aviso de inscrições<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-slide="2" class="hs-3" aria-roledescription="slide" aria-label="3 de 3" style="grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.9s, visibility 0s 0.9s">
+        <div data-slide-inner="2" style="max-width: 1280px; height: 100%; margin: 0 auto; padding: 72px 32px 128px; min-height: 520px; display: flex; align-items: center; transform: translateY(16px); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1)">
+          <div class="car-left" style="width: 100%; max-width: 760px; display: flex; flex-direction: column; gap: 18px">
+            <span style="display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; color: #029B8E">Treinamentos</span>
+            <h2 style="margin: 0; font-weight: 800; font-size: clamp(38px, 4.4vw, 62px); line-height: 1.02; letter-spacing: -0.035em; color: #ffffff; text-wrap: balance"><span style="color: #C4FF00">Sob medida</span> para escritórios e empresas.</h2>
+            <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #D9DFEE; max-width: 620px">Criamos o programa a partir das situações que a sua equipe<br class="hide-sm"> encontra no trabalho, com aulas presenciais ou on-line.</p>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-top: 10px">
+              <a href="contato.html?assunto=treinamento" style="display: inline-flex; align-items: center; height: 52px; padding: 0 26px; border-radius: 4px; background: #029B8E; color: #001250; text-decoration: none; font-size: 16px; font-weight: 700">Conversar sobre um treinamento</a>
+              <a href="#empresas" style="display: inline-flex; align-items: center; gap: 8px; color: #ffffff; text-decoration: none; font-size: 16px; font-weight: 600; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.4)">Como funciona<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="car-logo" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 0; right: 0; pointer-events: none">
+      <div style="max-width: 1280px; height: 100%; margin: 0 auto; padding: 0 32px 59px; display: flex; align-items: center; justify-content: flex-end">
+        <img src="/assets/img/logo-white.png" alt="" style="width: clamp(240px, 25vw, 380px); height: auto; display: block; transform: translateY(23.6%)">
+      </div>
+    </div>
+    <div class="car-nav-wrap" style="position: absolute; left: 0; right: 0; bottom: 0">
+      <div class="car-nav" role="group" aria-label="Escolher destaque" style="max-width: 1280px; margin: 0 auto; padding: 0 32px 22px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">
+        
+          <button type="button" data-dot="0" aria-label="Propósito, destaque 1 de 3" aria-current="true" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
+            <span style="display: block; height: 2px; background: rgba(255,255,255,0.22); position: relative; overflow: hidden">
+              <span class="car-fill" style="position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: #029B8E; animation: carfill 7s linear forwards"></span>
+            </span>
+            <span class="car-lbl" style="font-size: 14px; font-weight: 700; color: #ffffff; transition: color 0.4s">Propósito</span>
+          </button>
+        
+          <button type="button" data-dot="1" aria-label="Cursos, destaque 2 de 3" aria-current="false" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
+            <span style="display: block; height: 2px; background: rgba(255,255,255,0.22); position: relative; overflow: hidden">
+              <span class="car-fill" style="position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: #029B8E; animation: none"></span>
+            </span>
+            <span class="car-lbl" style="font-size: 14px; font-weight: 700; color: rgba(255,255,255,0.6); transition: color 0.4s">Cursos</span>
+          </button>
+        
+          <button type="button" data-dot="2" aria-label="Treinamentos, destaque 3 de 3" aria-current="false" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
+            <span style="display: block; height: 2px; background: rgba(255,255,255,0.22); position: relative; overflow: hidden">
+              <span class="car-fill" style="position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: #029B8E; animation: none"></span>
+            </span>
+            <span class="car-lbl" style="font-size: 14px; font-weight: 700; color: rgba(255,255,255,0.6); transition: color 0.4s">Treinamentos</span>
+          </button>
+        
+      </div>
+    </div>
+  </section>
+
+  {% endraw %}{% if site.noticias.length %}
+  <!-- NOTÍCIAS: faixa com as últimas manchetes -->
+  <section class="nw-strip" aria-labelledby="nw-strip-t" style="background: #ffffff; border-bottom: 1px solid #E4E4E4">
+    <div class="nw-strip-in" style="max-width: 1280px; margin: 0 auto; padding: 22px 32px; display: grid; grid-template-columns: 170px repeat(3, minmax(0, 1fr)); gap: 18px 32px; align-items: start">
+      <div class="nw-strip-h" style="display: flex; flex-direction: column; gap: 6px">
+        <h2 id="nw-strip-t" style="margin: 0; display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 17px; color: #001250"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #029B8E; display: inline-block"></span>Últimas notícias</h2>
+        <a href="/noticias.html" style="font-size: 14px; font-weight: 700; color: #017A70; text-underline-offset: 4px">Ver todas</a>
+      </div>
+      {% for n in site.noticias | batch(3) | first %}
+      <a href="{{ n.link }}" target="_blank" rel="noopener" class="nw-strip-i" style="display: flex; flex-direction: column; gap: 5px; text-decoration: none; color: #001250; padding-left: 20px; border-left: 1px solid #E4E4E4">
+        <span style="font-size: 12.5px; font-weight: 700; color: #017A70">{{ n.tema }}</span>
+        <span class="nw-strip-tt" style="font-weight: 700; font-size: 15.5px; line-height: 1.35; color: #001250">{{ n.title }}</span>
+        <span style="font-size: 13px; color: #5A6482">{{ n.source }} · {{ n.dateShort }}<span class="vh"> (abre em nova aba)</span></span>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}{% raw %}
+
+  <!-- SOBRE: quem somos (claro) + método com o art. 966 (escuro) -->
+  <section id="sobre">
+    <div style="background: #ffffff">
+      <div style="max-width: 1280px; margin: 0 auto; padding: 88px 32px 80px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px 72px">
+        <div style="flex: 1 1 540px; min-width: 0; position: relative">
+          <span style="position: absolute; left: 0; bottom: calc(100% + 16px); font-size: 14px; font-weight: 700; color: #017A70; letter-spacing: 0.2px; white-space: nowrap">Sobre a Empresarial Direito</span>
+          <h2 class="sobre-h2" style="margin: 0; font-weight: 800; font-size: clamp(34px, 3.8vw, 50px); line-height: 1.06; letter-spacing: -0.03em; color: #001250">O Direito Empresarial<br> que queríamos aprender,<br> hoje ensinamos.</h2>
+          <p class="sobre-sub" style="margin: 22px 0 0; font-weight: 700; font-size: clamp(20px, 2vw, 26px); line-height: 1.3; letter-spacing: -0.01em; color: #3E4868">Temas como <span class="rot" aria-hidden="true"><span class="rot-w">acordo de sócios.</span><span class="rot-w">contratos empresariais.</span><span class="rot-w">registro de marca.</span><span class="rot-w">planejamento tributário.</span><span class="rot-w">holding familiar.</span><span class="rot-w">governança.</span><span class="rot-w">M&amp;A.</span><span class="rot-w">recuperação judicial.</span></span><span class="vh">acordo de sócios, contratos empresariais, registro de marca, planejamento tributário, holding familiar, governança, M&amp;A e recuperação judicial.</span></p>
+        </div>
+        <div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+          <p style="margin: 0; font-size: 22px; line-height: 1.5; color: #001250; font-weight: 500">A Empresarial Direito surgiu em 2020, quando a pandemia levou as aulas para as telas. A ideia era explicar o Direito Empresarial como gostaríamos de ter aprendido: com clareza e a partir da prática de quem vive essa área.</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #4B5575">Hoje, no dia a dia da advocacia, acompanhamos de perto a rotina de empresas e escritórios na constituição e reorganização de sociedades, contratos, proteção de marcas, recuperação judicial, planejamento tributário e diversos outros temas do universo empresarial. É daí que vêm os temas dos nossos conteúdos, cursos e treinamentos, com o rigor técnico de quem verdadeiramente atua nesses casos.</p>
+        </div>
+      </div>
+    </div>
+    <div class="hs-1 art-sec" style="color: #ffffff">
+      <div style="max-width: 1280px; margin: 0 auto; padding: 80px 32px 84px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px 48px">
+        <div style="flex: 1 1 620px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+          <span style="font-size: 14px; font-weight: 700; color: #029B8E; letter-spacing: 0.2px">Nosso método</span>
+          <h2 style="margin: 0 0 22px; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.06; font-weight: 800; letter-spacing: -0.03em; color: #ffffff">Do texto da lei à prática.</h2>
+          <span style="font-family: 'Source Serif 4', Georgia, serif; font-style: italic; font-size: 15px; color: #9FB0DA">Código Civil · Parte Especial, Livro II, Do Direito de Empresa</span>
+          <blockquote class="art-quote" style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-optical-sizing: auto; font-weight: 500; font-size: clamp(21px, 2.15vw, 29px); line-height: 1.28; letter-spacing: -0.015em; color: #ffffff"><span class="art-line" style="display: block"><span style="font-weight: 700; color: #C4FF00">Art. 966.</span> Considera-se empresário quem exerce</span><span class="art-line" style="display: block"><span class="art-t art-t1" tabindex="0" aria-describedby="art-n1" style="text-decoration: underline; text-decoration-color: rgba(2,155,142,0.9); text-decoration-thickness: 1.5px; text-underline-offset: 6px; border-radius: 3px; transition: background-color 0.25s, text-decoration-color 0.25s">profissionalmente</span><sup style="font-family: 'Hanken Grotesk', sans-serif; font-size: 12px; font-weight: 700; color: #029B8E; vertical-align: super; padding-left: 2px">1</sup> <span class="art-t art-t2" tabindex="0" aria-describedby="art-n2" style="text-decoration: underline; text-decoration-color: rgba(2,155,142,0.9); text-decoration-thickness: 1.5px; text-underline-offset: 6px; border-radius: 3px; transition: background-color 0.25s, text-decoration-color 0.25s">atividade econômica organizada</span><sup style="font-family: 'Hanken Grotesk', sans-serif; font-size: 12px; font-weight: 700; color: #029B8E; vertical-align: super; padding-left: 2px">2</sup></span><span class="art-line" style="display: block">para a <span class="art-t art-t3" tabindex="0" aria-describedby="art-n3" style="text-decoration: underline; text-decoration-color: rgba(2,155,142,0.9); text-decoration-thickness: 1.5px; text-underline-offset: 6px; border-radius: 3px; transition: background-color 0.25s, text-decoration-color 0.25s">produção ou a circulação de bens ou de serviços</span><sup style="font-family: 'Hanken Grotesk', sans-serif; font-size: 12px; font-weight: 700; color: #029B8E; vertical-align: super; padding-left: 2px">3</sup>.</span></blockquote>
+          <p style="margin: 18px 0 0; display: flex; align-items: center; gap: 16px; font-size: 18px; line-height: 1.45; color: #E3E8F5"><span aria-hidden="true" class="sig-line" style="flex: 0 0 auto; width: 48px; height: 1px; background: #029B8E"></span><span>Todo o Direito Empresarial <strong style="font-weight: 700; color: #C4FF00">começa aqui</strong>. O resto, a gente explica.</span></p>
+        </div>
+        <aside aria-label="Notas ao artigo" style="flex: 0 1 420px; min-width: 260px; display: flex; flex-direction: column; gap: 12px">
+            <div id="art-n1" class="art-n art-n1" style="display: flex; gap: 12px; border-top: 1px solid rgba(255,255,255,0.2); padding: 12px 14px 10px; margin: 0 -14px; border-radius: 0 0 4px 4px; transition: background-color 0.25s, opacity 0.25s, border-color 0.25s">
+              <span class="art-num" style="flex: 0 0 auto; font-size: 13px; font-weight: 700; color: #029B8E; padding-top: 1px; transition: color 0.25s">1</span>
+              <div style="display: flex; flex-direction: column; gap: 4px">
+                <span style="font-size: 15px; font-weight: 700; line-height: 1.3; color: #ffffff">Profissionalmente</span>
+                <span style="font-size: 14px; line-height: 1.5; color: #C3CDE6">Exercício habitual e estável da atividade, aferido pelo modo como ela se apresenta, e não pela intenção de quem a exerce.</span>
+              </div>
+            </div>
+            <div id="art-n2" class="art-n art-n2" style="display: flex; gap: 12px; border-top: 1px solid rgba(255,255,255,0.2); padding: 12px 14px 10px; margin: 0 -14px; border-radius: 0 0 4px 4px; transition: background-color 0.25s, opacity 0.25s, border-color 0.25s">
+              <span class="art-num" style="flex: 0 0 auto; font-size: 13px; font-weight: 700; color: #029B8E; padding-top: 1px; transition: color 0.25s">2</span>
+              <div style="display: flex; flex-direction: column; gap: 4px">
+                <span style="font-size: 15px; font-weight: 700; line-height: 1.3; color: #ffffff">Atividade econômica organizada</span>
+                <span style="font-size: 14px; line-height: 1.5; color: #C3CDE6">Atividade que gera riqueza, com a organização dos fatores de produção (capital, trabalho, insumos e tecnologia) prevalecendo sobre o trabalho pessoal.</span>
+              </div>
+            </div>
+            <div id="art-n3" class="art-n art-n3" style="display: flex; gap: 12px; border-top: 1px solid rgba(255,255,255,0.2); padding: 12px 14px 10px; margin: 0 -14px; border-radius: 0 0 4px 4px; transition: background-color 0.25s, opacity 0.25s, border-color 0.25s">
+              <span class="art-num" style="flex: 0 0 auto; font-size: 13px; font-weight: 700; color: #029B8E; padding-top: 1px; transition: color 0.25s">3</span>
+              <div style="display: flex; flex-direction: column; gap: 4px">
+                <span style="font-size: 15px; font-weight: 700; line-height: 1.3; color: #ffffff">Bens ou serviços</span>
+                <span style="font-size: 14px; line-height: 1.5; color: #C3CDE6">Produção ou circulação de bens ou serviços para o mercado, da indústria ao comércio e à prestação de serviços.</span>
+              </div>
+            </div>
+          </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- CURSOS -->
+  <section id="cursos" style="background: #ffffff">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 56px 32px 84px; display: flex; flex-direction: column; gap: 40px">
+      <div class="sec-head" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <h2 style="margin: 0; font-weight: 800; font-size: clamp(36px, 4vw, 52px); line-height: 1.05; letter-spacing: -0.03em; color: #001250">Cursos</h2>
+          <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3E4868">Formação prática em Direito Empresarial, com professores que atuam na área.</p>
+        </div>
+        <a href="cursos.html" class="sec-link" style="font-size: 16px; font-weight: 700; color: #001250; padding: 12px 0; text-underline-offset: 6px">Ver catálogo</a>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px">
+      <div role="tablist" aria-label="Filtrar cursos por área" style="display: flex; flex-wrap: wrap; gap: 10px">
+        <button type="button" role="tab" class="ed-tab" data-tab="Todos" aria-selected="true" style="height: 44px; padding: 0 18px; border-radius: 999px; font-size: 15px; cursor: pointer">Todos</button>
+{% endraw %}{% for t in site.areasCursos %}<button type="button" role="tab" class="ed-tab" data-tab="{{ t }}" aria-selected="false" style="height: 44px; padding: 0 18px; border-radius: 999px; font-size: 15px; cursor: pointer">{{ t }}</button>{% endfor %}{% raw %}
+      </div>
+      <div style="display: flex; gap: 10px; flex: 0 0 auto; margin-left: auto">
+        <button type="button" id="crs-prev" aria-label="Cursos anteriores" aria-controls="crs-track" style="width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid #001250; background: #ffffff; color: #001250; display: flex; align-items: center; justify-content: center; cursor: pointer">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg>
+        </button>
+        <button type="button" id="crs-next" aria-label="Próximos cursos" aria-controls="crs-track" style="width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid #001250; background: #001250; color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+        </button>
+      </div>
+      </div>
+
+      <div id="crs-track" class="crs-track" role="region" aria-label="Cursos" style="display: flex; gap: 28px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding-bottom: 4px">
+        {% endraw %}{% for c in site.cursos %}
+          <article class="ed-course crs-card" data-area="{{c.area}}" style="border: 1px solid #E4E4E4; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; background: #ffffff">
+            <div style="position: relative; aspect-ratio: 16 / 9; background: #001250; overflow: hidden">
+              <img src="{{c.img}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+              {% if not c.link %}<span style="position: absolute; left: 16px; top: 16px; font-size: 12px; font-weight: 700; color: #ffffff; background: #C31D40; padding: 4px 9px; border-radius: 3px">Em breve</span>{% endif %}
+            </div>
+            <div style="padding: 24px; display: flex; flex-direction: column; gap: 14px; flex-grow: 1">
+              <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px">
+                <span style="font-size: 13px; font-weight: 700; color: #01695F; background: #E3F4F2; padding: 5px 11px; border-radius: 999px">{{c.area}}</span>
+                <span style="font-size: 13px; font-weight: 600; color: #5B6380">{{c.format}}</span>
+              </div>
+              <span style="font-weight: 800; font-size: 22px; line-height: 1.22; letter-spacing: -0.01em; color: #001250">{{c.title}}</span>
+              <span style="font-size: 15px; line-height: 1.55; color: #4B5575">{{c.desc}}</span>
+              <span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: #001250"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#017A70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"></circle><path d="M8.5 13.8L7 22l5-3 5 3-1.5-8.2"></path></svg>Certificado de conclusão</span>
+              <div style="margin-top: auto; padding-top: 14px; border-top: 1px solid #E4E4E4; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+                <span style="font-size: 15px; font-weight: 700; color: #001250">{{c.when}}</span>
+                <a href="{{ c.link or '/avisos.html' }}" style="font-size: 15px; font-weight: 700; color: #017A70; padding: 8px 0; text-underline-offset: 5px; white-space: nowrap">{{ 'Inscreva-se' if c.link else 'Quero ser avisado' }}</a>
+              </div>
+            </div>
+          </article>
+        {% endfor %}{% raw %}
+      </div>
+    </div>
+  </section>
+
+  <!-- PARA ESCRITÓRIOS E EMPRESAS -->
+  <section id="empresas" style="background: #E4E4E4">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 80px 32px 64px; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: center">
+      <div style="flex: 1 1 480px; min-width: 0; aspect-ratio: 4 / 3; border-radius: 6px; position: relative; overflow: hidden; background: #001250">
+        <img src="/assets/img/treinamentos-reuniao.jpg" alt="Professor apresenta conteúdo no quadro para uma equipe reunida em volta da mesa" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; display: block">
+      </div>
+      <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <span style="font-size: 16px; font-weight: 700; color: #017A70">Para escritórios e empresas</span>
+        <h2 style="margin: 0; font-weight: 800; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.08; letter-spacing: -0.03em; color: #001250"><span style="background: linear-gradient(transparent 58%, #C4FF00 58%, #C4FF00 92%, transparent 92%); padding: 0 4px; margin: 0 -4px; -webkit-box-decoration-break: clone; box-decoration-break: clone">Treinamentos</span> sob medida para sua equipe</h2>
+        <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3E4868">Montamos o programa com você. As situações que a sua equipe encontra no trabalho orientam os temas, os casos para discussão e a carga horária.</p>
+        <div style="display: flex; flex-direction: column; gap: 10px; font-size: 16px; color: #001250">
+          <span style="display: flex; gap: 12px; align-items: baseline"><span aria-hidden="true" style="width: 6px; height: 6px; background: #029B8E; border-radius: 50%; display: inline-block; flex: 0 0 auto; transform: translateY(-2px)"></span>Governança, planejamento tributário, contratos e proteção do patrimônio, aplicados à rotina da empresa</span>
+          <span style="display: flex; gap: 12px; align-items: baseline"><span aria-hidden="true" style="width: 6px; height: 6px; background: #029B8E; border-radius: 50%; display: inline-block; flex: 0 0 auto; transform: translateY(-2px)"></span>Para empresários, gestores e suas equipes</span>
+          <span style="display: flex; gap: 12px; align-items: baseline"><span aria-hidden="true" style="width: 6px; height: 6px; background: #029B8E; border-radius: 50%; display: inline-block; flex: 0 0 auto; transform: translateY(-2px)"></span>Encontros presenciais ou on-line</span>
+        </div>
+        <a href="contato.html?assunto=treinamento" style="align-self: flex-start; margin-top: 8px; background: #001250; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 16px; padding: 16px 26px; border-radius: 4px">Conversar sobre um treinamento</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFESSORES -->
+  <section id="professores" style="background: #ffffff">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 60px 32px 64px; display: flex; flex-direction: column; gap: 48px">
+      <div class="sec-head" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+        <h2 style="margin: 0; font-weight: 800; font-size: clamp(36px, 4vw, 52px); line-height: 1.05; letter-spacing: -0.03em; color: #001250">Quem ensina</h2>
+        <a href="professores.html" class="sec-link" style="color: #001250; font-weight: 700; font-size: 15px; text-underline-offset: 5px; padding: 8px 0">Ver todos<span class="hide-sm"> os professores</span></a>
+      </div>
+      <div class="eq-grid" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px 28px">
+        {% endraw %}{% for f in site.equipe %}
+          <div class="eq-card" style="display: flex; flex-direction: column; gap: 20px">
+            <div class="eq-photo" style="position: relative; aspect-ratio: 4 / 5; background: #001250; border-radius: 6px; overflow: hidden; display: flex; align-items: center; justify-content: center">
+              {% if f.hasPhoto %}
+                <img src="{{f.photo}}" alt="{{f.name}}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block">
+              {% endif %}
+              {% if f.noPhoto %}
+                <div aria-hidden="true" style="position: absolute; right: -22%; bottom: -18%; width: 78%; aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(2,155,142,0.55)"></div>
+                <span aria-hidden="true" style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 120px; letter-spacing: -0.03em; color: #029B8E; line-height: 1">{{f.initials}}</span>
+              {% endif %}
+            </div>
+            <div class="eq-txt" style="display: flex; flex-direction: column; gap: 8px">
+              <div class="eq-head" style="overflow: hidden">
+                <div style="display: flex; flex-wrap: wrap; align-items: center; row-gap: 6px; margin-left: -13px">
+                  <span class="eq-name" style="font-weight: 800; font-size: 24px; line-height: 1.2; letter-spacing: -0.01em; color: #001250; padding-left: 13px; margin-right: 12px">{{f.name}}</span>
+                  {% if f.hasIg %}<a class="eq-ig" href="{{f.url}}" aria-label="Instagram de {{f.name}}: {{f.handle}}" style="display: inline-flex; align-items: center; gap: 6px; height: 20px; border-left: 1px solid #C9CDD8; padding-left: 12px; font-size: 14px; font-weight: 600; line-height: 1; color: #017A70; text-decoration: none; white-space: nowrap">
+                    <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg>{{f.handle}}</a>{% endif %}
+                </div>
+              </div>
+              {% if f.hasBio %}<span class="eq-bio" style="font-size: 16px; line-height: 1.6; color: #4B5575">{{f.bio}}</span>{% endif %}
+            </div>
+          </div>
+        {% endfor %}{% raw %}
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTEÚDOS: coluna + Instagram -->
+  <section id="conteudos" style="background: #F1F2F5">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 64px 32px 72px; display: flex; flex-direction: column; gap: 40px">
+      <div class="sec-head" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+        <h2 style="margin: 0; font-weight: 800; font-size: clamp(36px, 4vw, 52px); line-height: 1.05; letter-spacing: -0.03em; color: #001250">Conteúdos</h2>
+        <div class="sec-acts" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px">
+        <a href="conteudos.html" class="sec-link" style="color: #001250; font-weight: 700; font-size: 15px; text-underline-offset: 5px; padding: 8px 0">Ver todos<span class="hide-sm"> os conteúdos</span></a>
+        <a href="https://www.instagram.com/empresarial.direito/" class="sec-ig" style="background: #001250; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 15px; padding: 14px 22px; border-radius: 4px; display: inline-flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg>Seguir no Instagram</a>
+        </div>
+      </div>
+      <div class="art-car" style="position: relative">
+        <button type="button" id="art-prev" class="art-arrow art-prev" aria-label="Artigos anteriores" aria-controls="art-track" style="width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid #001250; background: #ffffff; color: #001250; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 6px 18px rgba(0,18,80,0.12)">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg>
+        </button>
+        <div id="art-track" class="art-track" role="region" aria-label="Artigos" tabindex="0" style="display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; padding: 2px">
+          {% endraw %}{% for a in site.artigosHome %}
+            {% if a.int %}
+            <a href="{{a.href}}" class="art-card" style="display: flex; flex-direction: column; gap: 14px; border: 1px solid #E4E4E4; border-radius: 6px; padding: 30px 30px 26px; text-decoration: none; color: #001250; background: #ffffff">
+              <span style="font-size: 14px; font-weight: 700; color: #017A70">{{a.kicker}}</span>
+              <span class="art-card-t" style="font-weight: 800; font-size: 21px; line-height: 1.22; letter-spacing: -0.015em; color: #001250">{{a.title}}</span>
+              <span class="art-card-s" style="font-size: 15.5px; line-height: 1.55; color: #4B5575">{{a.summary}}</span>
+              <span style="font-size: 13.5px; font-weight: 600; color: #5A6482">Por {{a.author}}</span>
+              <span style="margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; border-top: 1px solid #EEF0F4">
+                <span style="font-size: 13.5px; color: #5A6482; padding-top: 8px">{{a.date}}</span>
+                <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #001250; padding-top: 8px">{{a.go}}<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+              </span>
+            </a>
+            {% endif %}
+            {% if a.ext %}
+            <a href="{{a.href}}" target="_blank" rel="noopener" class="art-card" style="display: flex; flex-direction: column; gap: 14px; border: 1px solid #E4E4E4; border-radius: 6px; padding: 30px 30px 26px; text-decoration: none; color: #001250; background: #ffffff">
+              <span style="font-size: 14px; font-weight: 700; color: #017A70">{{a.kicker}}</span>
+              <span class="art-card-t" style="font-weight: 800; font-size: 21px; line-height: 1.22; letter-spacing: -0.015em; color: #001250">{{a.title}}</span>
+              <span class="art-card-s" style="font-size: 15.5px; line-height: 1.55; color: #4B5575">{{a.summary}}</span>
+              <span style="font-size: 13.5px; font-weight: 600; color: #5A6482">Por {{a.author}}</span>
+              <span style="margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; border-top: 1px solid #EEF0F4">
+                <span style="font-size: 13.5px; color: #5A6482; padding-top: 8px">{{a.date}}</span>
+                <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #001250; padding-top: 8px">{{a.go}}<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"></path></svg><span class="vh"> (abre em nova aba)</span></span>
+              </span>
+            </a>
+            {% endif %}
+          {% endfor %}{% raw %}
+        </div>
+        <button type="button" id="art-next" class="art-arrow art-next" aria-label="Próximos artigos" aria-controls="art-track" style="width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid #001250; background: #ffffff; color: #001250; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 6px 18px rgba(0,18,80,0.12)">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  {% endraw %}{% if site.noticias.length %}
+  <!-- NOTÍCIAS: cards -->
+  <section id="noticias" aria-labelledby="nw-title" style="background: #ffffff">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 72px 32px 24px; display: flex; flex-direction: column; gap: 36px">
+      <div class="sec-head" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <h2 id="nw-title" style="margin: 0; font-weight: 800; font-size: clamp(36px, 4vw, 52px); line-height: 1.05; letter-spacing: -0.03em; color: #001250">Notícias</h2>
+          <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #3E4868; max-width: 640px">O que aconteceu no Direito Empresarial e no mundo corporativo, com link para a fonte original.</p>
+        </div>
+        <a href="/noticias.html" class="sec-link" style="color: #001250; font-weight: 700; font-size: 15px; text-underline-offset: 5px; padding: 8px 0">Ver todas<span class="hide-sm"> as notícias</span></a>
+      </div>
+      <div class="nw-grid" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px">
+        {% for n in site.noticias | batch(4) | first %}
+        <a href="{{ n.link }}" target="_blank" rel="noopener" class="nw-card" style="display: flex; flex-direction: column; border: 1px solid #E4E4E4; border-radius: 6px; overflow: hidden; text-decoration: none; color: #001250; background: #ffffff">
+          <span class="nw-img" style="position: relative; display: block; aspect-ratio: 16 / 9; background: #001250; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block" src="{{ n.img or n.padrao }}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='{{ n.padrao }}'"></span>
+          <span style="padding: 20px 20px 18px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+            <span style="font-size: 13px; font-weight: 700; color: #017A70">{{ n.tema }}</span>
+            <span class="nw-card-t" style="font-weight: 800; font-size: 18px; line-height: 1.28; letter-spacing: -0.01em; color: #001250">{{ n.title }}</span>
+            <span class="nw-card-s" style="font-size: 14.5px; line-height: 1.55; color: #4B5575">{{ n.summary }}</span>
+            <span style="margin-top: auto; padding-top: 12px; border-top: 1px solid #EEF0F4; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; font-size: 13px; color: #5A6482">
+              <span>{{ n.source }} · {{ n.dateShort }}</span>
+              <span style="display: inline-flex; align-items: center; gap: 5px; font-weight: 700; color: #001250">Ler na fonte<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"></path></svg><span class="vh"> (abre em nova aba)</span></span>
+            </span>
+          </span>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}{% raw %}
+
+  <!-- NEWSLETTER -->
+  <section id="newsletter" aria-labelledby="nl-title" style="background: #ffffff">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 64px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px 72px">
+      <div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-size: 15px; font-weight: 700; color: #017A70">Newsletter</span>
+        <h2 id="nl-title" style="margin: 0; font-weight: 800; font-size: clamp(28px, 3vw, 40px); line-height: 1.1; letter-spacing: -0.02em; color: #001250">Direito Empresarial<br> no <span style="background: linear-gradient(transparent 58%, #C4FF00 58%, #C4FF00 92%, transparent 92%); padding: 0 4px; margin: 0 -4px; -webkit-box-decoration-break: clone; box-decoration-break: clone">seu e-mail</span></h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4B5575; max-width: 520px">Uma seleção dos nossos conteúdos e o aviso de novas turmas, direto na sua caixa de entrada.</p>
+      </div>
+      <div style="flex: 1 1 520px; min-width: 0">
+        <div id="nl-form-wrap">
+          <form id="nl-form" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate style="display: flex; flex-direction: column; gap: 12px"><input type="hidden" name="form-name" value="newsletter"><p style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)" aria-hidden="true"><label>Não preencha: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+            <div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px">
+              <label style="flex: 1 1 180px; min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 700; color: #001250">Nome
+                <input id="nl-name" type="text" name="nome" autocomplete="given-name" style="height: 52px; border: 1px solid #C9CDD8; border-radius: 4px; padding: 0 16px; font-size: 16px; font-weight: 400; color: #001250; background: #ffffff; font-family: inherit">
+              </label>
+              <label style="flex: 1.4 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 700; color: #001250">E-mail
+                <input id="nl-email" type="email" name="email" autocomplete="email" required aria-describedby="nl-help" style="height: 52px; border: 1px solid #C9CDD8; border-radius: 4px; padding: 0 16px; font-size: 16px; font-weight: 400; color: #001250; background: #ffffff; font-family: inherit">
+              </label>
+              <button type="submit" style="flex: 0 0 auto; height: 52px; padding: 0 26px; border: 0; border-radius: 4px; background: #001250; color: #ffffff; font-size: 16px; font-weight: 700; cursor: pointer; font-family: inherit">Inscrever-me</button>
+            </div>
+            <div id="nl-err-wrap" hidden><p id="nl-error" role="alert" style="margin: 0; font-size: 14px; font-weight: 600; color: #C31D40">Digite um e-mail válido, como nome@exemplo.com.</p></div>
+            <p id="nl-help" style="margin: 0; font-size: 14px; color: #6A7290">Você pode cancelar a inscrição a qualquer momento. Veja a <a href="politica-de-privacidade.html" style="color: #017A70; font-weight: 600">Política de privacidade</a>.</p>
+          </form>
+        </div>
+        <div id="nl-done-wrap" hidden>
+          <div id="nl-done" role="status" style="display: flex; flex-direction: column; gap: 8px; border-left: 3px solid #029B8E; padding: 6px 0 6px 20px">
+            <span style="font-weight: 800; font-size: 22px; color: #001250">Inscrição feita.</span>
+            <span style="font-size: 16px; line-height: 1.6; color: #4B5575">Os próximos envios chegam em <strong id="nl-done-email" style="color: #001250"></strong>.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contato" style="background: #001250; color: #C9D2EC">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 36px 32px 22px; display: flex; flex-direction: column; gap: 22px">
+      <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 22px 40px">
+        <a href="#inicio" aria-label="Empresarial Direito, voltar ao topo" style="display: block"><img src="/assets/img/logo-white.png" alt="Empresarial Direito" style="height: 46px; width: auto; display: block"></a>
+        <nav aria-label="Rodapé" style="display: flex; flex-wrap: wrap; gap: 8px 26px">
+          <a href="#sobre" style="color: #ffffff; text-decoration: none; font-size: 15px; font-weight: 600">Sobre</a>
+          <a href="#cursos" style="color: #ffffff; text-decoration: none; font-size: 15px; font-weight: 600">Cursos</a>
+          <a href="#empresas" style="color: #ffffff; text-decoration: none; font-size: 15px; font-weight: 600">Treinamentos</a>
+          <a href="professores.html" style="color: #ffffff; text-decoration: none; font-size: 15px; font-weight: 600">Quem ensina</a>
+          <a href="conteudos.html" style="color: #ffffff; text-decoration: none; font-size: 15px; font-weight: 600">Conteúdos</a>
+          <a href="/noticias.html" style="color: #ffffff; text-decoration: none; font-size: 15px; font-weight: 600">Notícias</a>
+        </nav>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; font-size: 15px">
+          <a href="mailto:empresarialdireitoblog@gmail.com" style="color: #ffffff; text-decoration: none; font-weight: 400; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>empresarialdireitoblog@gmail.com</a>
+          <a href="https://www.instagram.com/empresarial.direito/" style="color: #ffffff; text-decoration: none; font-weight: 400; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg>@empresarial.direito</a>
+        </div>
+      </div>
+      <div style="border-top: 1px solid rgba(255,255,255,0.14); padding-top: 18px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 13px; color: #8C9CC8">
+        <span style="display: inline-flex; flex-wrap: wrap; gap: 8px 22px"><span>© 2026 Empresarial Direito</span><a href="politica-de-privacidade.html" style="color: #8C9CC8; text-decoration: underline; text-underline-offset: 3px">Política de privacidade</a></span>
+        <span>Bauru, SP</span>
+      </div>
+    </div>
+  </footer>
+
+  <div style="position: fixed; right: 24px; bottom: 24px; z-index: 80; display: flex; flex-direction: column; align-items: flex-end; gap: 14px">
+      <section id="ed-chat" hidden role="dialog" aria-label="Assistente da Empresarial Direito" style="width: min(380px, calc(100vw - 32px)); height: min(580px, calc(100vh - 120px)); background: #ffffff; border-radius: 14px; border: 1px solid #E4E4E4; box-shadow: 0 24px 60px rgba(0,18,80,0.28); display: flex; flex-direction: column; overflow: hidden">
+        <div style="background: #001250; color: #ffffff; padding: 16px 18px; display: flex; align-items: center; gap: 12px">
+          <span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #029B8E; color: #001250; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 15px; flex: 0 0 auto">ED</span>
+          <div style="display: flex; flex-direction: column; gap: 2px; flex: 1 1 auto; min-width: 0">
+            <span style="font-size: 15px; font-weight: 700">Assistente da Empresarial Direito</span>
+            <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: #B5C1E0"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #029B8E; display: inline-block"></span>Assistente automático</span>
+          </div>
+          <button type="button" id="ed-chat-close" aria-label="Fechar assistente" style="width: 40px; height: 40px; border: none; border-radius: 50%; background: rgba(255,255,255,0.1); color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+          </button>
+        </div>
+        <div id="ed-chat-log" aria-live="polite" style="flex: 1 1 auto; overflow-y: auto; padding: 18px; background: #F6F7FA; display: flex; flex-direction: column; gap: 10px">
+          </div>
+        <form id="ed-chat-form" style="display: flex; gap: 8px; padding: 12px; border-top: 1px solid #E4E4E4; background: #ffffff">
+          <label for="chat-input" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Escreva sua dúvida</label>
+          <input id="chat-input" type="text" placeholder="Escreva sua dúvida…" autocomplete="off" style="flex: 1 1 auto; min-width: 0; height: 46px; border: 1px solid #C9CDD8; border-radius: 999px; padding: 0 16px; font-size: 15px; color: #001250; background: #ffffff">
+          <button type="submit" aria-label="Enviar" style="width: 46px; height: 46px; flex: 0 0 auto; border: none; border-radius: 50%; background: #029B8E; color: #001250; display: flex; align-items: center; justify-content: center; cursor: pointer">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </button>
+        </form>
+        <span style="font-size: 11px; color: #6B7390; text-align: center; padding: 0 12px 10px; background: #ffffff">Informações sobre a Empresarial Direito. Para orientação jurídica, procure um advogado.</span>
+      </section>
+    <button type="button" id="ed-chat-btn" aria-label="Abrir assistente de dúvidas" aria-expanded="false" style="width: 62px; height: 62px; border: none; border-radius: 50%; background: #029B8E; color: #001250; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 12px 30px rgba(0,18,80,0.35); position: relative">
+      <span id="ed-ico-open"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path></svg><span aria-hidden="true" style="position: absolute; top: 4px; right: 4px; width: 14px; height: 14px; border-radius: 50%; background: #C4FF00; border: 2px solid #001250"></span></span>
+      <span id="ed-ico-close" hidden><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></span>
+    </button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var tabs = document.querySelectorAll('.ed-tab');
+  (function(){
+    var t = document.getElementById('art-track'), pv = document.getElementById('art-prev'), nx = document.getElementById('art-next');
+    if (!t) return;
+    function step(){ var c = t.querySelector('.art-card'); return c ? c.offsetWidth + 24 : t.clientWidth; }
+    function upd(){ pv.disabled = t.scrollLeft < 4; nx.disabled = t.scrollLeft + t.clientWidth >= t.scrollWidth - 4; }
+    pv.addEventListener('click', function(){ t.scrollBy({ left: -step(), behavior: 'smooth' }); });
+    nx.addEventListener('click', function(){ t.scrollBy({ left: step(), behavior: 'smooth' }); });
+    t.addEventListener('scroll', function(){ window.requestAnimationFrame(upd); }, { passive: true });
+    window.addEventListener('resize', upd); upd();
+  })();
+  var courses = document.querySelectorAll('.ed-course');
+  function pick(name){
+    tabs.forEach(function(b){
+      var on = b.getAttribute('data-tab') === name;
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.style.background = on ? '#001250' : '#ffffff';
+      b.style.color = on ? '#ffffff' : '#001250';
+      b.style.fontWeight = on ? '700' : '600';
+      b.style.border = on ? '1px solid #001250' : '1px solid #C9CDD8';
+    });
+    courses.forEach(function(c){
+      c.hidden = !(name === 'Todos' || c.getAttribute('data-area') === name);
+    });
+    var tr = document.getElementById('crs-track'); if (tr) tr.scrollTo({ left: 0 });
+  }
+  tabs.forEach(function(b){ b.addEventListener('click', function(){ pick(b.getAttribute('data-tab')); }); });
+  pick('Todos');
+
+  var track = document.getElementById('crs-track'), crsPaused = false;
+  function crsStep(dir){
+    var card = [].slice.call(track.querySelectorAll('article')).filter(function(a){ return !a.hidden; })[0];
+    var step = card ? card.getBoundingClientRect().width + 28 : track.clientWidth;
+    var max = track.scrollWidth - track.clientWidth - 2;
+    if (dir > 0 && track.scrollLeft >= max) track.scrollTo({ left: 0, behavior: 'smooth' });
+    else if (dir < 0 && track.scrollLeft <= 2) track.scrollTo({ left: max, behavior: 'smooth' });
+    else track.scrollBy({ left: dir * step, behavior: 'smooth' });
+  }
+  document.getElementById('crs-prev').addEventListener('click', function(){ crsStep(-1); });
+  document.getElementById('crs-next').addEventListener('click', function(){ crsStep(1); });
+  track.addEventListener('mouseenter', function(){ crsPaused = true; });
+  track.addEventListener('mouseleave', function(){ crsPaused = false; });
+  track.addEventListener('focusin', function(){ crsPaused = true; });
+  track.addEventListener('focusout', function(){ crsPaused = false; });
+  if (!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) setInterval(function(){ if (!crsPaused && !document.hidden) crsStep(1); }, 5000);
+  var burger = document.getElementById('ed-burger'), mnav = document.getElementById('ed-mnav');
+  burger.addEventListener('click', function(){
+    var open = mnav.style.display !== 'block';
+    mnav.style.display = open ? 'block' : 'none';
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mnav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ mnav.style.display = 'none'; burger.setAttribute('aria-expanded', 'false'); }); });
+  var slides = document.querySelectorAll('[data-slide]');
+  var inners = document.querySelectorAll('[data-slide-inner]');
+  var dots = document.querySelectorAll('[data-dot]');
+  var cur = 0;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function show(n){
+    cur = n;
+    slides.forEach(function(el, i){
+      var on = i === n;
+      el.style.opacity = on ? 1 : 0;
+      el.style.visibility = on ? 'visible' : 'hidden';
+      el.style.transition = on ? 'opacity 0.9s' : 'opacity 0.9s, visibility 0s 0.9s';
+    });
+    inners.forEach(function(el, i){ el.style.transform = i === n ? 'translateY(0)' : 'translateY(16px)'; });
+    dots.forEach(function(d, i){
+      var on = i === n, fill = d.querySelector('.car-fill');
+      d.setAttribute('aria-current', on ? 'true' : 'false');
+      d.querySelector('.car-lbl').style.color = on ? '#ffffff' : 'rgba(255,255,255,0.6)';
+      fill.style.animation = 'none'; void fill.offsetWidth;
+      fill.style.animation = on ? 'carfill 7s linear forwards' : 'none';
+    });
+  }
+  // the progress bar drives the rotation, so hover/focus pause (CSS) pauses both
+  dots.forEach(function(d, i){
+    d.addEventListener('click', function(){ show(i); });
+    d.querySelector('.car-fill').addEventListener('animationend', function(){ if (i === cur && !reduce) show((cur + 1) % slides.length); });
+  });
+  show(0);
+
+  var nlForm = document.getElementById('nl-form');
+  if (nlForm) {
+    var nlEmail = document.getElementById('nl-email'), nlErr = document.getElementById('nl-err-wrap');
+    nlEmail.addEventListener('input', function(){ nlErr.hidden = true; nlEmail.removeAttribute('aria-invalid'); });
+    nlForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = nlEmail.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { nlErr.hidden = false; nlEmail.setAttribute('aria-invalid', 'true'); nlEmail.focus(); return; }
+      var btn = nlForm.querySelector('button[type=submit]'); btn.disabled = true;
+      fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(nlForm)).toString() })
+        .then(function(r){ if (!r.ok) throw 0;
+          document.getElementById('nl-done-email').textContent = v;
+          document.getElementById('nl-form-wrap').hidden = true;
+          document.getElementById('nl-done-wrap').hidden = false; })
+        .catch(function(){ var er = document.getElementById('nl-error'); if (er) er.textContent = 'Não conseguimos concluir a inscrição agora. Tente de novo em instantes.'; nlErr.hidden = false; btn.disabled = false; });
+    });
+  }
+
+})();
+</script>
+
+<script>
+(function(){
+  var KB = {"greeting": "Olá! Sou o assistente da Empresarial Direito. Escolha um dos temas abaixo ou escreva sua dúvida.", "quick": ["Cursos", "Treinamentos", "Conteúdos", "Quem ensina", "Falar com a equipe"], "quickText": {"Cursos": "Quais cursos vocês têm?", "Treinamentos": "Vocês fazem treinamentos para escritórios e empresas?", "Professores": "Quem são os professores?", "Conteúdos": "Onde vejo os conteúdos?", "Falar com a equipe": "Quero falar com a equipe"}, "rules": [{"k": ["processo", "meu caso", "minha empresa foi", "consulta juridica", "parecer", "me processar", "fui processad", "acao contra", "advogado para", "preciso de um advogado", "contratar advogado"], "a": "Este canal orienta sobre os cursos e conteúdos da Empresarial Direito. Para orientação sobre um caso concreto, procure um advogado de sua confiança.", "quick": true}, {"k": ["lista", "espera", "avis", "cadastr", "inscrev", "inscricao", "inscricoes"], "a": "Deixe seu e-mail para ser avisado quando abrirem as inscrições dos primeiros cursos, previstos para 2027.", "href": "avisos.html", "label": "Quero ser avisado"}, {"k": ["sob medida", "empresa", "escritorio", "equipe juridica", "time", "treinamento", "in company", "incompany", "corporativ", "departamento"], "a": "Criamos treinamentos para empresários, gestores e suas equipes, em temas como governança, planejamento tributário, contratos e proteção do patrimônio. O programa parte das situações que a empresa vive no dia a dia, e os encontros podem ser presenciais ou on-line.", "href": "contato.html?assunto=treinamento", "label": "Conversar sobre um treinamento"}, {"k": ["curso", "aula", "turma", "preco", "valor", "quanto custa", "quando", "comeca", "data", "certificado", "carga horaria", "marca", "societ", "m&a", "capitais", "contrato", "recuperacao", "autora"], "a": "Os três primeiros cursos chegam em 2027: Registro de Marcas: do zero à concessão, Atuação do Credor na Recuperação Judicial e na Falência e Prática na Estruturação e Organização de Sociedades Empresárias. Todos têm 10 horas e emitem certificado de conclusão. Deixe seu e-mail para ser avisado quando as inscrições abrirem.", "href": "cursos.html", "label": "Ver os cursos"}, {"k": ["conteudo", "post", "instagram", "artigo", "gratis", "gratuito", "material", "ler", "revista"], "a": "A página Conteúdos reúne os artigos da equipe, publicados aqui no site e em outros veículos, como o ConJur. No Instagram @empresarial.direito, você encontra mais de 180 conteúdos gratuitos.", "href": "conteudos.html", "label": "Ver os conteúdos"}, {"k": ["professor", "quem da", "quem ensina", "fundador", "patrick", "flavio", "gabriel", "quem sao"], "a": "Quem ensina são os idealizadores da Empresarial Direito, Patrick Battaiola, Flávio Juanes e Gabriel Comegno, advogados que atuam com sociedades, contratos, marcas, recuperação judicial e planejamento tributário. Em breve, professores convidados também vão integrar a equipe.", "href": "professores.html", "label": "Conhecer quem ensina"}, {"k": ["contato", "falar", "whats", "telefone", "atendente", "humano", "pessoa", "equipe", "ligar", "email", "e-mail"], "a": "Fale com a equipe pelo formulário de contato, pelo e-mail empresarialdireitoblog@gmail.com ou pelo Instagram @empresarial.direito, sobre cursos, treinamentos ou parcerias.", "href": "contato.html", "label": "Enviar mensagem"}, {"k": ["privacidade", "dados pessoais", "lgpd", "meus dados"], "a": "Usamos seus dados só para enviar a newsletter, avisar sobre as inscrições dos cursos e responder às mensagens de contato. Os detalhes estão na Política de privacidade.", "href": "politica-de-privacidade.html", "label": "Ler a política"}, {"k": ["oi", "ola", "bom dia", "boa tarde", "boa noite", "tudo bem"], "a": "Olá! Escolha um dos temas abaixo ou escreva a sua dúvida.", "quick": true}, {"k": ["obrigad", "valeu", "agradec"], "a": "Por nada! Se tiver outra dúvida sobre a Empresarial Direito, é só escrever."}], "fallback": {"a": "Posso ajudar com informações sobre a Empresarial Direito. Escolha um dos temas abaixo para continuar.", "quick": true}};
+  var btn = document.getElementById('ed-chat-btn'), dlg = document.getElementById('ed-chat'), log = document.getElementById('ed-chat-log');
+  var form = document.getElementById('ed-chat-form'), input = document.getElementById('chat-input');
+  var icoO = document.getElementById('ed-ico-open'), icoC = document.getElementById('ed-ico-close');
+  var busy = false, started = false;
+  function setOpen(open){
+    dlg.hidden = !open; icoO.hidden = open; icoC.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Fechar assistente' : 'Abrir assistente de dúvidas');
+    if (open && !started) { started = true; bot({ a: KB.greeting, quick: true }); }
+    if (open) setTimeout(function(){ input.focus(); }, 50);
+  }
+  function el(tag, style, text){ var e = document.createElement(tag); e.setAttribute('style', style); if (text) e.textContent = text; return e; }
+  function scroll(){ log.scrollTop = log.scrollHeight; }
+  function clearQuick(){ var q = log.querySelector('.ed-quick'); if (q) q.remove(); }
+  function bot(r){
+    var b = el('div', 'align-self: flex-start; max-width: 86%; display: flex; flex-direction: column; gap: 8px; background: #ffffff; border: 1px solid #E4E4E4; color: #1B2547; font-size: 15px; line-height: 1.5; padding: 12px 14px; border-radius: 4px 14px 14px 14px');
+    b.appendChild(el('span', '', r.a));
+    if (r.href) { var a = el('a', 'align-self: flex-start; font-size: 14px; font-weight: 700; color: #017A70; text-underline-offset: 4px', r.label); a.href = r.href; a.addEventListener('click', function(){ if (window.innerWidth < 640) setOpen(false); }); b.appendChild(a); }
+    log.appendChild(b);
+    if (r.quick) {
+      var w = el('div', 'display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px'); w.className = 'ed-quick';
+      KB.quick.forEach(function(q){
+        var c = el('button', 'min-height: 36px; padding: 6px 13px; border: 1px solid #029B8E; border-radius: 999px; background: #ffffff; color: #01695F; font-size: 13px; font-weight: 700; cursor: pointer', q);
+        c.type = 'button'; c.addEventListener('click', function(){ send(KB.quickText[q] || q); }); w.appendChild(c);
+      });
+      log.appendChild(w);
+    }
+    scroll();
+  }
+  function reply(text){
+    var t = text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    var words = t.split(/[^a-z0-9&]+/);
+    for (var i = 0; i < KB.rules.length; i++) {
+      var r = KB.rules[i];
+      if (r.k.some(function(k){ return (k.length <= 3 && k.indexOf(' ') < 0) ? words.indexOf(k) >= 0 : t.indexOf(k) >= 0; })) return r;
+    }
+    return KB.fallback;
+  }
+  function send(text){
+    text = (text || '').trim(); if (!text || busy) return;
+    clearQuick(); busy = true;
+    log.appendChild(el('div', 'align-self: flex-end; max-width: 86%; background: #001250; color: #ffffff; font-size: 15px; line-height: 1.5; padding: 12px 14px; border-radius: 14px 4px 14px 14px', text));
+    var typing = el('div', 'align-self: flex-start; background: #ffffff; border: 1px solid #E4E4E4; color: #5B6380; font-size: 14px; padding: 10px 14px; border-radius: 4px 14px 14px 14px', 'digitando…');
+    log.appendChild(typing); scroll();
+    setTimeout(function(){ typing.remove(); bot(reply(text)); busy = false; }, 650);
+  }
+  btn.addEventListener('click', function(){ setOpen(dlg.hidden); });
+  document.getElementById('ed-chat-close').addEventListener('click', function(){ setOpen(false); btn.focus(); });
+  form.addEventListener('submit', function(e){ e.preventDefault(); var v = input.value; input.value = ''; send(v); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !dlg.hidden) { setOpen(false); btn.focus(); } });
+})();
+</script>
+</body>
+</html>
+{% endraw %}
