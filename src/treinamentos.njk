@@ -86,13 +86,14 @@ a:focus-visible{outline:2px solid #C4FF00;outline-offset:3px}
 .tr-ag-meta{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:#3E4868}
 .tr-ag-meta li::first-letter{text-transform:uppercase}
 .tr-ag-cta{background:#001250;color:#fff !important;text-decoration:none;font-weight:700;font-size:15px;padding:14px 22px;border-radius:4px;white-space:nowrap}
+.tr-ag-conv{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;background:#F1F2F5;border-radius:999px;font-weight:700;font-size:14px;color:#3E4868;white-space:nowrap}
 .tr-ag-cta:hover{background:#0A2370}
 .tr-ag-cta:focus-visible{outline:2px solid #029B8E;outline-offset:3px}
 .tr-ag-empty{margin:20px 0 0;padding:22px 26px;background:#F1F2F5;border-radius:6px;font-size:16px;color:#4B5575}
 .tr-ag-empty a{color:#001250;font-weight:700}
 .tr-sep{margin:80px 0 0;padding-top:32px;border-top:1px solid #E4E4E4;font-family:"Hanken Grotesk",system-ui,sans-serif}
 .tr-sep+.tr-intro{margin-top:28px}
-@media (max-width:900px){.tr-ag-list>li{grid-template-columns:72px minmax(0,1fr);padding:22px 20px}.tr-ag-date{width:72px;height:72px}.tr-ag-date b{font-size:30px}.tr-ag-cta{grid-column:1 / -1;justify-self:start}}
+@media (max-width:900px){.tr-ag-list>li{grid-template-columns:72px minmax(0,1fr);padding:22px 20px}.tr-ag-date{width:72px;height:72px}.tr-ag-date b{font-size:30px}.tr-ag-cta,.tr-ag-conv{grid-column:1 / -1;justify-self:start}}
 @media (max-width:640px){.tr-sep{margin-top:56px}}
 .tr-intro{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px 64px;align-items:center;margin:48px 0 0;font-family:"Hanken Grotesk",system-ui,sans-serif}
 .tr-photo{position:relative;aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:#001250}
@@ -216,7 +217,7 @@ html{scroll-behavior:smooth}
 {% if t.valor %}<li>{{ t.valor }}</li>{% endif %}
 </ul>
 </div>
-<a class="tr-ag-cta" href="{{ t.link or '/contato.html?assunto=treinamento' }}"{% if t.link %} target="_blank" rel="noopener"{% endif %}>{{ 'Inscrever-se' if t.link else 'Quero participar' }}{% if t.link %}<span class="vh"> (abre em nova aba)</span>{% endif %}</a>
+{% if t.convidados %}<span class="tr-ag-conv"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>Apenas para convidados</span>{% else %}<a class="tr-ag-cta" href="{{ t.link or '/contato.html?assunto=treinamento' }}"{% if t.link %} target="_blank" rel="noopener"{% endif %}>{{ 'Inscrever-se' if t.link else 'Quero participar' }}{% if t.link %}<span class="vh"> (abre em nova aba)</span>{% endif %}</a>{% endif %}
 </li>{% endfor %}</ul>{% else %}<p class="tr-ag-empty">Nenhum treinamento aberto com data marcada no momento. Os próximos são anunciados aqui e no <a href="https://www.instagram.com/empresarial.direito/" target="_blank" rel="noopener">Instagram</a>.</p>{% endif %}
 </section>
 <h2 class="tr-sep"><span class="grifo">Sob medida</span> para sua equipe</h2>{% raw %}

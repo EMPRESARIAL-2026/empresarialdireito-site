@@ -1,14 +1,15 @@
 ---
 titulo: "Treinamento sobre a reforma tributária"
 data: "2026-12-11"
-horario: ""
+horario: "20h"
 formato: "Presencial"
 cidade: "Bauru/SP"
-local: ""
+local: "Intercity Bauru"
 tema: "Tributário"
 descricao: ""
 professores: []
 valor: ""
 link_inscricao: ""
+convidados: true
 rascunho: false
 ---
