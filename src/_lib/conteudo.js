@@ -52,7 +52,18 @@ const TIPOS = { "Artigo": "artigos", "Na imprensa": "artigos", "Comentário": "a
 // Temas fixos de Conteúdos (filtro por tema). A ordem é a dos botões.
 export const TEMAS = ["Societário", "Contratos e arbitragem", "Propriedade intelectual", "Recuperação judicial e falência", "Tributário", "Startups e investimentos", "Trabalhista", "Execução e processo", "Gestão jurídica"];
 const slugTema = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-const listaTemas = (x) => (Array.isArray(x.temas) ? x.temas : x.tema ? [x.tema] : []).map((t) => String(t).trim()).filter(Boolean);
+// Temas escolhidos na lista + o "Novo tema" digitado à mão no /admin (separe vários com ponto e vírgula).
+const capitaliza = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+const listaTemas = (x) => {
+  const base = Array.isArray(x.temas) ? x.temas : x.tema ? [x.tema] : [];
+  const novos = String(x.tema_novo || "").split(/[;\n]/);
+  const vistos = new Set();
+  return [...base, ...novos].map((t) => capitaliza(String(t || "").trim().replace(/\s+/g, " "))).filter((t) => {
+    const k = slugTema(t);
+    if (!t || vistos.has(k)) return false;
+    vistos.add(k); return true;
+  });
+};
 // "Tributário e societário"; com três ou mais, vírgulas.
 const textoTemas = (l) => {
   if (!l.length) return "";
@@ -129,6 +140,9 @@ export default function carregar() {
   const conteudos = [...artigos, ...jurisprudencia].sort((a, b) => b.iso.localeCompare(a.iso));
   // Temas usados em pelo menos um conteúdo, na ordem da lista fixa (os fora da lista vão para o fim).
   const usados = new Set(conteudos.flatMap((c) => c.temas));
+  // Opções do campo "Temas" no /admin: lista fixa + todo tema já usado (rascunhos inclusive).
+  const usadosTodos = new Set([...ler("artigos"), ...ler("jurisprudencia")].flatMap(listaTemas));
+  const temasAdmin = [...TEMAS, ...[...usadosTodos].filter((t) => !TEMAS.some((f) => slugTema(f) === slugTema(t))).sort((a, b) => a.localeCompare(b, "pt"))];
   const temasConteudos = [...TEMAS.filter((t) => usados.has(t)), ...[...usados].filter((t) => !TEMAS.includes(t)).sort()]
     .map((t) => ({ nome: t, slug: slugTema(t) }));
 
@@ -163,5 +177,5 @@ export default function carregar() {
       };
     });
 
-  return { equipe, cursos, areasCursos, artigos: conteudos, artigosHome: conteudos, artigosInternos: artigos.filter((a) => a.int), jurisprudencia, temasConteudos, noticias, temasNoticias, treinamentos };
+  return { equipe, cursos, areasCursos, artigos: conteudos, artigosHome: conteudos, artigosInternos: artigos.filter((a) => a.int), jurisprudencia, temasConteudos, temasAdmin, noticias, temasNoticias, treinamentos };
 }

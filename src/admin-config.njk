@@ -1,4 +1,8 @@
-# Área de publicação do site da Empresarial Direito (Sveltia CMS)
+---
+permalink: admin/config.yml
+eleventyExcludeFromCollections: true
+---
+{% raw %}# Área de publicação do site da Empresarial Direito (Sveltia CMS)
 # Endereço: https://empresarialdireito.com.br/admin
 backend:
   name: github
@@ -59,7 +63,8 @@ collections:
       - { label: Data de publicação, name: data, widget: datetime, format: "YYYY-MM-DD", picker_utc: false, time_format: false }
       - { label: Autor, name: autor, widget: relation, collection: equipe, value_field: "{{slug}}", search_fields: [nome], display_fields: [nome] }
       - { label: Tipo, name: tipo, widget: select, options: ["Artigo", "Opinião"], default: "Artigo", hint: "Jurisprudência comentada tem coleção própria, logo abaixo." }
-      - { label: Temas, name: temas, widget: select, multiple: true, min: 1, max: 3, options: ["Societário", "Contratos e arbitragem", "Propriedade intelectual", "Recuperação judicial e falência", "Tributário", "Startups e investimentos", "Trabalhista", "Execução e processo", "Gestão jurídica"], hint: "Um a três temas. Servem para o filtro por tema na página Conteúdos e aparecem ao lado do tipo." }
+      - { label: Temas, name: temas, widget: select, multiple: true, max: 3, options: {% endraw %}{{ site.temasAdmin | json | safe }}{% raw %}, hint: "Até três temas. Servem para o filtro por tema na página Conteúdos e aparecem ao lado do tipo." }
+      - { label: Novo tema, name: tema_novo, widget: string, required: false, hint: "Não achou o tema na lista? Escreva aqui (vários separados por ponto e vírgula). Ele vale na hora para este texto e, depois que o site atualizar (cerca de 1 minuto), passa a aparecer na lista acima." }
       - { label: Veículo, name: veiculo, widget: string, required: false, hint: "Para textos publicados em outro site ou revista (ConJur, Migalhas, Revista Atenção)." }
       - { label: Link externo, name: link_externo, widget: string, required: false, hint: "Preencha só se o artigo foi publicado em outro site. Nesse caso, o card leva para lá e o texto abaixo fica de fora." }
       - { label: Resumo, name: resumo, widget: text, hint: "Aparece nos cards e na lista de Conteúdos." }
@@ -95,7 +100,8 @@ collections:
       - { label: Processo, name: processo, widget: string, required: false, hint: "Ex.: REsp 2.263.604/SP" }
       - { label: Relator(a), name: relator, widget: string, required: false }
       - { label: Data do julgamento, name: data_julgamento, widget: datetime, format: "YYYY-MM-DD", picker_utc: false, time_format: false, required: false }
-      - { label: Temas, name: temas, widget: select, multiple: true, min: 1, max: 3, options: ["Societário", "Contratos e arbitragem", "Propriedade intelectual", "Recuperação judicial e falência", "Tributário", "Startups e investimentos", "Trabalhista", "Execução e processo", "Gestão jurídica"], hint: "Um a três temas, para o filtro por tema na página Conteúdos." }
+      - { label: Temas, name: temas, widget: select, multiple: true, max: 3, options: {% endraw %}{{ site.temasAdmin | json | safe }}{% raw %}, hint: "Até três temas, para o filtro por tema na página Conteúdos." }
+      - { label: Novo tema, name: tema_novo, widget: string, required: false, hint: "Não achou o tema na lista? Escreva aqui (vários separados por ponto e vírgula). Ele vale na hora para este texto e, depois que o site atualizar (cerca de 1 minuto), passa a aparecer na lista acima." }
       - { label: O caso (resumo), name: resumo, widget: text, hint: "Duas ou três frases: o que se discutia e o que o tribunal decidiu. Aparece na lista de Conteúdos." }
       - { label: Ementa, name: ementa, widget: text, required: false, hint: "Copie a ementa oficial, sem alterar." }
       - { label: Link do inteiro teor, name: link_inteiro_teor, widget: string, required: false }
@@ -175,3 +181,4 @@ collections:
       - { label: Foto, name: foto, widget: image, hint: "Retrato vertical (4:5), no mesmo padrão das demais." }
       - { label: Instagram, name: instagram, widget: string, required: false, hint: "Endereço completo do perfil. Em branco, o card fica sem Instagram." }
       - { label: Minibio, name: minibio, widget: text }
+{% endraw %}
