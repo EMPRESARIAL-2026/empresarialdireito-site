@@ -2,6 +2,7 @@
 //
 // Uso (normalmente pelo GitHub Actions, ver .github/workflows/instagram.yml):
 //   node publicar.mjs publicar <slot>      publica o post do horário <slot> (1, 2 ou 3) da fila de hoje
+//                                          (no sábado, o horário 1 é o resumo da semana)
 //   node publicar.mjs previa [AAAA-MM-DD]  gera as artes da fila do dia, sem publicar
 //   node publicar.mjs testar               confere token, conta, Pixabay e monta um carrossel sem publicar
 //
@@ -161,6 +162,35 @@ async function baixar(url, destino) {
 }
 
 // ---------- artes ----------
+// Monta o post na página do navegador e devolve o número de telas. Dois modelos:
+//  - notícia do dia (modelo.html): capa com foto + chamada;
+//  - resumo da semana, aos sábados (resumo.html, post.tipo = "resumo"): capa com foto + uma tela por notícia + chamada.
+async function montarNaPagina(pagina, post, fotoArq) {
+  fs.copyFileSync(path.resolve(AQUI, '../../src/assets/img/logo-white.png'), path.join(AQUI, 'logo-white.png'));
+  if (post.tipo === 'resumo') {
+    const itens = post.itens || [];
+    if (itens.length < 3 || itens.length > 7) throw new Error(`O resumo precisa ter de 3 a 7 notícias (tem ${itens.length}).`);
+    await pagina.goto('file://' + path.join(AQUI, 'resumo.html'));
+    const telas = await pagina.evaluate((d) => window.montarResumo(d), {
+      foto: fotoArq, periodo: post.periodo || '',
+      itens: itens.map((it) => ({ tema: it.tema, manchete: mancheteSegura(it.manchete), resumo: it.resumo, fonte: it.fonte })),
+    });
+    await pagina.evaluate(() => document.fonts.ready);
+    const medidas = await pagina.evaluate(() => window.ajustarResumo());
+    const fora = medidas.map((m, i) => (m.cabe ? null : i + 1)).filter(Boolean);
+    if (fora.length) throw new Error(`Texto longo demais no resumo (notícia ${fora.join(', ')}): encurte a manchete ou o resumo.`);
+    log(`Resumo: ${itens.length} notícias; manchetes em ${medidas.map((m) => m.manchete + 'px').join(', ')}.`);
+    return telas;
+  }
+  await pagina.goto('file://' + path.join(AQUI, 'modelo.html'));
+  await pagina.evaluate(() => document.fonts.ready);
+  const medida = await pagina.evaluate((d) => window.montar(d), {
+    manchete: mancheteSegura(post.manchete), tema: post.tema, foto: fotoArq,
+  });
+  log(`Manchete em ${medida.tamanho}px (${medida.altura}px de altura).`);
+  return 2;
+}
+
 async function gerarArtes(post, foto, prefixo, pasta = SAIDA) {
   fs.mkdirSync(pasta, { recursive: true });
   let fotoLocal = null;
@@ -174,19 +204,13 @@ async function gerarArtes(post, foto, prefixo, pasta = SAIDA) {
       await baixar(nova.url, fotoLocal);
     }
   }
-  fs.copyFileSync(path.resolve(AQUI, '../../src/assets/img/logo-white.png'), path.join(AQUI, 'logo-white.png'));
   const navegador = await chromium.launch({ executablePath: process.env.CHROME_PATH || undefined });
   try {
     const pagina = await navegador.newPage({ viewport: { width: 1080, height: 1350 } });
-    await pagina.goto('file://' + path.join(AQUI, 'modelo.html'));
-    await pagina.evaluate(() => document.fonts.ready);
-    const medida = await pagina.evaluate((d) => window.montar(d), {
-      manchete: mancheteSegura(post.manchete), tema: post.tema, foto: fotoLocal ? 'foto-tmp.jpg' : null,
-    });
-    log(`Manchete em ${medida.tamanho}px (${medida.altura}px de altura).`);
+    const telas = await montarNaPagina(pagina, post, fotoLocal ? 'foto-tmp.jpg' : null);
     await pagina.waitForTimeout(300);
     const arquivos = [];
-    for (const i of [1, 2]) {
+    for (let i = 1; i <= telas; i++) {
       const arq = path.join(pasta, `${prefixo}-${i}.jpg`);
       await pagina.locator(`#s${i}`).screenshot({ path: arq, type: 'jpeg', quality: 92 });
       arquivos.push(arq);
@@ -219,7 +243,7 @@ async function candidatos() {
         if (post.status && post.status !== 'pendente') continue;
         if (post.foto_fixa) continue;
         const base = path.join(pastaCand, `${data}-${post.slot}`);
-        const assinatura = JSON.stringify([post.fotos || [], post.manchete, post.tema]);
+        const assinatura = JSON.stringify([post.fotos || [], post.manchete, post.tema, post.itens || null, post.periodo || null]);
         const anterior = lerJSON(base + '.json', null);
         if (anterior && anterior.assinatura === assinatura) continue;
         const lista = await buscarCandidatas(post.fotos, usadas, post.permitir_pessoas === true, 9);
@@ -230,10 +254,7 @@ async function candidatos() {
           try {
             const tmp = path.join(AQUI, 'foto-tmp.jpg');
             await baixar(c.url, tmp);
-            fs.copyFileSync(path.resolve(AQUI, '../../src/assets/img/logo-white.png'), path.join(AQUI, 'logo-white.png'));
-            await pagina.goto('file://' + path.join(AQUI, 'modelo.html'));
-            await pagina.evaluate(() => document.fonts.ready);
-            await pagina.evaluate((d) => window.montar(d), { manchete: mancheteSegura(post.manchete), tema: post.tema, foto: 'foto-tmp.jpg' });
+            await montarNaPagina(pagina, post, 'foto-tmp.jpg');
             await pagina.waitForTimeout(250);
             const capa = path.join(SAIDA, `cand-${data}-${post.slot}-${n + 1}.jpg`);
             fs.mkdirSync(SAIDA, { recursive: true });

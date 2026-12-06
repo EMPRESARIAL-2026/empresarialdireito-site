@@ -1,11 +1,12 @@
 # Curadoria diária do Instagram (@empresarial.direito)
 
-Instruções para as tarefas agendadas do Claude que montam e revisam, todo dia, a fila de 3 posts.
-A publicação em si é feita pelo GitHub Actions (`.github/workflows/instagram.yml`) às ~8h, ~12h30 e ~18h30.
+Instruções para as tarefas agendadas do Claude que montam e revisam a fila: 3 posts de notícia por dia útil e o resumo da semana no sábado.
+A publicação em si é feita pelo GitHub Actions (`.github/workflows/instagram.yml`): ~8h, ~12h30 e ~18h30 de segunda a sexta; ~9h30 no sábado.
 
 ## Regra
 
-- 3 posts por dia, de segunda a sábado, com notícias já publicadas no site (`src/noticias/*.md` do branch `main`). **Domingo não tem post** (decisão do Patrick, 05/12/2026).
+- **Segunda a sexta:** 3 posts por dia, com notícias já publicadas no site (`src/noticias/*.md` do branch `main`).
+- **Sábado:** um só post, o **resumo da semana** (ver a seção própria abaixo). **Domingo não tem post.** Total: 16 posts por semana (decisões do Patrick, 05/12/2026).
 - Curadoria mais rigorosa que a do site: só entra o que for de fato relevante e capaz de gerar engajamento.
 
 ## Janela de tempo (decidida pelo Patrick em 05/12/2026)
@@ -38,7 +39,7 @@ Se a janela não tiver 3 notícias nesse nível, busque uma notícia forte do di
 
 ## Equilíbrio de temas
 
-Confira as filas dos últimos 7 dias (21 posts) antes de escolher:
+Confira as filas dos últimos 7 dias (15 posts de notícia, mais o resumo de sábado) antes de escolher:
 
 - **No mesmo dia:** três temas diferentes.
 - **Pilares da casa:** Propriedade intelectual, Recuperação judicial e falência e Societário devem aparecer pelo menos 2 vezes cada em 7 dias. Se um pilar estiver abaixo disso, dê preferência a ele entre as candidatas que passam nos critérios, sem nunca rebaixar o critério para encaixar um tema.
@@ -117,6 +118,41 @@ Teste de 05/12/2026: o Pixabay praticamente não tem fotos do STJ nem do STF. As
 Sempre leia as tags de cada candidata no .json (elas aparecem também embaixo de cada capa na prancha): nome de cidade, país ou monumento estrangeiro nas tags é sinal de lugar identificável. Notícia sobre empresa estrangeira ou fato no exterior pode, claro, usar foto do lugar certo daquele país.
 
 **Recuse sempre:** pessoas (rostos, mãos em destaque, crianças), bonecos e figuras engraçadas, montagens, ilustrações e imagens de IA, texto legível em outra língua ou logotipos e marcas, clichês repetidos (martelo de juiz, balança, aperto de mãos), fotos que sugiram ligação com a empresa ou pessoa da notícia, imagens negativas ou sensacionalistas (algemas, polícia) em notícia sobre empresa real, e fotos parecidas com as dos últimos 7 dias.
+
+## Resumo da semana (sábado, ~9h30)
+
+Aprovado pelo Patrick em 05/12/2026. Carrossel de 7 telas no modelo `resumo.html`: capa com foto ("Notícias que marcaram a semana", subtítulo "A seleção da Empresarial Direito", período embaixo), uma tela por notícia (número grande em limão, tema, manchete, resumo de 1 a 2 frases e fonte) e a chamada final para o site.
+
+- **Quando:** a tarefa de sábado (7h41) monta a fila `fila/AAAA-MM-DD.json` do próprio sábado com **um** post, `"slot": 1`, `"tipo": "resumo"`. O GitHub publica às 9h23.
+- **Quais notícias:** as **5** mais importantes publicadas no site de segunda a sexta da semana (podem já ter ido ao Instagram; o resumo é justamente a retomada do que marcou). Use os mesmos critérios da curadoria diária, com peso maior para "efeito prático" e "novidade ou virada". Temas variados: no máximo 2 do mesmo tema, e pelo menos um pilar da casa (Propriedade intelectual, Recuperação judicial e falência ou Societário) se houver notícia boa. Ordem: da mais importante para a menos importante.
+- **Não diga "as mais lidas"**: o site ainda não mede visitas. O subtítulo é "A seleção da Empresarial Direito" (fixo no modelo).
+- **Textos:** confira cada fato na notícia do site e, se preciso, na fonte original. Manchete reescrita para o Instagram, até ~14 palavras, um termo-chave em `<em>`. Resumo com 1 ou 2 frases curtas (até ~180 caracteres) dizendo o que importa. Se o texto não couber, a automação recusa a arte e avisa qual notícia encurtar.
+- **Foto da capa:** mesmo fluxo da prancha de candidatas. Buscas que remetam a notícia, imprensa ou semana de trabalho (ex.: "newspaper", "newspapers stack", "folders archive", "fountain pen", "law books"), variando a cada semana e nunca repetindo foto já usada. Prefira jornais e papéis em close, com textura, sem manchete ou nome de jornal legível.
+- **Legenda:** 1ª linha "Resumo da semana: as notícias que marcaram o Direito Empresarial de DD/MM a DD/MM."; depois uma linha por notícia, numerada ("1. …"), com a manchete em texto simples; depois "Qual delas mais impacta o seu trabalho? Conta aqui nos comentários."; por fim "Fontes: <veículos, separados por vírgula>." A automação acrescenta o link na bio e as hashtags (3 a 5, sempre com "direitoempresarial" e "resumodasemana").
+
+```json
+{
+  "data": "2026-12-12",
+  "criado_em": "2026-12-12 07:45",
+  "posts": [
+    {
+      "slot": 1,
+      "tipo": "resumo",
+      "periodo": "07/12 a 11/12",
+      "itens": [
+        { "noticia": "src/noticias/2026-12-08-....md", "tema": "Tribunais",
+          "manchete": "STJ vai decidir se os 40 salários-mínimos impenhoráveis valem para <em>empresas</em>",
+          "resumo": "Recursos sobre o tema ficam suspensos até o julgamento. Interessa a credores e a empresas.",
+          "fonte": "Migalhas" }
+      ],
+      "fotos": ["newspapers stack", "folders archive"],
+      "legenda": "Resumo da semana: ...\n\n1. ...\n\nQual delas mais impacta o seu trabalho? Conta aqui nos comentários.\n\nFontes: Migalhas, ConJur.",
+      "hashtags": ["direitoempresarial", "resumodasemana"],
+      "status": "pendente"
+    }
+  ]
+}
+```
 
 ## Regras das artes (já embutidas no modelo)
 

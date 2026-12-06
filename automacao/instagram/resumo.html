@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<!-- Resumo da semana (sábado): capa com foto + uma tela por notícia + chamada final. Aprovado pelo Patrick em 05/12/2026. -->
+<style>
+@font-face{font-family:HG;font-weight:500;src:url(node_modules/@fontsource/hanken-grotesk/files/hanken-grotesk-latin-500-normal.woff2)}
+@font-face{font-family:HG;font-weight:600;src:url(node_modules/@fontsource/hanken-grotesk/files/hanken-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:HG;font-weight:700;src:url(node_modules/@fontsource/hanken-grotesk/files/hanken-grotesk-latin-700-normal.woff2)}
+@font-face{font-family:HG;font-weight:800;src:url(node_modules/@fontsource/hanken-grotesk/files/hanken-grotesk-latin-800-normal.woff2)}
+@font-face{font-family:HG;font-weight:500;src:url(node_modules/@fontsource/hanken-grotesk/files/hanken-grotesk-latin-ext-500-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:HG;font-weight:600;src:url(node_modules/@fontsource/hanken-grotesk/files/hanken-grotesk-latin-ext-600-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:HG;font-weight:800;src:url(node_modules/@fontsource/hanken-grotesk/files/hanken-grotesk-latin-ext-800-normal.woff2);unicode-range:U+0100-024F}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:HG,sans-serif;background:#000}
+/* Margem de segurança: 112 px em todos os lados. */
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;color:#fff;background:linear-gradient(180deg,#001250 0%,#000a33 100%)}
+.rotulo{position:absolute;top:112px;left:112px;font-weight:600;font-size:30px;letter-spacing:.06em;text-transform:uppercase;padding-left:22px;border-left:4px solid #029B8E;text-shadow:0 1px 12px rgba(0,10,51,.6)}
+.pag{position:absolute;top:112px;right:112px;font-weight:600;font-size:30px;letter-spacing:.06em;color:#8C97BD}
+.logo{position:absolute;right:112px;bottom:112px;width:280px}
+/* capa: mesma foto e véu das notícias do dia */
+.capa{background:#001250}
+.capa .foto{position:absolute;inset:0;background-position:center;background-size:cover;filter:grayscale(.15)}
+.capa .veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,18,80,.40) 0%,rgba(0,18,80,.58) 36%,rgba(0,12,56,.95) 64%,#000a33 100%)}
+.capa .bloco{position:absolute;left:112px;right:112px;bottom:300px}
+.capa h1{font-weight:800;font-size:104px;line-height:1;letter-spacing:-.035em}
+.capa h1 em{font-style:normal;color:#C4FF00}
+.capa .sub{margin-top:36px;font-weight:500;font-size:40px;line-height:1.25;color:#D5DBEE}
+.capa .sub b{font-weight:800;color:#fff}
+.capa .periodo{position:absolute;left:112px;bottom:126px;font-weight:600;font-size:30px;letter-spacing:.06em;text-transform:uppercase;padding-left:22px;border-left:4px solid #029B8E}
+/* telas das notícias: o texto flui de cima para baixo e encolhe se não couber */
+.item .corpo{position:absolute;left:112px;right:112px;top:220px}
+.item .n{font-weight:800;font-size:260px;line-height:.85;letter-spacing:-.04em;color:#C4FF00}
+.item .tema{margin-top:56px;font-weight:600;font-size:30px;letter-spacing:.06em;text-transform:uppercase;padding-left:22px;border-left:4px solid #029B8E}
+.item h2{margin-top:36px;font-weight:800;font-size:66px;line-height:1.06;letter-spacing:-.03em}
+.item h2 em{font-style:normal;color:#C4FF00}
+.item p{margin-top:36px;font-weight:500;font-size:34px;line-height:1.35;color:#C6CEE6}
+.item .fonte{position:absolute;left:112px;right:440px;bottom:126px;font-weight:600;font-size:28px;letter-spacing:.04em;color:#8C97BD}
+/* chamada final */
+.cta{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.cta .t{font-weight:800;font-size:66px;line-height:1.1;letter-spacing:-.02em;max-width:856px}
+.cta .t em{font-style:normal;color:#C4FF00}
+.cta .traco{width:56px;height:5px;background:#029B8E;margin:60px 0}
+.cta .acesse{font-weight:700;font-size:30px;letter-spacing:.14em;text-transform:uppercase;color:#C4FF00;margin-bottom:26px}
+.cta .site{border:3px solid #fff;padding:22px 40px;font-weight:700;font-size:38px;letter-spacing:.06em}
+.cta .siga{margin-top:56px;font-weight:600;font-size:32px;letter-spacing:.04em}
+.cta .siga em{font-style:normal;color:#C4FF00}
+.cta .logo{position:static;width:340px;margin-top:70px}
+</style></head><body>
+<div id="telas"></div>
+<script>
+const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+// Preenchido pelo publicar.mjs: window.montarResumo({foto, periodo, itens:[{tema, manchete, resumo, fonte}]})
+// A manchete já chega tratada (só <em> e <br>). Devolve o número de telas; depois, ajustarResumo().
+window.montarResumo = function (d) {
+  const total = d.itens.length;
+  let html = `<div class="slide capa" id="s1">
+    <div class="foto" style="${d.foto ? `background-image:url('${d.foto}')` : ''}"></div><div class="veu"></div>
+    <div class="rotulo">Resumo da semana</div>
+    <div class="bloco"><h1>Notícias que <em>marcaram</em> a semana</h1><div class="sub">A seleção da <b>Empresarial Direito</b></div></div>
+    <div class="periodo">${esc(d.periodo)}</div><img class="logo" src="logo-white.png" alt=""></div>`;
+  d.itens.forEach((it, i) => {
+    html += `<div class="slide item" id="s${i + 2}">
+      <div class="rotulo">Resumo da semana</div><div class="pag">${i + 1}/${total}</div>
+      <div class="corpo"><div class="n">${String(i + 1).padStart(2, '0')}</div><div class="tema">${esc(it.tema)}</div>
+      <h2>${it.manchete}</h2><p>${esc(it.resumo)}</p></div>
+      <div class="fonte">Fonte: ${esc(it.fonte)}</div><img class="logo" src="logo-white.png" alt=""></div>`;
+  });
+  html += `<div class="slide cta" id="s${total + 2}">
+    <div class="t">Quer o detalhe de cada uma? <em>Leia no site.</em></div><div class="traco"></div>
+    <div class="acesse">Acesse nosso site</div><div class="site">EMPRESARIALDIREITO.COM.BR</div>
+    <div class="siga">Siga <em>@empresarial.direito</em></div><img class="logo" src="logo-white.png" alt=""></div>`;
+  document.getElementById('telas').innerHTML = html;
+  return total + 2;
+};
+// Chamado depois que as fontes carregaram (document.fonts.ready), para medir com a fonte certa.
+window.ajustarResumo = function () {
+  // O texto de cada notícia tem de terminar antes da faixa da fonte e do logo (y = 1090).
+  const medidas = [];
+  document.querySelectorAll('.item').forEach((s) => {
+    const corpo = s.querySelector('.corpo'), n = s.querySelector('.n'), h2 = s.querySelector('h2'), p = s.querySelector('p');
+    let k = 0;
+    const passos = [[260, 66, 34], [230, 62, 33], [200, 58, 32], [180, 54, 31], [160, 50, 30], [150, 46, 29], [140, 44, 28]];
+    while (corpo.offsetTop + corpo.offsetHeight > 1090 && k < passos.length - 1) {
+      k++; const [a, b, c] = passos[k];
+      n.style.fontSize = a + 'px'; h2.style.fontSize = b + 'px'; p.style.fontSize = c + 'px';
+    }
+    medidas.push({ fim: corpo.offsetTop + corpo.offsetHeight, manchete: passos[k][1], cabe: corpo.offsetTop + corpo.offsetHeight <= 1090 });
+  });
+  return medidas;
+};
+</script>
+</body></html>
