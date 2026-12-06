@@ -34,6 +34,8 @@ A publicação em si é feita pelo GitHub Actions (`.github/workflows/instagram.
 
 Se a janela não tiver 3 notícias nesse nível, busque uma notícia forte do dia anterior em fonte confiável, publique-a primeiro no site (mesmo formato de `src/noticias/`, commit no `main`) e use-a no post.
 
+**Fontes confiáveis** (as mesmas da página Notícias do site): Valor Econômico e Pipeline, JOTA, Migalhas, ConJur, notícias do STJ, STF, TJSP, CARF, CVM e INPI, Agência Senado e Agência Câmara, Planalto, Brazil Journal, InfoMoney, Exame, Forbes Brasil, Bloomberg Línea, Estadão, Folha, O Globo, Agência Brasil, Reuters. Quando a notícia vier de agregador, use a fonte original.
+
 ## Equilíbrio de temas
 
 Confira as filas dos últimos 7 dias (21 posts) antes de escolher:
