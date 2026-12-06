@@ -267,6 +267,10 @@ async function testar() {
     legenda: 'Teste da automação (não publicado).',
   };
   const foto = await escolherFoto(post.fotos, [], false);
+  if (foto) { // guarda a foto original para estudos de layout
+    fs.mkdirSync(path.join(DADOS, 'artes', 'teste'), { recursive: true });
+    await baixar(foto.url, path.join(DADOS, 'artes', 'teste', `foto-pixabay-${foto.id}.jpg`));
+  }
   const arquivos = await gerarArtes(post, foto, `teste-${Date.now()}`, path.join(DADOS, 'artes', 'teste'));
   for (const a of arquivos) fs.copyFileSync(a, path.join(SAIDA, path.basename(a)));
   log('   Artes:', arquivos.map((a) => path.basename(a)).join(', '));
