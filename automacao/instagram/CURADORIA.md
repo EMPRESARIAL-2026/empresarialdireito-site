@@ -121,10 +121,11 @@ Sempre leia as tags de cada candidata no .json (elas aparecem também embaixo de
 
 ## Resumo da semana (sábado, ~9h30)
 
-Aprovado pelo Patrick em 05/12/2026. Carrossel de 7 telas no modelo `resumo.html`: capa com foto ("Notícias que marcaram a semana", subtítulo "A seleção da Empresarial Direito", período embaixo), uma tela por notícia (número grande em limão, tema, manchete, resumo de 1 a 2 frases e fonte) e a chamada final para o site.
+Aprovado pelo Patrick em 05/12/2026. Carrossel de 7 telas no modelo `resumo.html`: capa com foto ("Notícias que marcaram a semana", subtítulo "A seleção da Empresarial Direito", período embaixo), uma tela por notícia (número grande em limão, sempre do mesmo tamanho e na mesma altura; tema, manchete, resumo de 1 a 2 frases e fonte; ao fundo, bem discreta e escurecida, a foto do post original da notícia no Instagram) e a chamada final para o site.
 
 - **Quando:** a tarefa de sábado (7h41) monta a fila `fila/AAAA-MM-DD.json` do próprio sábado com **um** post, `"slot": 1`, `"tipo": "resumo"`. O GitHub publica às 9h23.
 - **Quais notícias:** as **5** mais importantes publicadas no site de segunda a sexta da semana (podem já ter ido ao Instagram; o resumo é justamente a retomada do que marcou). Use os mesmos critérios da curadoria diária, com peso maior para "efeito prático" e "novidade ou virada". Temas variados: no máximo 2 do mesmo tema, e pelo menos um pilar da casa (Propriedade intelectual, Recuperação judicial e falência ou Societário) se houver notícia boa. Ordem: da mais importante para a menos importante.
+- **Foto de cada tela:** em cada item, grave `"foto_id"` com o ID do Pixabay da foto usada no post original da notícia (campo `foto.id` do post publicado, na fila do dia em que ela saiu). Dê preferência às notícias que foram ao Instagram durante a semana. Se uma notícia escolhida não foi ao Instagram, a tela dela sai sem foto, só com o fundo azul.
 - **Não diga "as mais lidas"**: o site ainda não mede visitas. O subtítulo é "A seleção da Empresarial Direito" (fixo no modelo).
 - **Textos:** confira cada fato na notícia do site e, se preciso, na fonte original. Manchete reescrita para o Instagram, até ~14 palavras, um termo-chave em `<em>`. Resumo com 1 ou 2 frases curtas (até ~180 caracteres) dizendo o que importa. Se o texto não couber, a automação recusa a arte e avisa qual notícia encurtar.
 - **Foto da capa:** mesmo fluxo da prancha de candidatas. Buscas que remetam a notícia, imprensa ou semana de trabalho (ex.: "newspaper", "newspapers stack", "folders archive", "fountain pen", "law books"), variando a cada semana e nunca repetindo foto já usada. Prefira jornais e papéis em close, com textura, sem manchete ou nome de jornal legível.
@@ -143,7 +144,7 @@ Aprovado pelo Patrick em 05/12/2026. Carrossel de 7 telas no modelo `resumo.html
         { "noticia": "src/noticias/2026-12-08-....md", "tema": "Tribunais",
           "manchete": "STJ vai decidir se os 40 salários-mínimos impenhoráveis valem para <em>empresas</em>",
           "resumo": "Recursos sobre o tema ficam suspensos até o julgamento. Interessa a credores e a empresas.",
-          "fonte": "Migalhas" }
+          "fonte": "Migalhas", "foto_id": 4781577 }
       ],
       "fotos": ["newspapers stack", "folders archive"],
       "legenda": "Resumo da semana: ...\n\n1. ...\n\nQual delas mais impacta o seu trabalho? Conta aqui nos comentários.\n\nFontes: Migalhas, ConJur.",
