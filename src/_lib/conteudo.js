@@ -76,6 +76,8 @@ export default function carregar() {
   const equipe = ler("equipe").sort((a, b) => (a.ordem || 99) - (b.ordem || 99)).map((p) => ({
     slug: p.slug, name: p.nome, assinatura: p.nome_assinatura || p.nome, initials: iniciais(p.nome),
     photo: p.foto || "", hasPhoto: !!p.foto, noPhoto: !p.foto,
+    // Foto redonda pequena (assinatura dos textos): recorte quadrado no rosto, se existir avatar-<nome>.jpg.
+    avatar: (() => { const a = String(p.foto || "").replace(/equipe-([^/]+)$/, "avatar-$1"); return a && a !== p.foto && fs.existsSync("src" + a) ? a : (p.foto || ""); })(),
     url: p.instagram || "", handle: handleDe(p.instagram), hasIg: !!handleDe(p.instagram),
     bio: p.minibio || "", hasBio: !!p.minibio,
   }));
@@ -104,7 +106,7 @@ export default function carregar() {
         kicker: [tipo, detalhe].filter(Boolean).join(" · "),
         tipoFiltro: TIPOS[tipo], temas, temasSlug: temas.map(slugTema).join(" "),
         iso: isoDe(a.data).slice(0, 10), dateLong: dataLonga(a.data), date: imprensa ? a.veiculo : dataLonga(a.data),
-        author: p.assinatura || "Empresarial Direito", authorPhoto: p.photo || "/assets/img/logo-color.png", authorBio: p.bio || "",
+        author: p.assinatura || "Empresarial Direito", authorPhoto: p.avatar || "/assets/img/logo-color.png", authorBio: p.bio || "",
         ext: !!ext, int: !ext, href: ext || `/artigos/${a.slug}.html`, source: a.veiculo || "",
         go: ext ? `Ler no ${a.veiculo || "site de origem"}` : tipo === "Artigo" ? "Ler o artigo" : "Ler o texto",
         meta: imprensa ? `${a.veiculo} · ${min} min de leitura` : `${dataLonga(a.data)} · ${min} min de leitura`,
@@ -127,7 +129,7 @@ export default function carregar() {
         kicker: ["Jurisprudência comentada", tribunal].filter(Boolean).join(" · "),
         tipoFiltro: "jurisprudencia", temas, temasSlug: temas.map(slugTema).join(" "),
         iso: isoDe(j.data).slice(0, 10), dateLong: dataLonga(j.data), date: dataLonga(j.data),
-        author: p.assinatura || "Empresarial Direito", authorPhoto: p.photo || "/assets/img/logo-color.png", authorBio: p.bio || "",
+        author: p.assinatura || "Empresarial Direito", authorPhoto: p.avatar || "/assets/img/logo-color.png", authorBio: p.bio || "",
         ext: false, int: true, href: `/jurisprudencia/${j.slug}.html`, source: "",
         go: "Ler o comentário",
         meta: `${dataLonga(j.data)} · ${Math.max(1, Math.round(palavras / 210))} min de leitura`,
