@@ -1,9 +1,0 @@
-{
-  "data": "2099-12-31",
-  "teste": "Fila de teste da curadoria de fotos (não é publicada: a automação só publica a fila do dia).",
-  "posts": [
-    {"slot": 1, "manchete": "Os 40 salários-mínimos protegidos da penhora valem para <em>empresas?</em><br>O STJ vai decidir", "tema": "Tribunais", "fotos": ["courthouse columns", "law library books", "court building architecture"], "legenda": "teste", "status": "pendente"},
-    {"slot": 2, "manchete": "STF trava de novo julgamento de <em>R$ 80 bilhões</em> sobre o Refis", "tema": "Tributário", "fotos": ["tax documents calculator", "financial documents desk", "government building"], "legenda": "teste", "status": "pendente"},
-    {"slot": 3, "manchete": "Petrobras compra 42% da Neomille e <em>volta ao etanol</em> de milho", "tema": "Mundo corporativo", "fotos": ["corn field harvest", "corn crop aerial", "ethanol plant"], "legenda": "teste", "status": "pendente"}
-  ]
-}
