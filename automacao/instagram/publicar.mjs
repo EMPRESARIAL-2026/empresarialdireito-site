@@ -110,8 +110,12 @@ async function buscarCandidatas(buscas, usadas, permitirPessoas, maximo = 9) {
   if (!PIXABAY) { log('PIXABAY_API_KEY ausente.'); return []; }
   const vistas = new Set(usadas);
   const lista = [];
+  // Divide as vagas entre as buscas, para a prancha ter variedade (e não 9 fotos da primeira busca).
+  const porBusca = Math.max(1, Math.ceil(maximo / Math.max(1, (buscas || []).length)));
   for (const q of buscas || []) {
+    let daBusca = 0;
     for (const extra of [{ editors_choice: 'true' }, {}]) {
+      if (daBusca >= porBusca) break;
       const hits = await pixabay({ q, per_page: '60', min_width: '1920', order: 'popular', ...extra });
       for (const h of hits) {
         if (vistas.has(h.id)) continue;
@@ -128,7 +132,9 @@ async function buscarCandidatas(buscas, usadas, permitirPessoas, maximo = 9) {
         lista.push({ id: h.id, autor: h.user, pagina: h.pageURL, url: h.largeImageURL, previa: h.webformatURL,
           busca: q, tags: h.tags, curtidas: h.likes, downloads: h.downloads, largura: h.imageWidth, altura: h.imageHeight,
           escolha_editores: !!extra.editors_choice });
+        daBusca++;
         if (lista.length >= maximo) return lista;
+        if (daBusca >= porBusca) break;
       }
     }
   }
