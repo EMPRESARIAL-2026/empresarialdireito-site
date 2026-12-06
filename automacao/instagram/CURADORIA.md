@@ -39,7 +39,9 @@ Arquivo `fila/AAAA-MM-DD.json` (data de hoje, horário de Brasília) no branch `
       "manchete": "STF trava de novo julgamento de <em>R$ 80 bilhões</em> sobre o Refis",
       "tema": "Tributário",
       "fotos": ["tax documents calculator", "government building columns"],
-      "legenda": "Texto da legenda…",
+      "estilo": "A",
+      "legenda": "Texto da legenda, terminando em Fonte: <veículo>.",
+      "hashtags": ["direitoempresarial", "stf", "refis"],
       "status": "pendente"
     }
   ]
@@ -50,7 +52,13 @@ Arquivo `fila/AAAA-MM-DD.json` (data de hoje, horário de Brasília) no branch `
 - **tema:** um dos temas do site (Societário, Recuperação judicial, Propriedade intelectual, Tributário, Contratos, Mercado de capitais, Mundo corporativo, Tribunais).
 - **fotos:** 2 ou 3 buscas **em inglês** para o Pixabay, da mais específica para a mais genérica, ligadas ao assunto concreto (setor, objeto, cenário). Sem clichê repetido (martelo de juiz todo dia). A automação descarta fotos com pessoas e fotos já usadas.
 - **permitir_pessoas** (opcional, `true`): só se a foto precisar de pessoas e a notícia não for negativa.
-- **legenda:** gancho na primeira linha; 2 ou 3 frases com palavras próprias sobre o que aconteceu e o que muda na prática; "Fonte: <veículo>."; "Leia mais em empresarialdireito.com.br"; 3 a 5 hashtags. Sem copiar trechos da matéria. O crédito da foto é acrescentado pela automação.
+- **estilo** e **legenda:** escolha, caso a caso, um dos dois modelos aprovados pelo Patrick (05/12/2026) e escreva com palavras próprias, sem copiar trechos da matéria. A legenda termina sempre com "Fonte: <veículo>." (o veículo da notícia original).
+  - **A · Direto ao ponto** (notícias de efeito prático, decisões, números): 1ª linha = gancho (a pergunta ou o fato da manchete); depois 2 frases sobre o que aconteceu; depois um parágrafo começando com "Na prática:" dizendo o que muda e para quem; por fim "Fonte: <veículo>."
+  - **B · Conversa** (temas que dividem opiniões, bom para o horário das 18h30): 1ª linha = pergunta curta e direta; depois 2 frases sobre o que aconteceu; depois uma pergunta ao público convidando a comentar (ex.: "E você, …? Conta aqui nos comentários."); por fim "Fonte: <veículo>."
+  - Exemplo A: "Os 40 salários-mínimos protegidos da penhora valem também para empresas?\n\nA Corte Especial do STJ vai decidir se a proteção do art. 833, X, do CPC alcança pessoas jurídicas (Tema 1.484). Enquanto isso, ficam suspensos os recursos sobre o assunto.\n\nNa prática: a decisão afeta credores e empresas que discutem a penhora de capital de giro.\n\nFonte: Migalhas."
+  - Exemplo B: "Empresa também tem dinheiro impenhorável?\n\nO STJ vai responder. A Corte Especial afetou o Tema 1.484 para definir se o limite de 40 salários-mínimos do art. 833, X, do CPC protege pessoas jurídicas, e os recursos sobre o tema ficam parados até lá.\n\nE você, acha que a proteção deveria valer para empresas? Conta aqui nos comentários.\n\nFonte: Migalhas."
+  - **Não escreva** o link do site, o crédito da foto nem as hashtags dentro de "legenda": a automação acrescenta, nesta ordem, "Leia mais em https://empresarialdireito.com.br", "Foto: <autor> / Pixabay" e as hashtags.
+- **hashtags:** 3 a 5, sem o "#", em minúsculas e sem acentos, ligadas ao tema (sempre incluir "direitoempresarial").
 - **status:** sempre `"pendente"` ao criar. A automação muda para `gerado`, `publicado` ou `erro`.
 
 ## Regras das artes (já embutidas no modelo)

@@ -143,10 +143,14 @@ async function gerarArtes(post, foto, prefixo, pasta = SAIDA) {
   }
 }
 
+// Toda legenda sai com o link da home do site (pedido do Patrick, 05/12/2026), o crédito da foto e as hashtags no fim.
+const SITE = 'https://empresarialdireito.com.br';
 function legendaFinal(post, foto) {
-  let txt = post.legenda.trim();
-  if (foto) txt += `\n\nFoto: ${foto.autor} / Pixabay`;
-  return txt.slice(0, 2200);
+  const partes = [post.legenda.trim(), `Leia mais em ${SITE}`];
+  if (foto) partes.push(`Foto: ${foto.autor} / Pixabay`);
+  const tags = (post.hashtags || []).map((h) => '#' + String(h).replace(/^#/, '').trim()).filter((h) => h.length > 1);
+  if (tags.length) partes.push(tags.join(' '));
+  return partes.join('\n\n').slice(0, 2200);
 }
 
 // ---------- publicação ----------
@@ -264,7 +268,7 @@ async function testar() {
   const post = {
     manchete: 'Os 40 salários-mínimos protegidos da penhora valem para <em>empresas?</em><br>O STJ vai decidir',
     tema: 'Tribunais', fotos: ['courthouse columns', 'law books library'],
-    legenda: 'Teste da automação (não publicado).',
+    legenda: 'Teste da automação (não publicado).\n\nFonte: Migalhas.', hashtags: ['direitoempresarial', 'stj'],
   };
   const foto = await escolherFoto(post.fotos, [], false);
   if (foto) { // guarda a foto original para estudos de layout
