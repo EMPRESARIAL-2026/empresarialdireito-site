@@ -27,7 +27,8 @@ const PIXABAY = process.env.PIXABAY_API_KEY || '';
 // e a foto não pode sugerir que alguém real está ligado à notícia).
 const PESSOAS = ['person', 'people', 'man', 'men', 'woman', 'women', 'girl', 'boy', 'child', 'children', 'kid',
   'face', 'portrait', 'businessman', 'businesswoman', 'model', 'smile', 'crowd', 'lady', 'guy', 'baby', 'selfie', 'human',
-  'female', 'male', 'businesspeople', 'teamwork', 'kids', 'student', 'students', 'worker', 'workers'];
+  'female', 'male', 'businesspeople', 'teamwork', 'kids', 'student', 'students', 'worker', 'workers',
+  'artist', 'performer', 'alive', 'tourist', 'tourists', 'pedestrian', 'pedestrians'];
 
 // ---------- utilidades ----------
 const log = (...a) => console.log('[instagram]', ...a);
