@@ -40,14 +40,15 @@ body{font-family:HG,sans-serif;background:#000}
 .item .fonte{position:absolute;left:112px;right:440px;bottom:146px;font-weight:600;font-size:28px;line-height:28px;letter-spacing:.04em;color:#8C97BD}
 /* chamada final */
 .cta{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-.cta .t{font-weight:800;font-size:66px;line-height:1.1;letter-spacing:-.02em;max-width:856px}
+.cta .fundo{position:absolute;inset:0;background-position:center;background-size:cover;opacity:.22;filter:grayscale(.4) brightness(.6)}
+.cta .agenda,.cta .t,.cta .traco,.cta .acesse,.cta .site{position:relative}
+.cta .agenda{font-weight:600;font-size:30px;letter-spacing:.06em;text-transform:uppercase;padding-left:22px;border-left:4px solid #029B8E;margin-bottom:56px}
+.cta .t{font-weight:800;font-size:62px;line-height:1.12;letter-spacing:-.015em;text-transform:uppercase;max-width:856px}
 .cta .t em{font-style:normal;color:#C4FF00}
 .cta .traco{width:56px;height:5px;background:#029B8E;margin:60px 0}
 .cta .acesse{font-weight:700;font-size:30px;letter-spacing:.14em;text-transform:uppercase;color:#C4FF00;margin-bottom:26px}
 .cta .site{border:3px solid #fff;padding:22px 40px;font-weight:700;font-size:38px;letter-spacing:.06em}
-.cta .siga{margin-top:56px;font-weight:600;font-size:32px;letter-spacing:.04em}
-.cta .siga em{font-style:normal;color:#C4FF00}
-.cta .logo{position:static;width:340px;margin-top:70px}
+.cta .logo{position:relative;right:auto;bottom:auto;width:340px;margin-top:70px}
 </style></head><body>
 <div id="telas"></div>
 <script>
@@ -69,10 +70,12 @@ window.montarResumo = function (d) {
       <h2>${it.manchete}</h2><p>${esc(it.resumo)}</p></div>
       <div class="fonte">Fonte: ${esc(it.fonte)}</div><img class="logo" src="logo-white.png" alt=""></div>`;
   });
-  html += `<div class="slide cta" id="s${total + 2}">
-    <div class="t">Quer o detalhe de cada uma? <em>Leia no site.</em></div><div class="traco"></div>
-    <div class="acesse">Acesse nosso site</div><div class="site">EMPRESARIALDIREITO.COM.BR</div>
-    <div class="siga">Siga <em>@empresarial.direito</em></div><img class="logo" src="logo-white.png" alt=""></div>`;
+  // Chamada final "encontro marcado" (opção 2, escolhida pelo Patrick em 06/12/2026), com a foto da capa discreta ao fundo.
+  html += `<div class="slide cta" id="s${total + 2}">${d.foto ? `<div class="fundo" style="background-image:url('${d.foto}')"></div>` : ''}
+    <div class="agenda">Todo sábado</div>
+    <div class="t">O resumo da semana na <em>@empresarial.direito</em></div><div class="traco"></div>
+    <div class="acesse">Detalhes de cada notícia</div><div class="site">EMPRESARIALDIREITO.COM.BR</div>
+    <img class="logo" src="logo-white.png" alt=""></div>`;
   document.getElementById('telas').innerHTML = html;
   return total + 2;
 };
