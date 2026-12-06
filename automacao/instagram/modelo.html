@@ -11,12 +11,10 @@ body{font-family:HG,sans-serif;background:#000}
 /* Margem de segurança: 112 px em todos os lados (padrão do Canva da Empresarial). */
 .slide{width:1080px;height:1350px;position:relative;overflow:hidden;color:#fff}
 .capa{background:#001250}
-.capa .foto{position:absolute;inset:0;background-position:center;background-size:cover}
-/* Foto clara no alto; o azul só escurece da metade para baixo, onde fica o texto. */
-.capa .veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,18,80,0) 0%,rgba(0,18,80,.08) 30%,rgba(0,18,80,.55) 50%,rgba(0,12,56,.90) 68%,#000a33 100%)}
-/* Rótulo em selo limão (letra azul), legível sobre qualquer foto. */
-.capa .kicker{position:absolute;top:112px;left:112px;font-weight:800;font-size:24px;letter-spacing:.16em;text-transform:uppercase;color:#001250;background:#C4FF00;padding:12px 22px 11px 24px;border-radius:999px}
-.capa h1{position:absolute;left:112px;right:112px;bottom:262px;font-weight:800;font-size:80px;line-height:1.05;letter-spacing:-.03em;text-shadow:0 2px 24px rgba(0,10,51,.45)}
+.capa .foto{position:absolute;inset:0;background-position:center;background-size:cover;filter:grayscale(.15)}
+.capa .veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,18,80,.40) 0%,rgba(0,18,80,.58) 36%,rgba(0,12,56,.95) 64%,#000a33 100%)}
+.capa .kicker{position:absolute;top:112px;left:112px;font-weight:700;font-size:26px;letter-spacing:.18em;text-transform:uppercase;color:#C4FF00}
+.capa h1{position:absolute;left:112px;right:112px;bottom:262px;font-weight:800;font-size:80px;line-height:1.05;letter-spacing:-.03em}
 .capa h1 em{font-style:normal;color:#C4FF00}
 .capa .tema{position:absolute;left:112px;bottom:126px;font-weight:600;font-size:34px;letter-spacing:.06em;text-transform:uppercase;padding-left:22px;border-left:4px solid #029B8E}
 .capa .logo{position:absolute;right:112px;bottom:112px;width:280px}
