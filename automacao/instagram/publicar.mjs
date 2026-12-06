@@ -86,26 +86,59 @@ async function idDaConta() {
 }
 
 // ---------- foto (Pixabay) ----------
-async function escolherFoto(buscas, usadas, permitirPessoas) {
-  if (!PIXABAY) { log('PIXABAY_API_KEY ausente: arte sai sem foto.'); return null; }
+// Termos que indicam ilustração, render ou imagem de IA: o padrão da casa é fotografia real.
+const NAO_FOTO = ['illustration', 'render', '3d', 'ai', 'generated', 'artificial intelligence', 'digital art', 'vector', 'cartoon', 'clipart', 'drawing', 'painting', 'mockup', 'text', 'logo', 'icon'];
+
+function tagsDe(h) {
+  const brutas = h.tags.toLowerCase().split(/,\s*/);
+  return { frases: brutas, palavras: brutas.flatMap((t) => t.split(' ')) };
+}
+
+async function pixabay(params) {
+  const url = new URL('https://pixabay.com/api/');
+  url.search = new URLSearchParams({ key: PIXABAY, image_type: 'photo', safesearch: 'true', lang: 'en', ...params }).toString();
+  const r = await fetch(url);
+  if (!r.ok) { log(`Pixabay ${JSON.stringify(params)}: HTTP ${r.status}`); return []; }
+  return (await r.json()).hits || [];
+}
+
+// Busca fotos candidatas com padrão de qualidade: fotografia real, alta resolução, sem pessoas, sem ilustração/IA,
+// não usada antes. Primeiro a seleção dos editores do Pixabay, depois as mais populares.
+async function buscarCandidatas(buscas, usadas, permitirPessoas, maximo = 9) {
+  if (!PIXABAY) { log('PIXABAY_API_KEY ausente.'); return []; }
+  const vistas = new Set(usadas);
+  const lista = [];
   for (const q of buscas || []) {
-    const url = new URL('https://pixabay.com/api/');
-    url.search = new URLSearchParams({ key: PIXABAY, q, image_type: 'photo', safesearch: 'true', per_page: '40', min_width: '1080', lang: 'en' }).toString();
-    const r = await fetch(url);
-    if (!r.ok) { log(`Pixabay "${q}": HTTP ${r.status}`); continue; }
-    const { hits = [] } = await r.json();
-    const boa = hits.find((h) => {
-      if (usadas.includes(h.id)) return false;
-      const tags = h.tags.toLowerCase().split(/,\s*/).flatMap((t) => t.split(' '));
-      return permitirPessoas || !tags.some((t) => PESSOAS.includes(t));
-    });
-    if (boa) {
-      log(`Foto: Pixabay ${boa.id} (${boa.user}) para "${q}"`);
-      return { id: boa.id, autor: boa.user, pagina: boa.pageURL, url: boa.largeImageURL, busca: q };
+    for (const extra of [{ editors_choice: 'true' }, {}]) {
+      const hits = await pixabay({ q, per_page: '60', min_width: '1920', order: 'popular', ...extra });
+      for (const h of hits) {
+        if (vistas.has(h.id)) continue;
+        vistas.add(h.id);
+        const { frases, palavras } = tagsDe(h);
+        if (!permitirPessoas && palavras.some((t) => PESSOAS.includes(t))) continue;
+        if (frases.some((t) => NAO_FOTO.includes(t)) || palavras.some((t) => ['illustration', 'render', 'cartoon', 'vector'].includes(t))) continue;
+        if (h.imageWidth < 1920 || h.imageHeight < 1080) continue;
+        lista.push({ id: h.id, autor: h.user, pagina: h.pageURL, url: h.largeImageURL, previa: h.webformatURL,
+          busca: q, tags: h.tags, curtidas: h.likes, downloads: h.downloads, largura: h.imageWidth, altura: h.imageHeight,
+          escolha_editores: !!extra.editors_choice });
+        if (lista.length >= maximo) return lista;
+      }
     }
-    log(`Pixabay "${q}": nenhuma foto adequada entre ${hits.length}.`);
   }
-  return null;
+  return lista;
+}
+
+// Sem foto escolhida pela curadoria: usa a melhor candidata automática (reserva).
+async function escolherFoto(buscas, usadas, permitirPessoas) {
+  const [boa] = await buscarCandidatas(buscas, usadas, permitirPessoas, 1);
+  if (boa) log(`Foto automática (reserva): Pixabay ${boa.id} (${boa.autor}) para "${boa.busca}"`);
+  return boa || null;
+}
+
+// O endereço de download do Pixabay expira; se falhar, pede um novo pelo ID da foto.
+async function fotoPorId(id) {
+  const [h] = await pixabay({ id: String(id) });
+  return h ? { id: h.id, autor: h.user, pagina: h.pageURL, url: h.largeImageURL } : null;
 }
 
 async function baixar(url, destino) {
@@ -118,7 +151,16 @@ async function baixar(url, destino) {
 async function gerarArtes(post, foto, prefixo, pasta = SAIDA) {
   fs.mkdirSync(pasta, { recursive: true });
   let fotoLocal = null;
-  if (foto) { fotoLocal = path.join(AQUI, 'foto-tmp.jpg'); await baixar(foto.url, fotoLocal); }
+  if (foto) {
+    fotoLocal = path.join(AQUI, 'foto-tmp.jpg');
+    try { await baixar(foto.url, fotoLocal); }
+    catch (e) {
+      const nova = foto.id ? await fotoPorId(foto.id) : null;
+      if (!nova) throw e;
+      log(`Endereço da foto ${foto.id} expirou; usando um novo.`);
+      await baixar(nova.url, fotoLocal);
+    }
+  }
   fs.copyFileSync(path.resolve(AQUI, '../../src/assets/img/logo-white.png'), path.join(AQUI, 'logo-white.png'));
   const navegador = await chromium.launch({ executablePath: process.env.CHROME_PATH || undefined });
   try {
@@ -141,6 +183,74 @@ async function gerarArtes(post, foto, prefixo, pasta = SAIDA) {
     await navegador.close();
     if (fotoLocal) fs.rmSync(fotoLocal, { force: true });
   }
+}
+
+// ---------- curadoria de fotos ----------
+// Para cada post pendente sem foto escolhida, busca até 9 fotos candidatas, monta a capa com cada uma e grava
+// uma prancha numerada (candidatos/AAAA-MM-DD-N.jpg) e a lista (candidatos/AAAA-MM-DD-N.json) no branch instagram.
+// A curadoria do Claude olha a prancha e grava a escolhida em "foto_fixa" na fila.
+async function candidatos() {
+  const hoje = hojeSP();
+  const pastaFila = path.join(DADOS, 'fila');
+  const pastaCand = path.join(DADOS, 'candidatos');
+  fs.mkdirSync(pastaCand, { recursive: true });
+  const usadas = lerJSON(path.join(DADOS, 'fotos-usadas.json'), []);
+  const arquivos = fs.existsSync(pastaFila) ? fs.readdirSync(pastaFila).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f) && f.slice(0, 10) >= hoje) : [];
+  let gerou = 0;
+  const navegador = await chromium.launch({ executablePath: process.env.CHROME_PATH || undefined });
+  try {
+    for (const arq of arquivos) {
+      const data = arq.slice(0, 10);
+      const fila = lerJSON(path.join(pastaFila, arq), { posts: [] });
+      for (const post of fila.posts) {
+        if (post.status && post.status !== 'pendente') continue;
+        if (post.foto_fixa) continue;
+        const base = path.join(pastaCand, `${data}-${post.slot}`);
+        const assinatura = JSON.stringify([post.fotos || [], post.manchete, post.tema]);
+        const anterior = lerJSON(base + '.json', null);
+        if (anterior && anterior.assinatura === assinatura) continue;
+        const lista = await buscarCandidatas(post.fotos, usadas, post.permitir_pessoas === true, 9);
+        log(`${data} horário ${post.slot}: ${lista.length} candidatas.`);
+        const capas = [];
+        for (const [n, c] of lista.entries()) {
+          const pagina = await navegador.newPage({ viewport: { width: 1080, height: 1350 } });
+          try {
+            const tmp = path.join(AQUI, 'foto-tmp.jpg');
+            await baixar(c.url, tmp);
+            fs.copyFileSync(path.resolve(AQUI, '../../src/assets/img/logo-white.png'), path.join(AQUI, 'logo-white.png'));
+            await pagina.goto('file://' + path.join(AQUI, 'modelo.html'));
+            await pagina.evaluate(() => document.fonts.ready);
+            await pagina.evaluate((d) => window.montar(d), { manchete: mancheteSegura(post.manchete), tema: post.tema, foto: 'foto-tmp.jpg' });
+            await pagina.waitForTimeout(250);
+            const capa = path.join(SAIDA, `cand-${data}-${post.slot}-${n + 1}.jpg`);
+            fs.mkdirSync(SAIDA, { recursive: true });
+            await pagina.locator('#s1').screenshot({ path: capa, type: 'jpeg', quality: 80 });
+            capas.push({ n: n + 1, capa, c });
+          } catch (e) { log(`Candidata ${c.id} ignorada: ${e.message}`); }
+          finally { await pagina.close(); }
+        }
+        // Prancha 3 x 3 com o número de cada opção.
+        const celulas = capas.map(({ n, capa, c }) => `<figure><img src="file://${capa}"><figcaption><b>${n}</b> · ${c.id}${c.escolha_editores ? ' · ★' : ''}</figcaption></figure>`).join('');
+        const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{margin:0;background:#fff;font:22px sans-serif}
+          .g{display:grid;grid-template-columns:repeat(3,432px);gap:24px;padding:24px}figure{margin:0}img{width:432px;height:540px;display:block}
+          figcaption{padding:8px 2px;color:#001250}b{font-size:30px}</style></head><body><div class="g">${celulas}</div></body></html>`;
+        const htmlPrancha = path.join(SAIDA, `prancha-${data}-${post.slot}.html`);
+        fs.writeFileSync(htmlPrancha, html);
+        const prancha = await navegador.newPage({ viewport: { width: 1392, height: 600 } });
+        await prancha.goto('file://' + htmlPrancha, { waitUntil: 'load' });
+        await prancha.screenshot({ path: base + '.jpg', type: 'jpeg', quality: 82, fullPage: true });
+        await prancha.close();
+        gravarJSON(base + '.json', { data, slot: post.slot, assinatura, buscas: post.fotos || [], gerado_em: agoraSP(),
+          candidatas: capas.map(({ n, c }) => ({ n, ...c })) });
+        gerou++;
+      }
+    }
+  } finally {
+    await navegador.close();
+    fs.rmSync(path.join(AQUI, 'foto-tmp.jpg'), { force: true });
+  }
+  if (gerou) salvarNoBranch(`Instagram: fotos candidatas (${gerou} post${gerou > 1 ? 's' : ''})`);
+  else log('Nenhum post precisando de fotos candidatas.');
 }
 
 // Toda legenda leva ao site pelo link da bio (o Instagram não deixa link clicável na legenda) e termina com as hashtags.
@@ -294,7 +404,8 @@ try {
   if (acao === 'publicar') await publicar(Number(arg));
   else if (acao === 'previa') await previa(arg || undefined);
   else if (acao === 'testar') await testar();
-  else { console.error('Uso: node publicar.mjs publicar <1|2|3> | previa [data] | testar'); process.exit(2); }
+  else if (acao === 'candidatos') await candidatos();
+  else { console.error('Uso: node publicar.mjs publicar <1|2|3> | previa [data] | testar | candidatos'); process.exit(2); }
 } catch (e) {
   console.error('[instagram] ERRO:', e.message);
   process.exit(1);
