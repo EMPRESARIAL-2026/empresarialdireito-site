@@ -29,13 +29,15 @@ body{font-family:HG,sans-serif;background:#000}
 /* telas das notícias: o texto flui de cima para baixo e encolhe se não couber */
 /* foto do post original da notícia ao fundo, discreta: transparência uniforme sobre o azul, sem degradê */
 .item .fundo{position:absolute;inset:0;background-position:center;background-size:cover;opacity:.22;filter:grayscale(.4) brightness(.6)}
-.item .corpo{position:absolute;left:112px;right:112px;top:220px}
-.item .n{font-weight:800;font-size:200px;line-height:.85;letter-spacing:-.04em;color:#C4FF00}
-.item .tema{margin-top:56px;font-weight:600;font-size:30px;letter-spacing:.06em;text-transform:uppercase;padding-left:22px;border-left:4px solid #029B8E}
+/* número sempre no alto, mesmo tamanho e altura; tema, manchete e resumo começam mais abaixo, em y = 520 */
+.item .n{position:absolute;left:104px;top:220px;font-weight:800;font-size:200px;line-height:.85;letter-spacing:-.04em;color:#C4FF00}
+.item .corpo{position:absolute;left:112px;right:112px;top:520px}
+.item .tema{font-weight:600;font-size:30px;letter-spacing:.06em;text-transform:uppercase;padding-left:22px;border-left:4px solid #029B8E}
 .item h2{margin-top:36px;font-weight:800;font-size:66px;line-height:1.06;letter-spacing:-.03em}
 .item h2 em{font-style:normal;color:#C4FF00}
 .item p{margin-top:36px;font-weight:500;font-size:34px;line-height:1.35;color:#C6CEE6}
-.item .fonte{position:absolute;left:112px;right:440px;bottom:126px;font-weight:600;font-size:28px;letter-spacing:.04em;color:#8C97BD}
+/* fonte centralizada na altura do logo (logo: 280 x 95 px, base a 112 px) */
+.item .fonte{position:absolute;left:112px;right:440px;bottom:146px;font-weight:600;font-size:28px;line-height:28px;letter-spacing:.04em;color:#8C97BD}
 /* chamada final */
 .cta{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .cta .t{font-weight:800;font-size:66px;line-height:1.1;letter-spacing:-.02em;max-width:856px}
@@ -63,7 +65,7 @@ window.montarResumo = function (d) {
   d.itens.forEach((it, i) => {
     html += `<div class="slide item" id="s${i + 2}">${it.foto ? `<div class="fundo" style="background-image:url('${it.foto}')"></div>` : ''}
       <div class="rotulo">Resumo da semana</div><div class="pag">${i + 1}/${total}</div>
-      <div class="corpo"><div class="n">${String(i + 1).padStart(2, '0')}</div><div class="tema">${esc(it.tema)}</div>
+      <div class="n">${String(i + 1).padStart(2, '0')}</div><div class="corpo"><div class="tema">${esc(it.tema)}</div>
       <h2>${it.manchete}</h2><p>${esc(it.resumo)}</p></div>
       <div class="fonte">Fonte: ${esc(it.fonte)}</div><img class="logo" src="logo-white.png" alt=""></div>`;
   });
