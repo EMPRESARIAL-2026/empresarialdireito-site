@@ -143,11 +143,12 @@ async function gerarArtes(post, foto, prefixo, pasta = SAIDA) {
   }
 }
 
-// Toda legenda leva ao site pelo link da bio (o Instagram não deixa link clicável na legenda), o crédito da foto e as hashtags no fim.
-const CHAMADA_SITE = 'Leia mais no site da Empresarial Direito: link na bio.';
-function legendaFinal(post, foto) {
+// Toda legenda leva ao site pelo link da bio (o Instagram não deixa link clicável na legenda) e termina com as hashtags.
+// Sem crédito da foto na legenda (decisão do Patrick, 05/12/2026; a licença do Pixabay não exige). O autor e o ID da foto
+// continuam registrados na fila, caso seja preciso creditar depois.
+const CHAMADA_SITE = '🔗 Leia mais no site da Empresarial Direito: link na bio.';
+function legendaFinal(post, foto) { // eslint-disable-line no-unused-vars
   const partes = [post.legenda.trim(), CHAMADA_SITE];
-  if (foto) partes.push(`Foto: ${foto.autor} / Pixabay`);
   const tags = (post.hashtags || []).map((h) => '#' + String(h).replace(/^#/, '').trim()).filter((h) => h.length > 1);
   if (tags.length) partes.push(tags.join(' '));
   return partes.join('\n\n').slice(0, 2200);
