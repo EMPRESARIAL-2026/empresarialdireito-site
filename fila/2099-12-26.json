@@ -54,7 +54,14 @@
         "direitoempresarial",
         "resumodasemana"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 1853667,
+        "autor": "Pexels",
+        "pagina": "https://pixabay.com/photos/bundle-jute-rope-newspaper-1853667/",
+        "url": "https://pixabay.com/get/g35be792c16f2dec6201682bdd6ad5b03bbcf65f03c44ffe21dc490d7dec8e9c80513338eabffac76fbdbf901a815c37ba1f13ec7e648050ec0f2963ada749850_1280.jpg",
+        "busca": "newspapers stack"
+      }
     }
   ]
 }
