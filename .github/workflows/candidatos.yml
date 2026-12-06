@@ -1,0 +1,49 @@
+# Quando a curadoria grava ou muda uma fila (fila/AAAA-MM-DD.json), monta as fotos candidatas de cada post
+# ainda sem foto escolhida e grava a prancha em candidatos/. O código fica no branch main (automacao/instagram).
+name: Instagram - fotos candidatas
+
+on:
+  push:
+    branches: [instagram]
+    paths: ['fila/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  candidatos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Código (main)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: site
+      - name: Dados (instagram)
+        uses: actions/checkout@v4
+        with:
+          ref: instagram
+          path: ig-dados
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Dependências
+        working-directory: site/automacao/instagram
+        run: |
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Montar candidatas
+        working-directory: site/automacao/instagram
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          DADOS_DIR: ${{ github.workspace }}/ig-dados
+          SAIDA_DIR: ${{ github.workspace }}/saida
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node publicar.mjs candidatos
