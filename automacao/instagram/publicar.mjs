@@ -25,7 +25,8 @@ const PIXABAY = process.env.PIXABAY_API_KEY || '';
 // Termos que indicam pessoas na foto: evitamos (licença proíbe retratar pessoas de forma negativa,
 // e a foto não pode sugerir que alguém real está ligado à notícia).
 const PESSOAS = ['person', 'people', 'man', 'men', 'woman', 'women', 'girl', 'boy', 'child', 'children', 'kid',
-  'face', 'portrait', 'businessman', 'businesswoman', 'model', 'smile', 'crowd', 'lady', 'guy', 'baby', 'selfie', 'human'];
+  'face', 'portrait', 'businessman', 'businesswoman', 'model', 'smile', 'crowd', 'lady', 'guy', 'baby', 'selfie', 'human',
+  'female', 'male', 'businesspeople', 'teamwork', 'kids', 'student', 'students', 'worker', 'workers'];
 
 // ---------- utilidades ----------
 const log = (...a) => console.log('[instagram]', ...a);
@@ -87,7 +88,8 @@ async function idDaConta() {
 
 // ---------- foto (Pixabay) ----------
 // Termos que indicam ilustração, render ou imagem de IA: o padrão da casa é fotografia real.
-const NAO_FOTO = ['illustration', 'render', '3d', 'ai', 'generated', 'artificial intelligence', 'digital art', 'vector', 'cartoon', 'clipart', 'drawing', 'painting', 'mockup', 'text', 'logo', 'icon'];
+const NAO_FOTO = ['illustration', 'render', '3d', 'ai', 'generated', 'artificial intelligence', 'digital art', 'vector', 'cartoon', 'clipart', 'drawing', 'painting', 'mockup', 'text', 'logo', 'icon',
+  'figure', 'figurine', 'toy', 'toys', 'funny', 'humor', 'cute', 'frog'];
 
 function tagsDe(h) {
   const brutas = h.tags.toLowerCase().split(/,\s*/);

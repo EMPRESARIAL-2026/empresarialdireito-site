@@ -74,7 +74,7 @@ Arquivo `fila/AAAA-MM-DD.json` (data de hoje, horário de Brasília) no branch `
 
 - **manchete:** reescrita para o Instagram, não é o título do site. Até ~14 palavras, frase de jornal (fato concreto + consequência). Um termo-chave entre `<em>…</em>` (sai em verde-limão). Só `<em>` e `<br>` são aceitos.
 - **tema:** um dos temas do site (Societário, Recuperação judicial, Propriedade intelectual, Tributário, Contratos, Mercado de capitais, Mundo corporativo, Tribunais).
-- **fotos:** 2 ou 3 buscas **em inglês** para o Pixabay, da mais específica para a mais genérica, ligadas ao assunto concreto (setor, objeto, cenário). Sem clichê repetido (martelo de juiz todo dia). A automação descarta fotos com pessoas e fotos já usadas.
+- **fotos:** 2 ou 3 buscas **em inglês** para o Pixabay, da mais específica para a mais genérica, ligadas ao assunto concreto (setor, objeto, cenário). Sem clichê repetido (martelo de juiz todo dia). Depois, escolha a foto pela prancha de candidatas (ver "Curadoria das fotos") e grave em `foto_fixa`. Sem `foto_fixa`, a automação usa a primeira candidata automática, como reserva.
 - **permitir_pessoas** (opcional, `true`): só se a foto precisar de pessoas e a notícia não for negativa.
 - **estilo** e **legenda:** escolha, caso a caso, um dos dois modelos aprovados pelo Patrick (05/12/2026) e escreva com palavras próprias, sem copiar trechos da matéria. A legenda termina sempre com "Fonte: <veículo>." (o veículo da notícia original).
   - **A · Direto ao ponto** (notícias de efeito prático, decisões, números): 1ª linha = gancho (a pergunta ou o fato da manchete); depois 2 frases sobre o que aconteceu; depois um parágrafo começando com "Na prática:" dizendo o que muda e para quem; por fim "Fonte: <veículo>."
@@ -84,6 +84,25 @@ Arquivo `fila/AAAA-MM-DD.json` (data de hoje, horário de Brasília) no branch `
   - **Não escreva** o link do site, o crédito da foto nem as hashtags dentro de "legenda": a automação acrescenta, nesta ordem, "🔗 Leia mais no site da Empresarial Direito: link na bio." e as hashtags. A legenda não leva crédito da foto.
 - **hashtags:** 3 a 5, sem o "#", em minúsculas e sem acentos, ligadas ao tema (sempre incluir "direitoempresarial").
 - **status:** sempre `"pendente"` ao criar. A automação muda para `gerado`, `publicado` ou `erro`.
+
+## Curadoria das fotos (padrão de qualidade pedido pelo Patrick, 05/12/2026)
+
+A foto não é escolhida às cegas. O fluxo é:
+
+1. Você grava a fila com 2 ou 3 buscas por post em `fotos` (em inglês, da mais específica para a mais genérica).
+2. O push da fila dispara o GitHub Actions "Instagram - fotos candidatas", que em 2 a 4 minutos grava no branch `instagram`, para cada post sem foto escolhida, `candidatos/AAAA-MM-DD-N.jpg` (prancha com até 9 capas prontas, numeradas, já com a manchete e o véu) e `candidatos/AAAA-MM-DD-N.json` (dados de cada opção). As candidatas já vêm filtradas: fotografia real, alta resolução, seleção dos editores do Pixabay primeiro, sem pessoas, sem ilustração/IA/brinquedos, sem fotos já usadas.
+3. Baixe a prancha (git pull do branch `instagram`, ou https://raw.githubusercontent.com/EMPRESARIAL-2026/empresarialdireito-site/instagram/candidatos/AAAA-MM-DD-N.jpg) e **olhe a imagem** (ferramenta Read). Escolha a melhor e grave no post `"foto_fixa"` com `id`, `autor`, `pagina`, `url` e `busca` copiados da candidata escolhida no JSON. Faça commit e push da fila.
+4. Se nenhuma servir, troque as buscas em `fotos` e faça push de novo: uma nova prancha é gerada. No máximo duas rodadas; se ainda assim nada servir, escolha a menos ruim e avise o Patrick.
+
+**Padrão da casa — a foto escolhida precisa:**
+
+- ser fotografia profissional, nítida, bem iluminada e bem composta;
+- ter ligação concreta com o assunto (o setor, o objeto, o lugar), e não só com "Direito" em geral;
+- ser sóbria e elegante: arquitetura, objetos, cenários de negócio, paisagens do setor, detalhes;
+- funcionar com a capa: a metade de cima é a que aparece, então o ponto de interesse deve estar no alto ou no centro; evite fotos chapadas, sem contraste ou quase vazias;
+- conversar com a paleta azul-marinho (tons frios, neutros ou terrosos funcionam melhor que cores berrantes).
+
+**Recuse sempre:** pessoas (rostos, mãos em destaque, crianças), bonecos e figuras engraçadas, montagens, ilustrações e imagens de IA, texto legível em outra língua ou logotipos e marcas, clichês repetidos (martelo de juiz, balança, aperto de mãos), fotos que sugiram ligação com a empresa ou pessoa da notícia, imagens negativas ou sensacionalistas (algemas, polícia) em notícia sobre empresa real, e fotos parecidas com as dos últimos 7 dias.
 
 ## Regras das artes (já embutidas no modelo)
 
