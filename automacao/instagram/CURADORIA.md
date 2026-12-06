@@ -5,14 +5,14 @@ A publicação em si é feita pelo GitHub Actions (`.github/workflows/instagram.
 
 ## Regra
 
-- 3 posts por dia, com notícias já publicadas no site (`src/noticias/*.md` do branch `main`).
+- 3 posts por dia, de segunda a sábado, com notícias já publicadas no site (`src/noticias/*.md` do branch `main`). **Domingo não tem post** (decisão do Patrick, 05/12/2026).
 - Curadoria mais rigorosa que a do site: só entra o que for de fato relevante e capaz de gerar engajamento.
 
 ## Janela de tempo (decidida pelo Patrick em 05/12/2026)
 
 - **Horário 1 (~8h):** notícia de **ontem** (campo `data` do dia anterior). É o "o que você precisa saber hoje", com o fato já assentado.
 - **Horários 2 (~12h30) e 3 (~18h30):** notícia de **ontem ou de hoje**. Na montagem da manhã (6h41) entram notícias de ontem; nas revisões (11h33 e 17h33) o post pode ser trocado por uma notícia **do próprio dia** que seja claramente mais forte.
-- **Idade máxima:** 2 dias. Exceções: na segunda-feira vale notícia de sexta; caso ainda em andamento (julgamento que continua, negociação em curso) pode ter mais de 2 dias se houver fato novo.
+- **Idade máxima:** 2 dias. Exceções: na segunda-feira vale notícia de sexta, sábado ou domingo (o horário 1 de segunda pega a mais forte do fim de semana ou de sexta); caso ainda em andamento (julgamento que continua, negociação em curso) pode ter mais de 2 dias se houver fato novo.
 
 ## Revisões do dia (11h33 e 17h33)
 
