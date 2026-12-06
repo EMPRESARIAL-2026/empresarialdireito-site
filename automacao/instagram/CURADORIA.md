@@ -102,6 +102,13 @@ A foto não é escolhida às cegas. O fluxo é:
 - funcionar com a capa: a metade de cima é a que aparece, então o ponto de interesse deve estar no alto ou no centro; evite fotos chapadas, sem contraste ou quase vazias;
 - conversar com a paleta azul-marinho (tons frios, neutros ou terrosos funcionam melhor que cores berrantes).
 
+**Lugar certo (pedido do Patrick, 05/12/2026):** a foto não pode mostrar um lugar identificável diferente do lugar da notícia. Notícia sobre STJ, STF, TJSP, CARF, CVM, B3, Congresso, Receita ou outra instituição brasileira não leva foto de tribunal, palácio, parlamento ou bolsa de outro país (ex.: Palácio da Justiça de Bruxelas, tribunal alemão, Partenon), porque o leitor entende que é a instituição da notícia. Nesses casos:
+
+1. primeiro tente a própria instituição ou cidade, com buscas como "brasilia supreme court", "supremo tribunal federal", "brasilia congress", "esplanada dos ministerios", "sao paulo stock exchange", "avenida paulista" — e confira nas tags e na página da foto que é mesmo o lugar certo;
+2. se não houver foto boa do lugar certo, use imagem **não identificável**: detalhes de arquitetura sem marco reconhecível, colunas em close, documentos, livros, objetos ou cenários genéricos do assunto.
+
+Sempre leia as tags de cada candidata no .json (elas aparecem também embaixo de cada capa na prancha): nome de cidade, país ou monumento estrangeiro nas tags é sinal de lugar identificável. Notícia sobre empresa estrangeira ou fato no exterior pode, claro, usar foto do lugar certo daquele país.
+
 **Recuse sempre:** pessoas (rostos, mãos em destaque, crianças), bonecos e figuras engraçadas, montagens, ilustrações e imagens de IA, texto legível em outra língua ou logotipos e marcas, clichês repetidos (martelo de juiz, balança, aperto de mãos), fotos que sugiram ligação com a empresa ou pessoa da notícia, imagens negativas ou sensacionalistas (algemas, polícia) em notícia sobre empresa real, e fotos parecidas com as dos últimos 7 dias.
 
 ## Regras das artes (já embutidas no modelo)
