@@ -1,12 +1,26 @@
 # Curadoria diária do Instagram (@empresarial.direito)
 
-Instruções para a tarefa agendada do Claude que monta, todo dia, a fila de 3 posts.
+Instruções para as tarefas agendadas do Claude que montam e revisam, todo dia, a fila de 3 posts.
 A publicação em si é feita pelo GitHub Actions (`.github/workflows/instagram.yml`) às ~8h, ~12h30 e ~18h30.
 
 ## Regra
 
-- 3 posts por dia, sempre com notícias **de dias anteriores** já publicadas no site (`src/noticias/*.md` do branch `main`, campo `data` anterior a hoje).
+- 3 posts por dia, com notícias já publicadas no site (`src/noticias/*.md` do branch `main`).
 - Curadoria mais rigorosa que a do site: só entra o que for de fato relevante e capaz de gerar engajamento.
+
+## Janela de tempo (decidida pelo Patrick em 05/12/2026)
+
+- **Horário 1 (~8h):** notícia de **ontem** (campo `data` do dia anterior). É o "o que você precisa saber hoje", com o fato já assentado.
+- **Horários 2 (~12h30) e 3 (~18h30):** notícia de **ontem ou de hoje**. Na montagem da manhã (6h41) entram notícias de ontem; nas revisões (11h33 e 17h33) o post pode ser trocado por uma notícia **do próprio dia** que seja claramente mais forte.
+- **Idade máxima:** 2 dias. Exceções: na segunda-feira vale notícia de sexta; caso ainda em andamento (julgamento que continua, negociação em curso) pode ter mais de 2 dias se houver fato novo.
+
+## Revisões do dia (11h33 e 17h33)
+
+- A revisão das 11h33 só mexe no horário 2; a das 17h33, só no horário 3.
+- Só troque se o post ainda estiver com `"status": "pendente"`. Se estiver `gerado`, `publicado` ou `erro`, não mexa.
+- Só troque se houver notícia **do próprio dia** claramente mais forte que a prevista (mais critérios cumpridos, maior alcance, fato que todo mundo vai comentar). Na dúvida, mantenha o post previsto: trocar é exceção.
+- A notícia nova precisa estar no site. Se ainda não estiver, publique-a primeiro em `src/noticias/` (mesmo formato, build sem erro, commit no `main`) e só depois use no post.
+- Respeite as mesmas regras de critérios, equilíbrio de temas, manchete, legenda e fotos. Ao trocar, acrescente `"revisado_em": "AAAA-MM-DD HH:mm"` e `"substituiu": "<arquivo da notícia anterior>"` no post, e mantenha `"status": "pendente"`.
 
 ## Critérios (a notícia precisa cumprir pelo menos dois)
 
@@ -16,9 +30,9 @@ A publicação em si é feita pelo GitHub Actions (`.github/workflows/instagram.
 4. Novidade ou virada: primeira decisão, mudança de entendimento, tema repetitivo afetado, prazo que vence.
 5. Tensão ou debate: tema dividido, disputa entre partes conhecidas, algo que gera comentário.
 
-**Fora:** andamento processual sem efeito (vista, adiamento), salvo se o valor ou o tema forem muito grandes; notícia técnica demais para quem não é da área; duas do mesmo tema no mesmo dia; notícia com mais de 3 dias; notícia que já foi ao Instagram (confira as filas anteriores em `fila/`).
+**Fora:** andamento processual sem efeito (vista, adiamento), salvo se o valor ou o tema forem muito grandes; notícia técnica demais para quem não é da área; duas do mesmo tema no mesmo dia; notícia fora da janela de tempo acima; notícia que já foi ao Instagram (confira as filas anteriores em `fila/`).
 
-Se os dias anteriores não tiverem 3 notícias nesse nível, busque uma notícia forte do dia anterior em fonte confiável, publique-a primeiro no site (mesmo formato de `src/noticias/`, commit no `main`) e use-a no post.
+Se a janela não tiver 3 notícias nesse nível, busque uma notícia forte do dia anterior em fonte confiável, publique-a primeiro no site (mesmo formato de `src/noticias/`, commit no `main`) e use-a no post.
 
 ## Equilíbrio de temas
 
@@ -32,7 +46,7 @@ Confira as filas dos últimos 7 dias (21 posts) antes de escolher:
 
 ## Ordem do dia
 
-Horário 1 (~8h): a mais forte. Horário 2 (~12h30): a de maior efeito prático. Horário 3 (~18h30): a de mais debate.
+Horário 1 (~8h): a mais forte de ontem. Horário 2 (~12h30): a de maior efeito prático. Horário 3 (~18h30): a de mais debate (de preferência com a legenda B).
 
 ## Formato da fila
 
