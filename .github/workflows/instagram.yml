@@ -32,7 +32,7 @@ concurrency:
 
 jobs:
   instagram:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04   # o Playwright ainda não suporta o ubuntu-latest (26.04)
     timeout-minutes: 20
     steps:
       - name: Código do site (main)
