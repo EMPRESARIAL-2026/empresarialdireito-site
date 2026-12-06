@@ -120,7 +120,7 @@ async function buscarCandidatas(buscas, usadas, permitirPessoas, maximo = 9) {
         // O Pixabay devolve resultados que batem com só uma das palavras (ex.: "court" → quadra de tênis).
         // Exige que todas as palavras relevantes da busca estejam nas tags.
         const texto = h.tags.toLowerCase();
-        const termos = q.toLowerCase().split(/\s+/).filter((t) => t.length > 3);
+        const termos = q.toLowerCase().split(/\s+/).filter((t) => t.length > 2);
         if (!termos.every((t) => texto.includes(t.replace(/s$/, '')))) continue;
         if (!permitirPessoas && palavras.some((t) => PESSOAS.includes(t))) continue;
         if (frases.some((t) => NAO_FOTO.includes(t)) || palavras.some((t) => ['illustration', 'render', 'cartoon', 'vector'].includes(t))) continue;
