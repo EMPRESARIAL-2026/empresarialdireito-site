@@ -92,6 +92,9 @@ a:focus-visible{outline:2px solid #C4FF00;outline-offset:3px}
 .cn-go{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;color:#001250;white-space:nowrap;padding-top:5px}
 .cn-item a:hover .cn-t{color:#017A70}
 .cn-item a:focus-visible{outline:2px solid #029B8E;outline-offset:4px}
+.cn-more{display:flex;justify-content:center;margin:36px 0 0}
+.cn-more-b{font:inherit;display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 28px;border:1.5px solid #001250;border-radius:4px;color:#001250;font-weight:700;font-size:15px;background:#fff;cursor:pointer}
+.cn-more-b:hover{background:#001250;color:#fff}
 .cn-pub{margin:56px 0 24px;padding:36px 40px;background:#F1F2F5;border-radius:8px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 56px;align-items:start;font-family:"Hanken Grotesk",system-ui,sans-serif;scroll-margin-top:110px}
 .cn-pub h2{margin:0;font-weight:800;font-size:clamp(24px,2.4vw,30px);line-height:1.15;letter-spacing:-0.02em;color:#001250}
 .cn-pub p{margin:12px 0 0;font-size:16.5px;line-height:1.6;color:#3E4868}
@@ -206,6 +209,7 @@ html{scroll-behavior:smooth}
 <span><span class="cn-k">{{ a.kicker }}</span><span class="cn-t">{{ a.title }}</span><span class="cn-s">{{ a.summary }}</span><span class="cn-by">Por {{ a.author }}{% if a.ext %} · Publicado no {{ a.source }}{% endif %}</span></span>
 <span class="cn-go">{% if a.ext %}Ler no {{ a.source }} <span class="vh">(abre em nova aba)</span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"></path></svg>{% else %}{{ a.go }} <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>{% endif %}</span></a></li>{% endfor %}{% raw %}</ul>
 <p class="cn-empty" id="cn-empty" hidden>Em breve, os primeiros conteúdos desta categoria.</p>
+<div class="cn-more" id="cn-more" hidden><button type="button" class="cn-more-b" id="cn-more-b">Carregar mais conteúdos</button></div>
 <section class="cn-pub" id="publique" aria-labelledby="cn-pub-t">
 <div><h2 id="cn-pub-t">Publique na Empresarial Direito</h2>
 <p>Recebemos artigos e textos de colaboradores externos sobre Direito Empresarial e temas relacionados. Todo texto enviado passa pela avaliação do time da Empresarial Direito antes de ser publicado, e podemos sugerir ajustes.</p>
@@ -217,7 +221,7 @@ html{scroll-behavior:smooth}
 <script>
 (function(){
   var chips=[].slice.call(document.querySelectorAll('.cn-chip')), temas=[].slice.call(document.querySelectorAll('.cn-tema')), items=[].slice.call(document.querySelectorAll('.cn-item'));
-  var tipo='todos', tema='todos';
+  var tipo='todos', tema='todos', LOTE=15, limite=LOTE;
   function temDe(i){ return (' '+(i.getAttribute('data-temas')||'')+' ').indexOf(' '+tema+' ')>=0; }
   function aplica(push){
     // temas disponíveis no tipo escolhido
@@ -228,16 +232,18 @@ html{scroll-behavior:smooth}
     document.querySelector('.cn-temas').hidden = Object.keys(disp).length < 2;
     chips.forEach(function(x){ x.setAttribute('aria-pressed', x.getAttribute('data-f')===tipo ? 'true' : 'false'); });
     var n=0;
-    items.forEach(function(i){ var on=(tipo==='todos' || i.getAttribute('data-tipo')===tipo) && (tema==='todos' || temDe(i)); i.hidden=!on; if(on) n++; });
+    items.forEach(function(i){ var on=(tipo==='todos' || i.getAttribute('data-tipo')===tipo) && (tema==='todos' || temDe(i)); if(on) n++; i.hidden=!on || n>limite; });
     document.getElementById('cn-empty').hidden = n>0;
+    document.getElementById('cn-more').hidden = n<=limite;
     if(push){ var h = tipo==='todos' && tema==='todos' ? '' : '#'+tipo+(tema!=='todos' ? '/'+tema : ''); try{ history.replaceState(null, '', h || location.pathname); }catch(e){} }
   }
-  chips.forEach(function(c){ c.addEventListener('click', function(){ tipo=c.getAttribute('data-f'); aplica(true); }); });
-  temas.forEach(function(b){ b.addEventListener('click', function(){ tema=b.getAttribute('data-t'); aplica(true); }); });
+  chips.forEach(function(c){ c.addEventListener('click', function(){ tipo=c.getAttribute('data-f'); limite=LOTE; aplica(true); }); });
+  temas.forEach(function(b){ b.addEventListener('click', function(){ tema=b.getAttribute('data-t'); limite=LOTE; aplica(true); }); });
+  document.getElementById('cn-more-b').addEventListener('click', function(){ limite+=LOTE; aplica(false); });
   function fromHash(){
     var h=(location.hash||'').slice(1); if(!h || h==='publique'){ aplica(false); return; }
     var p=h.split('/'); tipo=chips.some(function(c){ return c.getAttribute('data-f')===p[0]; }) ? p[0] : 'todos'; tema=p[1]||'todos';
-    aplica(false); var l=document.querySelector('.cn-chips'); if(l) l.scrollIntoView({block:'start'});
+    limite=LOTE; aplica(false); var l=document.querySelector('.cn-chips'); if(l) l.scrollIntoView({block:'start'});
   }
   window.addEventListener('hashchange', fromHash); fromHash();
 })();

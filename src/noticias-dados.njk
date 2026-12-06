@@ -1,0 +1,9 @@
+---
+pagination:
+  data: site.noticiasLotes
+  size: 1
+  alias: lote
+permalink: "noticias/dados/{{ lote.chave }}-{{ lote.n }}.json"
+eleventyExcludeFromCollections: true
+---
+{{ lote | dump | safe }}

@@ -159,6 +159,17 @@ export default function carregar() {
       hora: (isoDe(n.data).match(/\d{2}:\d{2}/) || [""])[0],
     }));
   const temasNoticias = [...new Set(noticias.map((n) => n.tema))];
+  const temasNoticiasLista = temasNoticias.map((t) => ({ nome: t, slug: temaSlug(t) }));
+
+  // "Carregar mais" das notícias: lotes de 30 em JSON, um conjunto para todas e um para cada tema
+  // (noticias/dados/<chave>-<n>.json), para o filtro valer para o arquivo inteiro.
+  const POR_LOTE = 30;
+  const semViuva = (v, k = 3) => { const w = String(v || "").trim().replace(/(\p{L})-(\p{L})/gu, "$1\u2011$2").split(/\s+/); return w.length <= k ? w.join(" ") : w.slice(0, -k).join(" ") + " " + w.slice(-k).join("\u00a0"); };
+  const itemLote = (n) => ({ t: semViuva(n.title), s: semViuva(n.summary), tema: n.tema, temaSlug: n.temaSlug, fonte: n.source, link: n.link, iso: n.iso, dia: n.dateShort, hora: n.hora });
+  const noticiasLotes = [];
+  const fatiar = (chave, lista) => { const total = Math.max(1, Math.ceil(lista.length / POR_LOTE)); for (let i = 0; i < total; i++) noticiasLotes.push({ chave, n: i + 1, mais: i + 1 < total, total: lista.length, itens: lista.slice(i * POR_LOTE, (i + 1) * POR_LOTE).map(itemLote) }); };
+  fatiar("todas", noticias);
+  temasNoticiasLista.forEach((t) => fatiar(t.slug, noticias.filter((n) => n.temaSlug === t.slug)));
 
   // Treinamentos abertos: aparecem enquanto a data não passou (data de Brasília no momento da publicação do site).
   const hojeSP = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date());
@@ -179,5 +190,5 @@ export default function carregar() {
       };
     });
 
-  return { equipe, cursos, areasCursos, artigos: conteudos, artigosHome: conteudos, artigosInternos: artigos.filter((a) => a.int), jurisprudencia, temasConteudos, temasAdmin, noticias, temasNoticias, treinamentos };
+  return { equipe, cursos, areasCursos, artigos: conteudos, artigosHome: conteudos, artigosInternos: artigos.filter((a) => a.int), jurisprudencia, temasConteudos, temasAdmin, noticias, temasNoticias, temasNoticiasLista, noticiasLotes, treinamentos };
 }
