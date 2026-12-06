@@ -166,7 +166,7 @@ async function baixar(url, destino) {
 // Monta o post na página do navegador e devolve o número de telas. Dois modelos:
 //  - notícia do dia (modelo.html): capa com foto + chamada;
 //  - resumo da semana, aos sábados (resumo.html, post.tipo = "resumo"): capa com foto + uma tela por notícia + chamada.
-async function montarNaPagina(pagina, post, fotoArq) {
+async function montarNaPagina(pagina, post, fotoArq, fotosItens = []) {
   fs.copyFileSync(path.resolve(AQUI, '../../src/assets/img/logo-white.png'), path.join(AQUI, 'logo-white.png'));
   if (post.tipo === 'resumo') {
     const itens = post.itens || [];
@@ -174,7 +174,7 @@ async function montarNaPagina(pagina, post, fotoArq) {
     await pagina.goto('file://' + path.join(AQUI, 'resumo.html'));
     const telas = await pagina.evaluate((d) => window.montarResumo(d), {
       foto: fotoArq, periodo: post.periodo || '',
-      itens: itens.map((it) => ({ tema: it.tema, manchete: mancheteSegura(it.manchete), resumo: it.resumo, fonte: it.fonte })),
+      itens: itens.map((it, i) => ({ tema: it.tema, manchete: mancheteSegura(it.manchete), resumo: it.resumo, fonte: it.fonte, foto: fotosItens[i] || null })),
     });
     await pagina.evaluate(() => document.fonts.ready);
     const medidas = await pagina.evaluate(() => window.ajustarResumo());
@@ -205,10 +205,25 @@ async function gerarArtes(post, foto, prefixo, pasta = SAIDA) {
       await baixar(nova.url, fotoLocal);
     }
   }
+  // Resumo da semana: cada tela de notícia leva, bem discreta ao fundo, a foto do post original dela no Instagram
+  // (campo foto_id do item). O endereço do Pixabay expira, então pedimos um novo pelo ID.
+  const fotosItens = [];
+  if (post.tipo === 'resumo') {
+    for (const [i, it] of (post.itens || []).entries()) {
+      if (!it.foto_id) { fotosItens.push(null); continue; }
+      try {
+        const f = await fotoPorId(it.foto_id);
+        if (!f) throw new Error('não encontrada');
+        const nome = `foto-item-${i + 1}.jpg`;
+        await baixar(f.url, path.join(AQUI, nome));
+        fotosItens.push(nome);
+      } catch (e) { log(`Foto ${it.foto_id} da notícia ${i + 1}: ${e.message}; a tela sai sem foto.`); fotosItens.push(null); }
+    }
+  }
   const navegador = await chromium.launch({ executablePath: process.env.CHROME_PATH || undefined });
   try {
     const pagina = await navegador.newPage({ viewport: { width: 1080, height: 1350 } });
-    const telas = await montarNaPagina(pagina, post, fotoLocal ? 'foto-tmp.jpg' : null);
+    const telas = await montarNaPagina(pagina, post, fotoLocal ? 'foto-tmp.jpg' : null, fotosItens);
     await pagina.waitForTimeout(300);
     const arquivos = [];
     for (let i = 1; i <= telas; i++) {
@@ -220,6 +235,7 @@ async function gerarArtes(post, foto, prefixo, pasta = SAIDA) {
   } finally {
     await navegador.close();
     if (fotoLocal) fs.rmSync(fotoLocal, { force: true });
+    for (const f of fotosItens) if (f) fs.rmSync(path.join(AQUI, f), { force: true });
   }
 }
 

@@ -27,8 +27,10 @@ body{font-family:HG,sans-serif;background:#000}
 .capa .sub b{font-weight:800;color:#fff}
 .capa .periodo{position:absolute;left:112px;bottom:126px;font-weight:600;font-size:30px;letter-spacing:.06em;text-transform:uppercase;padding-left:22px;border-left:4px solid #029B8E}
 /* telas das notícias: o texto flui de cima para baixo e encolhe se não couber */
+/* foto do post original da notícia ao fundo, discreta: transparência uniforme sobre o azul, sem degradê */
+.item .fundo{position:absolute;inset:0;background-position:center;background-size:cover;opacity:.22;filter:grayscale(.4) brightness(.6)}
 .item .corpo{position:absolute;left:112px;right:112px;top:220px}
-.item .n{font-weight:800;font-size:260px;line-height:.85;letter-spacing:-.04em;color:#C4FF00}
+.item .n{font-weight:800;font-size:200px;line-height:.85;letter-spacing:-.04em;color:#C4FF00}
 .item .tema{margin-top:56px;font-weight:600;font-size:30px;letter-spacing:.06em;text-transform:uppercase;padding-left:22px;border-left:4px solid #029B8E}
 .item h2{margin-top:36px;font-weight:800;font-size:66px;line-height:1.06;letter-spacing:-.03em}
 .item h2 em{font-style:normal;color:#C4FF00}
@@ -48,7 +50,8 @@ body{font-family:HG,sans-serif;background:#000}
 <div id="telas"></div>
 <script>
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-// Preenchido pelo publicar.mjs: window.montarResumo({foto, periodo, itens:[{tema, manchete, resumo, fonte}]})
+// Preenchido pelo publicar.mjs: window.montarResumo({foto, periodo, itens:[{tema, manchete, resumo, fonte, foto}]})
+// (foto do item = a foto do post original da notícia no Instagram, quando houver)
 // A manchete já chega tratada (só <em> e <br>). Devolve o número de telas; depois, ajustarResumo().
 window.montarResumo = function (d) {
   const total = d.itens.length;
@@ -58,7 +61,7 @@ window.montarResumo = function (d) {
     <div class="bloco"><h1>Notícias que <em>marcaram</em> a semana</h1><div class="sub">A seleção da <b>Empresarial Direito</b></div></div>
     <div class="periodo">${esc(d.periodo)}</div><img class="logo" src="logo-white.png" alt=""></div>`;
   d.itens.forEach((it, i) => {
-    html += `<div class="slide item" id="s${i + 2}">
+    html += `<div class="slide item" id="s${i + 2}">${it.foto ? `<div class="fundo" style="background-image:url('${it.foto}')"></div>` : ''}
       <div class="rotulo">Resumo da semana</div><div class="pag">${i + 1}/${total}</div>
       <div class="corpo"><div class="n">${String(i + 1).padStart(2, '0')}</div><div class="tema">${esc(it.tema)}</div>
       <h2>${it.manchete}</h2><p>${esc(it.resumo)}</p></div>
@@ -76,14 +79,15 @@ window.ajustarResumo = function () {
   // O texto de cada notícia tem de terminar antes da faixa da fonte e do logo (y = 1090).
   const medidas = [];
   document.querySelectorAll('.item').forEach((s) => {
-    const corpo = s.querySelector('.corpo'), n = s.querySelector('.n'), h2 = s.querySelector('h2'), p = s.querySelector('p');
+    // O número fica sempre do mesmo tamanho e na mesma altura (pedido do Patrick, 06/12/2026); só o texto encolhe.
+    const corpo = s.querySelector('.corpo'), h2 = s.querySelector('h2'), p = s.querySelector('p');
     let k = 0;
-    const passos = [[260, 66, 34], [230, 62, 33], [200, 58, 32], [180, 54, 31], [160, 50, 30], [150, 46, 29], [140, 44, 28]];
+    const passos = [[66, 34], [62, 33], [58, 32], [54, 31], [50, 30], [46, 29], [44, 28]];
     while (corpo.offsetTop + corpo.offsetHeight > 1090 && k < passos.length - 1) {
-      k++; const [a, b, c] = passos[k];
-      n.style.fontSize = a + 'px'; h2.style.fontSize = b + 'px'; p.style.fontSize = c + 'px';
+      k++; const [b, c] = passos[k];
+      h2.style.fontSize = b + 'px'; p.style.fontSize = c + 'px';
     }
-    medidas.push({ fim: corpo.offsetTop + corpo.offsetHeight, manchete: passos[k][1], cabe: corpo.offsetTop + corpo.offsetHeight <= 1090 });
+    medidas.push({ fim: corpo.offsetTop + corpo.offsetHeight, manchete: passos[k][0], cabe: corpo.offsetTop + corpo.offsetHeight <= 1090 });
   });
   return medidas;
 };
