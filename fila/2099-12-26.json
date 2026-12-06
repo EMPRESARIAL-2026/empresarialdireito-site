@@ -13,35 +13,40 @@
           "tema": "Tribunais",
           "manchete": "STJ vai decidir se os 40 salários-mínimos impenhoráveis valem para <em>empresas</em>",
           "resumo": "Recursos sobre o tema ficam suspensos até o julgamento. Interessa a credores e a empresas que discutem penhora de capital de giro.",
-          "fonte": "Migalhas"
+          "fonte": "Migalhas",
+          "foto_id": 1850170
         },
         {
           "noticia": "teste",
           "tema": "Tributário",
           "manchete": "STF trava de novo o julgamento de <em>R$ 80 bilhões</em> sobre o Refis",
           "resumo": "Pedido de vista suspendeu a análise da exclusão de empresas com parcelas irrisórias.",
-          "fonte": "ConJur"
+          "fonte": "ConJur",
+          "foto_id": 385506
         },
         {
           "noticia": "teste",
           "tema": "Recuperação judicial e falência",
           "manchete": "Justiça suspende punições à Ponte Preta e barra cobranças fora da <em>recuperação</em>",
           "resumo": "Dívidas anteriores ao pedido devem ser tratadas no plano, e não em sanções esportivas paralelas.",
-          "fonte": "ConJur"
+          "fonte": "ConJur",
+          "foto_id": 1840276
         },
         {
           "noticia": "teste",
           "tema": "Mercado de capitais",
           "manchete": "Casas Bahia adia pela <em>segunda vez</em> o balanço do 3º trimestre",
           "resumo": "A nova data é 18 de dezembro. Atrasos repetidos acendem o alerta de investidores e credores.",
-          "fonte": "Gazeta Mercantil"
+          "fonte": "Gazeta Mercantil",
+          "foto_id": 4884852
         },
         {
           "noticia": "teste",
           "tema": "Tributário",
           "manchete": "Empresas chegam a dezembro com dúvidas sobre a nova fase da <em>reforma tributária</em>",
           "resumo": "A etapa começa em 1º de janeiro de 2027, com pontos da CBS e do regulamento ainda em aberto.",
-          "fonte": "Sitecontabil"
+          "fonte": "Sitecontabil",
+          "foto_id": 1614223
         }
       ],
       "fotos": [
