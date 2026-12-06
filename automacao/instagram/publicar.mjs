@@ -143,10 +143,10 @@ async function gerarArtes(post, foto, prefixo, pasta = SAIDA) {
   }
 }
 
-// Toda legenda sai com o link da home do site (pedido do Patrick, 05/12/2026), o crédito da foto e as hashtags no fim.
-const SITE = 'https://empresarialdireito.com.br';
+// Toda legenda leva ao site pelo link da bio (o Instagram não deixa link clicável na legenda), o crédito da foto e as hashtags no fim.
+const CHAMADA_SITE = 'Leia mais no site da Empresarial Direito: link na bio.';
 function legendaFinal(post, foto) {
-  const partes = [post.legenda.trim(), `Leia mais em ${SITE}`];
+  const partes = [post.legenda.trim(), CHAMADA_SITE];
   if (foto) partes.push(`Foto: ${foto.autor} / Pixabay`);
   const tags = (post.hashtags || []).map((h) => '#' + String(h).replace(/^#/, '').trim()).filter((h) => h.length > 1);
   if (tags.length) partes.push(tags.join(' '));
