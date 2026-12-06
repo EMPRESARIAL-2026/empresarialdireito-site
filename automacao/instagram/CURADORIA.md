@@ -121,7 +121,7 @@ Sempre leia as tags de cada candidata no .json (elas aparecem também embaixo de
 
 ## Resumo da semana (sábado, ~9h30)
 
-Aprovado pelo Patrick em 05/12/2026. Carrossel de 7 telas no modelo `resumo.html`: capa com foto ("Notícias que marcaram a semana", subtítulo "A seleção da Empresarial Direito", período embaixo), uma tela por notícia (número grande em limão, sempre do mesmo tamanho e na mesma altura, no alto; tema, manchete, resumo de 1 a 2 frases e fonte; ao fundo, bem discreta e escurecida, a foto do post original da notícia no Instagram) e a chamada final para o site.
+Aprovado pelo Patrick em 05/12/2026. Carrossel de 7 telas no modelo `resumo.html`: capa com foto ("Notícias que marcaram a semana", subtítulo "A seleção da Empresarial Direito", período embaixo), uma tela por notícia (número grande em limão, sempre do mesmo tamanho e na mesma altura, no alto; tema, manchete e resumo de 1 a 2 frases apoiados embaixo; fonte na altura do logo; ao fundo, bem discreta e escurecida, a foto do post original da notícia no Instagram) e a chamada final para o site.
 
 - **Quando:** a tarefa de sábado (7h41) monta a fila `fila/AAAA-MM-DD.json` do próprio sábado com **um** post, `"slot": 1`, `"tipo": "resumo"`. O GitHub publica às 9h23.
 - **Quais notícias:** as **5** mais importantes publicadas no site de segunda a sexta da semana (podem já ter ido ao Instagram; o resumo é justamente a retomada do que marcou). Use os mesmos critérios da curadoria diária, com peso maior para "efeito prático" e "novidade ou virada". Temas variados: no máximo 2 do mesmo tema, e pelo menos um pilar da casa (Propriedade intelectual, Recuperação judicial e falência ou Societário) se houver notícia boa. Ordem: da mais importante para a menos importante.

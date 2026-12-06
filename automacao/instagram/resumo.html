@@ -29,9 +29,9 @@ body{font-family:HG,sans-serif;background:#000}
 /* telas das notícias: o texto flui de cima para baixo e encolhe se não couber */
 /* foto do post original da notícia ao fundo, discreta: transparência uniforme sobre o azul, sem degradê */
 .item .fundo{position:absolute;inset:0;background-position:center;background-size:cover;opacity:.22;filter:grayscale(.4) brightness(.6)}
-/* número sempre no alto, mesmo tamanho e altura; tema, manchete e resumo começam mais abaixo, em y = 520 */
+/* número sempre no alto, mesmo tamanho e altura; tema, manchete e resumo apoiados embaixo, terminando em y = 1090 (pedido do Patrick, 06/12/2026) */
 .item .n{position:absolute;left:104px;top:220px;font-weight:800;font-size:200px;line-height:.85;letter-spacing:-.04em;color:#C4FF00}
-.item .corpo{position:absolute;left:112px;right:112px;top:520px}
+.item .corpo{position:absolute;left:112px;right:112px;bottom:260px}
 .item .tema{font-weight:600;font-size:30px;letter-spacing:.06em;text-transform:uppercase;padding-left:22px;border-left:4px solid #029B8E}
 .item h2{margin-top:36px;font-weight:800;font-size:66px;line-height:1.06;letter-spacing:-.03em}
 .item h2 em{font-style:normal;color:#C4FF00}
@@ -78,18 +78,18 @@ window.montarResumo = function (d) {
 };
 // Chamado depois que as fontes carregaram (document.fonts.ready), para medir com a fonte certa.
 window.ajustarResumo = function () {
-  // O texto de cada notícia tem de terminar antes da faixa da fonte e do logo (y = 1090).
+  // O texto de cada notícia fica apoiado embaixo (termina em y = 1090) e não pode subir até o número (começa no máximo em y = 460).
   const medidas = [];
   document.querySelectorAll('.item').forEach((s) => {
     // O número fica sempre do mesmo tamanho e na mesma altura (pedido do Patrick, 06/12/2026); só o texto encolhe.
     const corpo = s.querySelector('.corpo'), h2 = s.querySelector('h2'), p = s.querySelector('p');
     let k = 0;
     const passos = [[66, 34], [62, 33], [58, 32], [54, 31], [50, 30], [46, 29], [44, 28]];
-    while (corpo.offsetTop + corpo.offsetHeight > 1090 && k < passos.length - 1) {
+    while (corpo.offsetTop < 460 && k < passos.length - 1) {
       k++; const [b, c] = passos[k];
       h2.style.fontSize = b + 'px'; p.style.fontSize = c + 'px';
     }
-    medidas.push({ fim: corpo.offsetTop + corpo.offsetHeight, manchete: passos[k][0], cabe: corpo.offsetTop + corpo.offsetHeight <= 1090 });
+    medidas.push({ inicio: corpo.offsetTop, manchete: passos[k][0], cabe: corpo.offsetTop >= 460 });
   });
   return medidas;
 };
