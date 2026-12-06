@@ -1,0 +1,292 @@
+// Publicação automática das notícias da Empresarial Direito no Instagram.
+//
+// Uso (normalmente pelo GitHub Actions, ver .github/workflows/instagram.yml):
+//   node publicar.mjs publicar <slot>      publica o post do horário <slot> (1, 2 ou 3) da fila de hoje
+//   node publicar.mjs previa [AAAA-MM-DD]  gera as artes da fila do dia, sem publicar
+//   node publicar.mjs testar               confere token, conta, Pixabay e monta um carrossel sem publicar
+//
+// Variáveis de ambiente: IG_ACCESS_TOKEN, PIXABAY_API_KEY, IG_USER_ID (opcional),
+// DADOS_DIR (checkout do branch "instagram"), SAIDA_DIR (artes geradas), GITHUB_REPOSITORY.
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { execSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { chromium } from 'playwright';
+
+const AQUI = path.dirname(fileURLToPath(import.meta.url));
+const DADOS = path.resolve(process.env.DADOS_DIR || path.join(AQUI, '../../../ig-dados'));
+const SAIDA = path.resolve(process.env.SAIDA_DIR || path.join(AQUI, 'saida'));
+const REPO = process.env.GITHUB_REPOSITORY || 'EMPRESARIAL-2026/empresarialdireito-site';
+const GRAPH = 'https://graph.facebook.com/v25.0';
+const TOKEN = process.env.IG_ACCESS_TOKEN || '';
+const PIXABAY = process.env.PIXABAY_API_KEY || '';
+
+// Termos que indicam pessoas na foto: evitamos (licença proíbe retratar pessoas de forma negativa,
+// e a foto não pode sugerir que alguém real está ligado à notícia).
+const PESSOAS = ['person', 'people', 'man', 'men', 'woman', 'women', 'girl', 'boy', 'child', 'children', 'kid',
+  'face', 'portrait', 'businessman', 'businesswoman', 'model', 'smile', 'crowd', 'lady', 'guy', 'baby', 'selfie', 'human'];
+
+// ---------- utilidades ----------
+const log = (...a) => console.log('[instagram]', ...a);
+const hojeSP = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo' }).format(new Date());
+const agoraSP = () => new Date().toLocaleString('sv-SE', { timeZone: 'America/Sao_Paulo' }).slice(0, 16);
+const lerJSON = (f, padrao) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : padrao);
+const gravarJSON = (f, v) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(v, null, 2) + '\n'); };
+const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
+const git = (cmd) => execSync(`git ${cmd}`, { cwd: DADOS, stdio: ['ignore', 'pipe', 'inherit'] }).toString().trim();
+
+// A manchete só aceita <em> (destaque em limão) e <br>; todo o resto é escapado.
+function mancheteSegura(txt) {
+  const esc = String(txt).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  return esc.replace(/&lt;(\/?)em&gt;/g, '<$1em>').replace(/&lt;br\s*\/?&gt;/g, '<br>');
+}
+
+async function graph(metodo, caminho, params = {}) {
+  const url = new URL(GRAPH + caminho);
+  const corpo = new URLSearchParams({ ...params, access_token: TOKEN });
+  let resp;
+  if (metodo === 'GET') { url.search = corpo.toString(); resp = await fetch(url); }
+  else resp = await fetch(url, { method: 'POST', body: corpo });
+  const json = await resp.json().catch(() => ({}));
+  if (!resp.ok || json.error) {
+    const e = json.error || {};
+    throw new Error(`Meta ${metodo} ${caminho}: ${e.message || resp.status} (code ${e.code ?? '-'}, subcode ${e.error_subcode ?? '-'})`);
+  }
+  return json;
+}
+
+// ---------- conta do Instagram ----------
+async function idDaConta() {
+  if (process.env.IG_USER_ID) return process.env.IG_USER_ID;
+  const tentativas = [];
+  // 1) O token pode representar a própria conta do Instagram.
+  try {
+    const me = await graph('GET', '/me', { fields: 'id,username' });
+    if (me.username) return me.id;
+    tentativas.push(`/me → ${JSON.stringify(me)}`);
+  } catch (e) { tentativas.push(e.message); }
+  // 2) Contas do Instagram atribuídas ao usuário do sistema.
+  for (const borda of ['/me/instagram_accounts', '/me/assigned_instagram_accounts']) {
+    try {
+      const r = await graph('GET', borda, { fields: 'id,username' });
+      if (r.data?.length) return r.data[0].id;
+      tentativas.push(`${borda} → vazio`);
+    } catch (e) { tentativas.push(e.message); }
+  }
+  // 3) Página do Facebook ligada (caso exista).
+  try {
+    const r = await graph('GET', '/me/accounts', { fields: 'name,instagram_business_account' });
+    const pag = (r.data || []).find((p) => p.instagram_business_account);
+    if (pag) return pag.instagram_business_account.id;
+    tentativas.push('/me/accounts → sem instagram_business_account');
+  } catch (e) { tentativas.push(e.message); }
+  throw new Error('Não consegui descobrir o ID da conta do Instagram. Tentativas:\n  ' + tentativas.join('\n  ') +
+    '\nDefina a variável IG_USER_ID no repositório (Settings → Secrets and variables → Actions → Variables).');
+}
+
+// ---------- foto (Pixabay) ----------
+async function escolherFoto(buscas, usadas, permitirPessoas) {
+  if (!PIXABAY) { log('PIXABAY_API_KEY ausente: arte sai sem foto.'); return null; }
+  for (const q of buscas || []) {
+    const url = new URL('https://pixabay.com/api/');
+    url.search = new URLSearchParams({ key: PIXABAY, q, image_type: 'photo', safesearch: 'true', per_page: '40', min_width: '1080', lang: 'en' }).toString();
+    const r = await fetch(url);
+    if (!r.ok) { log(`Pixabay "${q}": HTTP ${r.status}`); continue; }
+    const { hits = [] } = await r.json();
+    const boa = hits.find((h) => {
+      if (usadas.includes(h.id)) return false;
+      const tags = h.tags.toLowerCase().split(/,\s*/).flatMap((t) => t.split(' '));
+      return permitirPessoas || !tags.some((t) => PESSOAS.includes(t));
+    });
+    if (boa) {
+      log(`Foto: Pixabay ${boa.id} (${boa.user}) para "${q}"`);
+      return { id: boa.id, autor: boa.user, pagina: boa.pageURL, url: boa.largeImageURL, busca: q };
+    }
+    log(`Pixabay "${q}": nenhuma foto adequada entre ${hits.length}.`);
+  }
+  return null;
+}
+
+async function baixar(url, destino) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`Download da foto falhou: HTTP ${r.status}`);
+  fs.writeFileSync(destino, Buffer.from(await r.arrayBuffer()));
+}
+
+// ---------- artes ----------
+async function gerarArtes(post, foto, prefixo, pasta = SAIDA) {
+  fs.mkdirSync(pasta, { recursive: true });
+  let fotoLocal = null;
+  if (foto) { fotoLocal = path.join(AQUI, 'foto-tmp.jpg'); await baixar(foto.url, fotoLocal); }
+  fs.copyFileSync(path.resolve(AQUI, '../../src/assets/img/logo-white.png'), path.join(AQUI, 'logo-white.png'));
+  const navegador = await chromium.launch({ executablePath: process.env.CHROME_PATH || undefined });
+  try {
+    const pagina = await navegador.newPage({ viewport: { width: 1080, height: 1350 } });
+    await pagina.goto('file://' + path.join(AQUI, 'modelo.html'));
+    await pagina.evaluate(() => document.fonts.ready);
+    const medida = await pagina.evaluate((d) => window.montar(d), {
+      manchete: mancheteSegura(post.manchete), tema: post.tema, foto: fotoLocal ? 'foto-tmp.jpg' : null,
+    });
+    log(`Manchete em ${medida.tamanho}px (${medida.altura}px de altura).`);
+    await pagina.waitForTimeout(300);
+    const arquivos = [];
+    for (const i of [1, 2]) {
+      const arq = path.join(pasta, `${prefixo}-${i}.jpg`);
+      await pagina.locator(`#s${i}`).screenshot({ path: arq, type: 'jpeg', quality: 92 });
+      arquivos.push(arq);
+    }
+    return arquivos;
+  } finally {
+    await navegador.close();
+    if (fotoLocal) fs.rmSync(fotoLocal, { force: true });
+  }
+}
+
+function legendaFinal(post, foto) {
+  let txt = post.legenda.trim();
+  if (foto) txt += `\n\nFoto: ${foto.autor} / Pixabay`;
+  return txt.slice(0, 2200);
+}
+
+// ---------- publicação ----------
+async function urlPublica(arquivo) {
+  // Sobe a arte para o branch "instagram" e usa o endereço fixo do commit (raw.githubusercontent serve image/jpeg).
+  const rel = path.relative(DADOS, arquivo);
+  const sha = git('rev-parse HEAD');
+  const url = `https://raw.githubusercontent.com/${REPO}/${sha}/${rel.split(path.sep).join('/')}`;
+  for (let i = 0; i < 10; i++) {
+    const r = await fetch(url, { method: 'HEAD' });
+    if (r.ok && (r.headers.get('content-type') || '').includes('image/jpeg')) return url;
+    await esperar(3000);
+  }
+  throw new Error('A arte não ficou acessível em ' + url);
+}
+
+function salvarNoBranch(mensagem) {
+  git('add -A');
+  if (!git('status --porcelain')) return;
+  git(`-c user.name="Empresarial Direito (automação)" -c user.email="empresarialdireitoblog@gmail.com" commit -q -m ${JSON.stringify(mensagem)}`);
+  for (let i = 0; i < 3; i++) {
+    try { git('push -q origin HEAD:instagram'); return; }
+    catch { git('pull -q --rebase origin instagram'); }
+  }
+  throw new Error('Não consegui enviar o commit para o branch instagram.');
+}
+
+async function aguardarContainer(id) {
+  for (let i = 0; i < 30; i++) {
+    const r = await graph('GET', `/${id}`, { fields: 'status_code,status' });
+    if (r.status_code === 'FINISHED') return;
+    if (r.status_code === 'ERROR' || r.status_code === 'EXPIRED') throw new Error(`Contêiner ${id}: ${r.status_code} ${r.status || ''}`);
+    await esperar(5000);
+  }
+  throw new Error(`Contêiner ${id} não ficou pronto a tempo.`);
+}
+
+async function montarCarrossel(igId, urls, legenda) {
+  const filhos = [];
+  for (const image_url of urls) {
+    const r = await graph('POST', `/${igId}/media`, { image_url, is_carousel_item: 'true' });
+    filhos.push(r.id);
+  }
+  for (const f of filhos) await aguardarContainer(f);
+  const c = await graph('POST', `/${igId}/media`, { media_type: 'CAROUSEL', children: filhos.join(','), caption: legenda });
+  await aguardarContainer(c.id);
+  return c.id;
+}
+
+async function publicar(slot) {
+  const data = hojeSP();
+  const arqFila = path.join(DADOS, 'fila', `${data}.json`);
+  const fila = lerJSON(arqFila, null);
+  if (!fila) { log(`Sem fila para ${data} (fila/${data}.json). Nada a publicar.`); return; }
+  const post = fila.posts.find((p) => p.slot === slot);
+  if (!post) { log(`A fila de ${data} não tem post no horário ${slot}.`); return; }
+  if (post.status === 'publicado') { log(`Horário ${slot} já publicado: ${post.permalink}`); return; }
+
+  const arqUsadas = path.join(DADOS, 'fotos-usadas.json');
+  const usadas = lerJSON(arqUsadas, []);
+  try {
+    const igId = await idDaConta();
+    const foto = post.foto_fixa
+      ? { ...post.foto_fixa }
+      : await escolherFoto(post.fotos, usadas, post.permitir_pessoas === true);
+    const prefixo = `${data}-${slot}`;
+    const arquivos = await gerarArtes(post, foto, prefixo, path.join(DADOS, 'artes'));
+    if (foto) { usadas.push(foto.id); gravarJSON(arqUsadas, usadas); }
+    post.foto = foto ? { id: foto.id, autor: foto.autor, pagina: foto.pagina, busca: foto.busca } : null;
+    post.status = 'gerado';
+    gravarJSON(arqFila, fila);
+    salvarNoBranch(`Instagram ${data} horário ${slot}: artes`);
+
+    const urls = [];
+    for (const a of arquivos) urls.push(await urlPublica(a));
+    const legenda = legendaFinal(post, foto);
+    const container = await montarCarrossel(igId, urls, legenda);
+    const pub = await graph('POST', `/${igId}/media_publish`, { creation_id: container });
+    const info = await graph('GET', `/${pub.id}`, { fields: 'permalink' }).catch(() => ({}));
+    Object.assign(post, { status: 'publicado', media_id: pub.id, permalink: info.permalink || null, publicado_em: agoraSP(), erro: undefined });
+    log(`Publicado: ${info.permalink || pub.id}`);
+  } catch (e) {
+    post.status = 'erro';
+    post.erro = String(e.message).slice(0, 500);
+    post.erro_em = agoraSP();
+    throw e;
+  } finally {
+    gravarJSON(arqFila, fila);
+    salvarNoBranch(`Instagram ${data} horário ${slot}: ${post.status}`);
+  }
+}
+
+async function previa(data = hojeSP()) {
+  const fila = lerJSON(path.join(DADOS, 'fila', `${data}.json`), null);
+  if (!fila) throw new Error(`Sem fila para ${data}.`);
+  const usadas = lerJSON(path.join(DADOS, 'fotos-usadas.json'), []);
+  for (const post of fila.posts) {
+    const foto = post.foto_fixa || await escolherFoto(post.fotos, usadas, post.permitir_pessoas === true);
+    if (foto) usadas.push(foto.id);
+    await gerarArtes(post, foto, `previa-${data}-${post.slot}`);
+    fs.writeFileSync(path.join(SAIDA, `previa-${data}-${post.slot}-legenda.txt`), legendaFinal(post, foto));
+  }
+  log(`Prévia gerada em ${SAIDA}.`);
+}
+
+async function testar() {
+  fs.mkdirSync(SAIDA, { recursive: true });
+  log('1) Conta do Instagram');
+  const igId = await idDaConta();
+  const conta = await graph('GET', `/${igId}`, { fields: 'id,username,name,followers_count' });
+  log(`   ${conta.username} (ID ${conta.id})`);
+  const lim = await graph('GET', `/${igId}/content_publishing_limit`, { fields: 'config,quota_usage' }).catch((e) => ({ erro: e.message }));
+  log('   Limite de publicação:', JSON.stringify(lim));
+  log('2) Pixabay e arte de teste');
+  const post = {
+    manchete: 'Os 40 salários-mínimos protegidos da penhora valem para <em>empresas?</em><br>O STJ vai decidir',
+    tema: 'Tribunais', fotos: ['courthouse columns', 'law books library'],
+    legenda: 'Teste da automação (não publicado).',
+  };
+  const foto = await escolherFoto(post.fotos, [], false);
+  const arquivos = await gerarArtes(post, foto, `teste-${Date.now()}`, path.join(DADOS, 'artes', 'teste'));
+  for (const a of arquivos) fs.copyFileSync(a, path.join(SAIDA, path.basename(a)));
+  log('   Artes:', arquivos.map((a) => path.basename(a)).join(', '));
+  log('3) Contêiner de carrossel na Meta (sem publicar)');
+  salvarNoBranch('Instagram: artes do teste da automação');
+  const urls = [];
+  for (const a of arquivos) urls.push(await urlPublica(a));
+  const c = await montarCarrossel(igId, urls, legendaFinal(post, foto));
+  log(`   Contêiner ${c} pronto (FINISHED). Nada foi publicado.`);
+  log(`Tudo certo. Se quiser fixar o ID, crie a variável IG_USER_ID = ${igId}.`);
+}
+
+// ---------- entrada ----------
+const [acao, arg] = process.argv.slice(2);
+try {
+  if (acao === 'publicar') await publicar(Number(arg));
+  else if (acao === 'previa') await previa(arg || undefined);
+  else if (acao === 'testar') await testar();
+  else { console.error('Uso: node publicar.mjs publicar <1|2|3> | previa [data] | testar'); process.exit(2); }
+} catch (e) {
+  console.error('[instagram] ERRO:', e.message);
+  process.exit(1);
+}

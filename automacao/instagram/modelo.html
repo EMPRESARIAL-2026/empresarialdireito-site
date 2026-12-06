@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:HG;font-weight:600;src:url(node_modules/@fontsource/hanken-grotesk/files/hanken-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:HG;font-weight:700;src:url(node_modules/@fontsource/hanken-grotesk/files/hanken-grotesk-latin-700-normal.woff2)}
+@font-face{font-family:HG;font-weight:800;src:url(node_modules/@fontsource/hanken-grotesk/files/hanken-grotesk-latin-800-normal.woff2)}
+@font-face{font-family:HG;font-weight:600;src:url(node_modules/@fontsource/hanken-grotesk/files/hanken-grotesk-latin-ext-600-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:HG;font-weight:800;src:url(node_modules/@fontsource/hanken-grotesk/files/hanken-grotesk-latin-ext-800-normal.woff2);unicode-range:U+0100-024F}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:HG,sans-serif;background:#000}
+/* Margem de segurança: 112 px em todos os lados (padrão do Canva da Empresarial). */
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;color:#fff}
+.capa{background:#001250}
+.capa .foto{position:absolute;inset:0;background-position:center;background-size:cover;filter:grayscale(.15)}
+.capa .veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,18,80,.40) 0%,rgba(0,18,80,.58) 36%,rgba(0,12,56,.95) 64%,#000a33 100%)}
+.capa .kicker{position:absolute;top:112px;left:112px;font-weight:700;font-size:26px;letter-spacing:.18em;text-transform:uppercase;color:#C4FF00}
+.capa h1{position:absolute;left:112px;right:112px;bottom:262px;font-weight:800;font-size:80px;line-height:1.05;letter-spacing:-.03em}
+.capa h1 em{font-style:normal;color:#C4FF00}
+.capa .tema{position:absolute;left:112px;bottom:126px;font-weight:600;font-size:34px;letter-spacing:.06em;text-transform:uppercase;padding-left:22px;border-left:4px solid #029B8E}
+.capa .logo{position:absolute;right:112px;bottom:112px;width:280px}
+.cta{background:#001250;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.cta p{font-weight:800;font-size:62px;line-height:1.12;letter-spacing:-.015em;text-transform:uppercase;max-width:856px}
+.cta p em{font-style:normal;color:#C4FF00}
+.cta .traco{width:56px;height:5px;background:#029B8E;margin:64px 0}
+.cta .acesse{font-weight:700;font-size:30px;letter-spacing:.14em;text-transform:uppercase;color:#C4FF00;margin-bottom:26px}
+.cta .site{border:3px solid #fff;padding:22px 40px;font-weight:700;font-size:38px;letter-spacing:.06em}
+.cta .logo{width:380px;margin-top:96px}
+</style></head><body>
+<div class="slide capa" id="s1">
+  <div class="foto" id="foto"></div><div class="veu"></div>
+  <div class="kicker">Notícias</div>
+  <h1 id="manchete"></h1>
+  <div class="tema" id="tema"></div>
+  <img class="logo" src="logo-white.png" alt="">
+</div>
+<div class="slide cta" id="s2">
+  <p>Siga<br><em>@empresarial.direito</em><br>para mais conteúdos<br>como esse</p>
+  <div class="traco"></div>
+  <div class="acesse">Acesse nosso site</div>
+  <div class="site">EMPRESARIALDIREITO.COM.BR</div>
+  <img class="logo" src="logo-white.png" alt="">
+</div>
+<script>
+// Preenchido pelo publicar.mjs: window.montar({manchete, tema, foto})
+window.montar = function (d) {
+  const h1 = document.getElementById('manchete');
+  h1.innerHTML = d.manchete;
+  document.getElementById('tema').textContent = d.tema || '';
+  if (d.foto) document.getElementById('foto').style.backgroundImage = `url("${d.foto}")`;
+  // Ajusta o tamanho da manchete para caber entre o rótulo e o tema, sem sair da margem.
+  let tam = 80;
+  const limite = 520; // no máximo ~6 linhas, para a foto continuar aparecendo
+  while (h1.offsetHeight > limite && tam > 52) { tam -= 2; h1.style.fontSize = tam + 'px'; }
+  return { tamanho: tam, altura: h1.offsetHeight };
+};
+</script>
+</body></html>

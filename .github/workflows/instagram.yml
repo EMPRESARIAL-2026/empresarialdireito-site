@@ -1,0 +1,94 @@
+# Publica no Instagram (@empresarial.direito) as 3 notícias do dia escolhidas pela curadoria.
+# A fila fica no branch "instagram" (fila/AAAA-MM-DD.json); artes e histórico também ficam lá,
+# para que nada disso dispare novas publicações do site na Netlify.
+# Horários (Brasília): ~8h, ~12h30 e ~18h30. O GitHub pode atrasar alguns minutos.
+name: Instagram
+
+on:
+  schedule:
+    - cron: '53 10 * * *'   # 7h53 em Brasília  → horário 1
+    - cron: '23 15 * * *'   # 12h23 em Brasília → horário 2
+    - cron: '23 21 * * *'   # 18h23 em Brasília → horário 3
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: 'O que fazer'
+        type: choice
+        options: [testar, previa, publicar]
+        default: testar
+      horario:
+        description: 'Horário a publicar (1, 2 ou 3), só para "publicar"'
+        default: '1'
+      data:
+        description: 'Data da prévia (AAAA-MM-DD), em branco = hoje'
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  instagram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Código do site (main)
+        uses: actions/checkout@v4
+
+      - name: Dados do Instagram (branch instagram)
+        uses: actions/checkout@v4
+        with:
+          ref: instagram
+          path: ig-dados
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Dependências
+        working-directory: automacao/instagram
+        run: |
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: Executar
+        working-directory: automacao/instagram
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          DADOS_DIR: ${{ github.workspace }}/ig-dados
+          SAIDA_DIR: ${{ github.workspace }}/saida
+          EVENTO: ${{ github.event_name }}
+          AGENDA: ${{ github.event.schedule }}
+          ACAO: ${{ inputs.acao }}
+          HORARIO: ${{ inputs.horario }}
+          DATA: ${{ inputs.data }}
+        run: |
+          if [ "$EVENTO" = "schedule" ]; then
+            case "$AGENDA" in
+              '53 10 * * *') H=1 ;;
+              '23 15 * * *') H=2 ;;
+              *) H=3 ;;
+            esac
+            node publicar.mjs publicar "$H"
+          elif [ "$ACAO" = "publicar" ]; then
+            node publicar.mjs publicar "$HORARIO"
+          elif [ "$ACAO" = "previa" ]; then
+            node publicar.mjs previa "$DATA"
+          else
+            node publicar.mjs testar
+          fi
+
+      - name: Guardar artes geradas (prévia e teste)
+        if: always() && github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: artes-instagram
+          path: saida/
+          if-no-files-found: ignore
+          retention-days: 14

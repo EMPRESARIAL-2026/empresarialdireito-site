@@ -35,6 +35,14 @@ Notícias, artigos, cursos e professores são editados pela área **https://empr
 
 Textos fixos das páginas (Sobre, Nosso método, Treinamentos, Contato, Política de privacidade), slides da home, formulários, assistente e cabeçalho.
 
+## Instagram (@empresarial.direito)
+
+- Todo dia, uma tarefa agendada do Claude escolhe 3 notícias dos dias anteriores e grava a fila em `fila/AAAA-MM-DD.json` no branch **instagram** (regras em `automacao/instagram/CURADORIA.md`).
+- O GitHub Actions (`.github/workflows/instagram.yml`) publica um carrossel às ~8h, ~12h30 e ~18h30: busca a foto no Pixabay, gera as artes (`automacao/instagram/modelo.html`) e publica pela API da Meta.
+- Segredos do repositório: `IG_ACCESS_TOKEN` (app "Empresarial Direito Posts", portfólio "Empresarial Direito Insta") e `PIXABAY_API_KEY`.
+- Para testar sem publicar ou ver a prévia do dia: aba **Actions → Instagram → Run workflow**.
+- O branch `instagram` guarda fila, artes e histórico e não é publicado pela Netlify.
+
 ## Rodar no computador (opcional)
 
 ```
