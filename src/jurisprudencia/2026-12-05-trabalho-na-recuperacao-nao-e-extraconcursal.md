@@ -21,7 +21,7 @@ ementa: |-
   5. Recurso especial conhecido e não provido.
 link_inteiro_teor: https://processo.stj.jus.br/processo/julgamento/eletronico/documento/mediado/?documento_tipo=integra&documento_sequencial=399579346&registro_numero=202601195385&peticao_numero=&publicacao_data=20260918&formato=PDF
 autor: patrick-battaiola
-rascunho: false
+rascunho: true
 ---
 
 Quem trabalha para uma empresa em recuperação judicial assume, na prática, o mesmo risco de quem lhe vende mercadorias ou empresta dinheiro: o de não receber se a recuperação fracassar. A Lei 11.101/2005 protege esses parceiros com uma promessa. Se a falência vier, os créditos nascidos durante a recuperação serão extraconcursais, isto é, pagos antes dos credores do quadro geral (arts. 67 e 84, I-E). A pergunta do caso era se essa promessa também alcança o empregado. A Terceira Turma respondeu que não, por unanimidade.
