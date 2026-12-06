@@ -27,7 +27,7 @@ ementa: |-
   8. Recurso especial conhecido e provido, para o fim de suprir a outorga do recorrido para a integralização dos bens imóveis de propriedade do casal em sociedade limitada a ser constituída na espécie "holding familiar".
 link_inteiro_teor: https://www.irib.org.br/wp-content/uploads/2026/06/STJ.-REsp-n.-2216579-%E2%80%93-SE.pdf
 autor: flavio-juanes
-rascunho: false
+rascunho: true
 ---
 
 O planejamento patrimonial por meio de holding familiar costuma travar justamente nas famílias que mais precisam dele: aquelas em que um dos integrantes é curatelado. Foi o que aconteceu no caso. A esposa, curadora do marido, queria levar os sete imóveis do casal para uma sociedade limitada, com metade das quotas para cada um. O Tribunal de Justiça de Sergipe negou o pedido, lendo o art. 974 do Código Civil como uma proibição de que o incapaz constitua sociedade.
