@@ -1,17 +1,17 @@
 ---
-titulo: "Pessoa curatelada pode ser sócia desde a constituição de uma holding familiar"
-data: "2026-12-05"
-tribunal: "STJ"
-tribunal_outro: ""
-orgao: "Terceira Turma"
-processo: "REsp 2.216.579/SE"
-relator: "Ministra Nancy Andrighi"
-data_julgamento: "2026-05-12"
+titulo: Pessoa curatelada pode ser sócia desde a constituição de uma holding familiar
+data: 2026-12-05
+tribunal: STJ
+tribunal_outro: ''
+orgao: Terceira Turma
+processo: REsp 2.216.579/SE
+relator: Ministra Nancy Andrighi
+data_julgamento: 2026-05-12
 temas:
-  - "Societário"
-tema_novo: ""
-resumo: "Uma mulher pediu ao Judiciário que suprisse a outorga do marido, curatelado, para que o casal integralizasse sete imóveis numa holding familiar. O TJSE negou, por entender que o art. 974 do Código Civil impede o incapaz de constituir sociedade. O STJ reformou: o incapaz pode ser sócio desde a constituição, com as salvaguardas do § 3º e autorização judicial prévia."
-ementa: |
+  - Societário
+tema_novo: ''
+resumo: 'Uma mulher pediu ao Judiciário que suprisse a outorga do marido, curatelado, para que o casal integralizasse sete imóveis numa holding familiar. O TJSE negou, por entender que o art. 974 do Código Civil impede o incapaz de constituir sociedade. O STJ reformou: o incapaz pode ser sócio desde a constituição, com as salvaguardas do § 3º e autorização judicial prévia.'
+ementa: |-
   CIVIL. PROCESSUAL CIVIL. RECURSO ESPECIAL. AÇÃO DE SUPRIMENTO DE OUTORGA CONJUGAL. CONSTITUIÇÃO DE “HOLDING FAMILIAR” E INTEGRALIZAÇÃO DE BENS IMÓVEIS EM SOCIEDADE LIMITADA POR PESSOA RELATIVAMENTE INCAPAZ. POSSIBILIDADE. INTERPRETAÇÃO SISTEMÁTICA E CONTEMPORÂNEA DO §3º DO ART. 974 DO CC.
   I. Hipótese em exame
   1. Ação de suprimento de outorga conjugal, da qual foi extraído o presente recurso especial, interposto em 10/4/2025 e concluso ao gabinete em 26/5/2025.
@@ -25,10 +25,11 @@ ementa: |
   7. No recurso sob julgamento, é plenamente possível a constituição da sociedade “holding familiar” pelo curatelado, que terá proteção por meio da correta adoção dos mecanismos protetivos legais previstos nos incisos I, II e III do §3º do art. 974 do CC.
   IV. Dispositivo
   8. Recurso especial conhecido e provido, para o fim de suprir a outorga do recorrido para a integralização dos bens imóveis de propriedade do casal em sociedade limitada a ser constituída na espécie "holding familiar".
-link_inteiro_teor: "https://www.irib.org.br/wp-content/uploads/2026/06/STJ.-REsp-n.-2216579-%E2%80%93-SE.pdf"
-autor: "flavio-juanes"
-rascunho: true
+link_inteiro_teor: https://www.irib.org.br/wp-content/uploads/2026/06/STJ.-REsp-n.-2216579-%E2%80%93-SE.pdf
+autor: flavio-juanes
+rascunho: false
 ---
+
 O planejamento patrimonial por meio de holding familiar costuma travar justamente nas famílias que mais precisam dele: aquelas em que um dos integrantes é curatelado. Foi o que aconteceu no caso. A esposa, curadora do marido, queria levar os sete imóveis do casal para uma sociedade limitada, com metade das quotas para cada um. O Tribunal de Justiça de Sergipe negou o pedido, lendo o art. 974 do Código Civil como uma proibição de que o incapaz constitua sociedade.
 
 A Terceira Turma desfez esse nó com uma distinção simples. O *caput* e os §§ 1º e 2º do art. 974 tratam do empresário individual: o incapaz pode continuar a empresa que já existia, mas não pode iniciá-la sozinho. Ser sócio de uma sociedade limitada é outra coisa. Para isso, o § 3º traz regras próprias e exige três cuidados: o incapaz não pode administrar a sociedade, o capital tem de estar totalmente integralizado e ele precisa estar representado ou assistido. Como o dispositivo não diferencia quem entra depois de quem participa da fundação, não cabe ao intérprete criar essa diferença.
