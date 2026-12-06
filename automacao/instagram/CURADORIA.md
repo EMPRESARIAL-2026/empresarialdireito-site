@@ -20,6 +20,16 @@ A publicação em si é feita pelo GitHub Actions (`.github/workflows/instagram.
 
 Se os dias anteriores não tiverem 3 notícias nesse nível, busque uma notícia forte do dia anterior em fonte confiável, publique-a primeiro no site (mesmo formato de `src/noticias/`, commit no `main`) e use-a no post.
 
+## Equilíbrio de temas
+
+Confira as filas dos últimos 7 dias (21 posts) antes de escolher:
+
+- **No mesmo dia:** três temas diferentes.
+- **Pilares da casa:** Propriedade intelectual, Recuperação judicial e Societário devem aparecer pelo menos 2 vezes cada em 7 dias. Se um pilar estiver abaixo disso, dê preferência a ele entre as candidatas que passam nos critérios, sem nunca rebaixar o critério para encaixar um tema.
+- **Teto:** nenhum tema mais de 6 vezes em 7 dias. Mundo corporativo no máximo 1 por dia.
+- **Tribunais** é tema de passagem: quando a decisão for claramente de um assunto (marca, recuperação, tributo, sociedade), use o tema do assunto, não "Tribunais".
+- **Variar o horário:** evite o mesmo tema no mesmo horário em dias seguidos.
+
 ## Ordem do dia
 
 Horário 1 (~8h): a mais forte. Horário 2 (~12h30): a de maior efeito prático. Horário 3 (~18h30): a de mais debate.
