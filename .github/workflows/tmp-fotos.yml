@@ -1,0 +1,61 @@
+# Temporário: baixa fotos do Pixabay para montar mockups (removido depois do uso).
+name: Instagram - fotos para mockup (temporario)
+on:
+  push:
+    branches: [instagram]
+    paths: ['tmp/pedido.json']
+permissions:
+  contents: write
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+jobs:
+  fotos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Baixar
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          cat > /tmp/b.mjs <<'JS'
+          import fs from 'node:fs';
+          const ped = JSON.parse(fs.readFileSync('tmp/pedido.json','utf8'));
+          const PES = ['person','people','man','woman','men','women','girl','boy','child','kids','hand','hands','businessman','businesswoman','female','male','teamwork','worker','face','portrait'];
+          const NAO = ['illustration','render','3d','ai','generated','vector','cartoon','clipart','drawing','painting','mockup','logo','icon','figure','figurine','toy','funny'];
+          fs.mkdirSync('tmp/fotos',{recursive:true});
+          const lista=[]; const vistos=new Set();
+          for (const q of ped.buscas) {
+            let n=0;
+            for (const extra of [{editors_choice:'true'},{}]) {
+              if (n>=ped.porBusca) break;
+              const u=new URL('https://pixabay.com/api/');
+              u.search=new URLSearchParams({key:process.env.PIXABAY_API_KEY,q,image_type:'photo',safesearch:'true',per_page:'60',min_width:'1920',order:'popular',...extra});
+              const hits=(await (await fetch(u)).json()).hits||[];
+              for (const h of hits) {
+                if (n>=ped.porBusca) break;
+                if (vistos.has(h.id)) continue; vistos.add(h.id);
+                const t=h.tags.toLowerCase(); const fr=t.split(/,\s*/); const pal=fr.flatMap(x=>x.split(' '));
+                if (!q.toLowerCase().split(/\s+/).filter(w=>w.length>2).every(w=>t.includes(w.replace(/s$/,'')))) continue;
+                if (pal.some(x=>PES.includes(x)) || fr.some(x=>NAO.includes(x))) continue;
+                if (h.imageWidth<1920||h.imageHeight<1080) continue;
+                const r=await fetch(h.largeImageURL); if(!r.ok) continue;
+                fs.writeFileSync(`tmp/fotos/${h.id}.jpg`, Buffer.from(await r.arrayBuffer()));
+                lista.push({id:h.id,busca:q,tags:h.tags,ec:!!extra.editors_choice,autor:h.user}); n++;
+              }
+            }
+          }
+          fs.writeFileSync('tmp/fotos/lista.json', JSON.stringify(lista,null,1));
+          console.log(lista.length,'fotos');
+          JS
+          node /tmp/b.mjs
+      - name: Gravar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tmp/fotos
+          git commit -m "Instagram: fotos temporárias para mockup" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin instagram && git push -q origin HEAD:instagram && break; sleep 5; done
