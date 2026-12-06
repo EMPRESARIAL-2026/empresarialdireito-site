@@ -1,7 +1,7 @@
 ---
 titulo: "Grupo Fictor apresenta novo modificativo ao plano de recuperação judicial da FASA"
 data: "2026-12-02 09:32"
-tema: "Recuperação judicial"
+tema: "Recuperação judicial e falência"
 veiculo: "Atlas Público"
 link: "https://atlaspublico.com.br/cvm/noticias/fasa-apresenta-novo-modificativo-ao-plano-de-recuperacao-106675"
 imagem: ""

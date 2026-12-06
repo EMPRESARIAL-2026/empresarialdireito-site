@@ -41,9 +41,10 @@ Se a janela não tiver 3 notícias nesse nível, busque uma notícia forte do di
 Confira as filas dos últimos 7 dias (21 posts) antes de escolher:
 
 - **No mesmo dia:** três temas diferentes.
-- **Pilares da casa:** Propriedade intelectual, Recuperação judicial e Societário devem aparecer pelo menos 2 vezes cada em 7 dias. Se um pilar estiver abaixo disso, dê preferência a ele entre as candidatas que passam nos critérios, sem nunca rebaixar o critério para encaixar um tema.
+- **Pilares da casa:** Propriedade intelectual, Recuperação judicial e falência e Societário devem aparecer pelo menos 2 vezes cada em 7 dias. Se um pilar estiver abaixo disso, dê preferência a ele entre as candidatas que passam nos critérios, sem nunca rebaixar o critério para encaixar um tema.
 - **Teto:** nenhum tema mais de 6 vezes em 7 dias. Mundo corporativo no máximo 1 por dia.
-- **Tribunais** é tema de passagem: quando a decisão for claramente de um assunto (marca, recuperação, tributo, sociedade), use o tema do assunto, não "Tribunais".
+- **Tribunais** (o Patrick gosta deste tema): use quando a notícia gira em torno da decisão ou da pauta de um tribunal específico ("STJ vai decidir…", "STF pacifica entendimento sobre…"). Quando o tribunal é só o cenário e o foco é o assunto (uma marca, um plano de recuperação, um tributo), use o tema do assunto. Notícias processuais que não giram em torno de um tribunal específico vão para "Processo e execução".
+- **Variedade de áreas:** além dos pilares, procure trazer ao longo da semana as áreas correlatas (Concorrência, Bancário e crédito, Tecnologia e dados, Compliance, Regulatório, Agronegócio, Startups), sem forçar notícia fraca.
 - **Variar o horário:** evite o mesmo tema no mesmo horário em dias seguidos.
 
 ## Ordem do dia
@@ -75,7 +76,7 @@ Arquivo `fila/AAAA-MM-DD.json` (data de hoje, horário de Brasília) no branch `
 ```
 
 - **manchete:** reescrita para o Instagram, não é o título do site. Até ~14 palavras, frase de jornal (fato concreto + consequência). Um termo-chave entre `<em>…</em>` (sai em verde-limão). Só `<em>` e `<br>` são aceitos.
-- **tema:** um dos temas do site (Societário, Recuperação judicial, Propriedade intelectual, Tributário, Contratos, Mercado de capitais, Mundo corporativo, Tribunais).
+- **tema:** o mesmo tema da notícia no site, um destes 17: Societário; Recuperação judicial e falência; Propriedade intelectual; Tributário; Contratos e arbitragem; Mercado de capitais; Concorrência; Bancário e crédito; Tecnologia e dados; Startups e investimentos; Trabalhista; Compliance e anticorrupção; Regulatório; Agronegócio; Processo e execução; Tribunais; Mundo corporativo.
 - **fotos:** 2 ou 3 buscas **em inglês** para o Pixabay, da mais específica para a mais genérica, ligadas ao assunto concreto (setor, objeto, cenário). Sem clichê repetido (martelo de juiz todo dia). Depois, escolha a foto pela prancha de candidatas (ver "Curadoria das fotos") e grave em `foto_fixa`. Sem `foto_fixa`, a automação usa a primeira candidata automática, como reserva.
 - **permitir_pessoas** (opcional, `true`): só se a foto precisar de pessoas e a notícia não for negativa.
 - **estilo** e **legenda:** escolha, caso a caso, um dos dois modelos aprovados pelo Patrick (05/12/2026) e escreva com palavras próprias, sem copiar trechos da matéria. A legenda termina sempre com "Fonte: <veículo>." (o veículo da notícia original).

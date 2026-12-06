@@ -1,7 +1,7 @@
 ---
 titulo: "Justiça suspende punições à Ponte Preta e impede cobrança de dívidas fora da recuperação"
 data: "2026-12-05 17:42"
-tema: "Recuperação judicial"
+tema: "Recuperação judicial e falência"
 veiculo: "ConJur"
 link: "https://conjur.com.br/2026-dez-05/dividas-anteriores-a-recuperacao-judicial-nao-podem-ser-pagas-fora-do-concurso-dos-credores/"
 imagem: ""
