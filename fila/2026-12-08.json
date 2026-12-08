@@ -58,12 +58,18 @@
         "icms",
         "stf"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 1743939,
         "autor": "Alexas_Fotos",
         "pagina": "https://pixabay.com/photos/baguette-loaf-baked-goods-food-1743939/",
         "url": "https://pixabay.com/get/gd219ff3eb90c2759c98f665ad0c1b90db21daf56a4d78888e14cb33837ac3ecd5f849a5e81eba7b5db575acf2ac5310d5140d1319e57e0ef808ab3bf81de359b_1280.jpg",
+        "busca": "fresh bread bakery"
+      },
+      "foto": {
+        "id": 1743939,
+        "autor": "Alexas_Fotos",
+        "pagina": "https://pixabay.com/photos/baguette-loaf-baked-goods-food-1743939/",
         "busca": "fresh bread bakery"
       }
     },
