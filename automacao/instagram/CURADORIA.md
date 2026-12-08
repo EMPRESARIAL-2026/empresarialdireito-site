@@ -37,6 +37,14 @@ Se a janela não tiver 3 notícias nesse nível, busque uma notícia forte do di
 
 **Fontes confiáveis** (as mesmas da página Notícias do site): Valor Econômico e Pipeline, JOTA, Migalhas, ConJur, notícias do STJ, STF, TJSP, CARF, CVM e INPI, Agência Senado e Agência Câmara, Planalto, Brazil Journal, InfoMoney, Exame, Forbes Brasil, Bloomberg Línea, Estadão, Folha, O Globo, Agência Brasil, Reuters. Quando a notícia vier de agregador, use a fonte original.
 
+## Leitura das matérias (regra de 08/12/2026)
+
+Antes de escrever um post (ou um item do resumo de sábado), leia a matéria original. Nas execuções agendadas, a leitura (WebFetch) só é liberada para endereços que apareceram num resultado de busca: o link copiado do arquivo da notícia em `src/noticias/` pede uma aprovação que ninguém está lá para dar, e a leitura falha.
+
+1. Para cada notícia, faça primeiro uma WebSearch ("standard") com o título e o veículo.
+2. Leia a matéria pelo link como ele aparecer nos resultados da busca.
+3. Se ela não aparecer na busca ou não abrir, confira os fatos em outra fonte confiável dos resultados e diga ao Patrick, na mensagem final, quais notícias não foram lidas na fonte original. Nas revisões do dia, se não der para conferir a notícia nova, não troque o post.
+
 ## Equilíbrio de temas
 
 Confira as filas dos últimos 7 dias (15 posts de notícia, mais o resumo de sábado) antes de escolher:
