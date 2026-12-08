@@ -1,0 +1,39 @@
+{
+  "data": "2026-12-08",
+  "criado_em": "2026-12-08 07:05",
+  "posts": [
+    {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-07-brookfield-vende-linhas-transmissao-6-5-bilhoes.md",
+      "manchete": "Linhas de energia da Brookfield trocam de mãos em negócio de <em>R$ 6,5 bilhões</em>",
+      "tema": "Societário",
+      "fotos": ["high voltage transmission tower", "electricity pylon detail", "power lines landscape"],
+      "estilo": "A",
+      "legenda": "Quanto vale uma concessão de transmissão de energia no Brasil?\n\nA Quantum, braço de transmissão da Brookfield, vendeu as transmissoras Sertaneja, Chimarrão e Pampa, que somam cerca de 1,9 mil km de linhas na Bahia, no Piauí e no Rio Grande do Sul. A compradora é a Verene, ligada ao Grupo Energía Bogotá e à La Caisse, e a operação avalia os ativos em aproximadamente R$ 6,5 bilhões.\n\nNa prática: as concessões, que vão até 2047 e 2049 e têm receita anual permitida de R$ 678 milhões, passam a novo controlador, e a conclusão do negócio ainda depende de aprovação da Aneel e do Cade.\n\nFonte: Brazil Journal.",
+      "hashtags": ["direitoempresarial", "fusoeseaquisicoes", "energia", "infraestrutura"],
+      "status": "pendente"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-07-stf-derruba-icms-es-beneficio-produto-local.md",
+      "manchete": "STF barra ICMS menor só para pão, massa e carne <em>feitos no Espírito Santo</em>",
+      "tema": "Tributário",
+      "fotos": ["fresh bread bakery", "dry pasta close up", "biscuits texture"],
+      "estilo": "A",
+      "legenda": "Um estado pode cobrar menos ICMS só de quem produz dentro dele?\n\nPara o STF, não. Por maioria, a Corte declarou inconstitucionais trechos da lei e do regulamento do ICMS do Espírito Santo que reduziam a base de cálculo apenas para produtos fabricados no estado, como massas, pães, biscoitos e carnes de abate local (ADI 7.945). O relator, ministro Cristiano Zanin, apontou que a Constituição proíbe diferenciar a tributação pela origem da mercadoria e que a convalidação de benefícios pela LC 160/2017 não alcança esse tipo de problema.\n\nNa prática: incentivos estaduais condicionados à produção local ficam mais expostos a questionamento, inclusive por concorrentes de outros estados.\n\nFonte: ConJur.",
+      "hashtags": ["direitoempresarial", "direitotributario", "icms", "stf"],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-07-grupo-dolly-recuperacao-extrajudicial-88-milhoes.md",
+      "manchete": "Fora da recuperação judicial desde maio, Dolly tenta renegociar <em>R$ 88 milhões</em>",
+      "tema": "Recuperação judicial e falência",
+      "fotos": ["soda bottles production line", "glass bottles factory", "bottle caps close up"],
+      "estilo": "B",
+      "legenda": "Dá para sair de uma recuperação judicial e partir logo para outra renegociação?\n\nO Grupo Dolly, fabricante de refrigerantes, levou à Justiça de São Paulo um plano de recuperação extrajudicial para renegociar cerca de R$ 88 milhões, a maior parte em créditos trabalhistas e o restante devido a micro e pequenas empresas. O pedido vem poucos meses depois do fim da recuperação judicial aberta em 2018, e as dívidas tributárias, alvo de pedidos de falência da União e do Estado de São Paulo, ficaram fora do plano.\n\nE você, acha que a recuperação extrajudicial é um bom caminho depois de uma recuperação judicial tão longa? Conta aqui nos comentários.\n\nFonte: WSCOM.",
+      "hashtags": ["direitoempresarial", "recuperacaojudicial", "recuperacaoextrajudicial", "falencia"],
+      "status": "pendente"
+    }
+  ]
+}
