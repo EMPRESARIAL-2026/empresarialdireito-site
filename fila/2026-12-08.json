@@ -7,32 +7,73 @@
       "noticia": "src/noticias/2026-12-07-brookfield-vende-linhas-transmissao-6-5-bilhoes.md",
       "manchete": "Linhas de energia da Brookfield trocam de mãos em negócio de <em>R$ 6,5 bilhões</em>",
       "tema": "Societário",
-      "fotos": ["high voltage transmission tower", "electricity pylon detail", "power lines landscape"],
+      "fotos": [
+        "high voltage transmission tower",
+        "electricity pylon detail",
+        "power lines landscape"
+      ],
       "estilo": "A",
       "legenda": "Quanto vale uma concessão de transmissão de energia no Brasil?\n\nA Quantum, braço de transmissão da Brookfield, vendeu as transmissoras Sertaneja, Chimarrão e Pampa, que somam cerca de 1,9 mil km de linhas na Bahia, no Piauí e no Rio Grande do Sul. A compradora é a Verene, ligada ao Grupo Energía Bogotá e à La Caisse, e a operação avalia os ativos em aproximadamente R$ 6,5 bilhões.\n\nNa prática: as concessões, que vão até 2047 e 2049 e têm receita anual permitida de R$ 678 milhões, passam a novo controlador, e a conclusão do negócio ainda depende de aprovação da Aneel e do Cade.\n\nFonte: Brazil Journal.",
-      "hashtags": ["direitoempresarial", "fusoeseaquisicoes", "energia", "infraestrutura"],
-      "status": "pendente"
+      "hashtags": [
+        "direitoempresarial",
+        "fusoeseaquisicoes",
+        "energia",
+        "infraestrutura"
+      ],
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 3442674,
+        "autor": "djedj",
+        "pagina": "https://pixabay.com/photos/electric-power-energy-pylon-detail-3442674/",
+        "url": "https://pixabay.com/get/g8ce5c13d078c3b77c3566d18ba29e2fb0342c52a473a68007257e3469dc406f5e522d4ccef24a64469e2781f2536b5a793d8630fb93c7816f832173b3f4ece34_1280.jpg",
+        "busca": "electricity pylon detail"
+      }
     },
     {
       "slot": 2,
       "noticia": "src/noticias/2026-12-07-stf-derruba-icms-es-beneficio-produto-local.md",
       "manchete": "STF barra ICMS menor só para pão, massa e carne <em>feitos no Espírito Santo</em>",
       "tema": "Tributário",
-      "fotos": ["fresh bread bakery", "dry pasta close up", "biscuits texture"],
+      "fotos": [
+        "fresh bread bakery",
+        "dry pasta close up",
+        "biscuits texture"
+      ],
       "estilo": "A",
       "legenda": "Um estado pode cobrar menos ICMS só de quem produz dentro dele?\n\nPara o STF, não. Por maioria, a Corte declarou inconstitucionais trechos da lei e do regulamento do ICMS do Espírito Santo que reduziam a base de cálculo apenas para produtos fabricados no estado, como massas, pães, biscoitos e carnes de abate local (ADI 7.945). O relator, ministro Cristiano Zanin, apontou que a Constituição proíbe diferenciar a tributação pela origem da mercadoria e que a convalidação de benefícios pela LC 160/2017 não alcança esse tipo de problema.\n\nNa prática: incentivos estaduais condicionados à produção local ficam mais expostos a questionamento, inclusive por concorrentes de outros estados.\n\nFonte: ConJur.",
-      "hashtags": ["direitoempresarial", "direitotributario", "icms", "stf"],
-      "status": "pendente"
+      "hashtags": [
+        "direitoempresarial",
+        "direitotributario",
+        "icms",
+        "stf"
+      ],
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 1743939,
+        "autor": "Alexas_Fotos",
+        "pagina": "https://pixabay.com/photos/baguette-loaf-baked-goods-food-1743939/",
+        "url": "https://pixabay.com/get/gd219ff3eb90c2759c98f665ad0c1b90db21daf56a4d78888e14cb33837ac3ecd5f849a5e81eba7b5db575acf2ac5310d5140d1319e57e0ef808ab3bf81de359b_1280.jpg",
+        "busca": "fresh bread bakery"
+      }
     },
     {
       "slot": 3,
       "noticia": "src/noticias/2026-12-07-grupo-dolly-recuperacao-extrajudicial-88-milhoes.md",
       "manchete": "Fora da recuperação judicial desde maio, Dolly tenta renegociar <em>R$ 88 milhões</em>",
       "tema": "Recuperação judicial e falência",
-      "fotos": ["soda bottles production line", "glass bottles factory", "bottle caps close up"],
+      "fotos": [
+        "soda bubbles close up",
+        "glass bottles row",
+        "bottling plant conveyor"
+      ],
       "estilo": "B",
       "legenda": "Dá para sair de uma recuperação judicial e partir logo para outra renegociação?\n\nO Grupo Dolly, fabricante de refrigerantes, levou à Justiça de São Paulo um plano de recuperação extrajudicial para renegociar cerca de R$ 88 milhões, a maior parte em créditos trabalhistas e o restante devido a micro e pequenas empresas. O pedido vem poucos meses depois do fim da recuperação judicial aberta em 2018, e as dívidas tributárias, alvo de pedidos de falência da União e do Estado de São Paulo, ficaram fora do plano.\n\nE você, acha que a recuperação extrajudicial é um bom caminho depois de uma recuperação judicial tão longa? Conta aqui nos comentários.\n\nFonte: WSCOM.",
-      "hashtags": ["direitoempresarial", "recuperacaojudicial", "recuperacaoextrajudicial", "falencia"],
+      "hashtags": [
+        "direitoempresarial",
+        "recuperacaojudicial",
+        "recuperacaoextrajudicial",
+        "falencia"
+      ],
       "status": "pendente"
     }
   ]
