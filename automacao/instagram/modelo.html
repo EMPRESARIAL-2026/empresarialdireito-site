@@ -17,7 +17,11 @@ body{font-family:HG,sans-serif;background:#000}
 .capa .kicker{position:absolute;top:112px;left:112px;font-weight:600;font-size:30px;letter-spacing:.06em;text-transform:uppercase;color:#fff;padding-left:22px;border-left:4px solid #029B8E;text-shadow:0 1px 12px rgba(0,10,51,.6)}
 .capa h1{position:absolute;left:112px;right:112px;bottom:262px;font-weight:800;font-size:80px;line-height:1.05;letter-spacing:-.03em}
 .capa h1 em{font-style:normal;color:#C4FF00}
-.capa .tema{position:absolute;left:112px;bottom:126px;font-weight:600;font-size:34px;letter-spacing:.06em;text-transform:uppercase;padding-left:22px;border-left:4px solid #029B8E}
+/* O tema nunca pode encostar no logo (lição de 08/12/2026: "Recuperação judicial e falência" passou por baixo dele).
+   Largura máxima = 1080 - 112 (margem) - 280 (logo) - 40 (respiro) - 112 (margem) = 536 px. Se não couber, a fonte
+   diminui até 30 px e, se ainda assim não couber, o tema quebra em duas linhas equilibradas (ver montar()). */
+.capa .tema{position:absolute;left:112px;bottom:126px;max-width:536px;white-space:nowrap;font-weight:600;font-size:34px;letter-spacing:.06em;text-transform:uppercase;padding-left:22px;border-left:4px solid #029B8E}
+.capa .tema.duas{white-space:normal;text-wrap:balance;line-height:1.2}
 .capa .logo{position:absolute;right:112px;bottom:112px;width:280px}
 .cta{background:#001250;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .cta p{font-weight:800;font-size:62px;line-height:1.12;letter-spacing:-.015em;text-transform:uppercase;max-width:856px}
@@ -46,13 +50,22 @@ body{font-family:HG,sans-serif;background:#000}
 window.montar = function (d) {
   const h1 = document.getElementById('manchete');
   h1.innerHTML = d.manchete;
-  document.getElementById('tema').textContent = d.tema || '';
+  const tema = document.getElementById('tema');
+  tema.textContent = d.tema || '';
+  // Encaixa o tema à esquerda do logo: 34 px numa linha; se não couber, 32 e 30 px; se ainda não couber, duas linhas a 30 px.
+  const transborda = () => tema.scrollWidth > tema.clientWidth + 1;
+  let tamTema = 34;
+  while (transborda() && tamTema > 30) { tamTema -= 2; tema.style.fontSize = tamTema + 'px'; }
+  if (transborda()) tema.classList.add('duas');
+  const logo = document.querySelector('.capa .logo').getBoundingClientRect();
+  const caixa = tema.getBoundingClientRect();
+  const temaCabe = !transborda() && caixa.right <= logo.left - 24 && tema.offsetHeight <= 2 * 1.2 * tamTema + 2;
   if (d.foto) document.getElementById('foto').style.backgroundImage = `url("${d.foto}")`;
   // Ajusta o tamanho da manchete para caber entre o rótulo e o tema, sem sair da margem.
   let tam = 80;
   const limite = 520; // no máximo ~6 linhas, para a foto continuar aparecendo
   while (h1.offsetHeight > limite && tam > 52) { tam -= 2; h1.style.fontSize = tam + 'px'; }
-  return { tamanho: tam, altura: h1.offsetHeight };
+  return { tamanho: tam, altura: h1.offsetHeight, tema: { tamanho: tamTema, linhas: tema.classList.contains('duas') ? 2 : 1, cabe: temaCabe } };
 };
 </script>
 </body></html>

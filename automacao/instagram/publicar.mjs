@@ -188,7 +188,9 @@ async function montarNaPagina(pagina, post, fotoArq, fotosItens = []) {
   const medida = await pagina.evaluate((d) => window.montar(d), {
     manchete: mancheteSegura(post.manchete), tema: post.tema, foto: fotoArq,
   });
-  log(`Manchete em ${medida.tamanho}px (${medida.altura}px de altura).`);
+  // Trava de segurança: nunca publicar capa com o tema encostando no logo.
+  if (!medida.tema.cabe) throw new Error(`O tema "${post.tema}" não cabe ao lado do logo na capa: revise o modelo.html.`);
+  log(`Manchete em ${medida.tamanho}px (${medida.altura}px de altura); tema em ${medida.tema.tamanho}px, ${medida.tema.linhas} linha(s).`);
   return 2;
 }
 
