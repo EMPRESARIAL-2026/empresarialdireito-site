@@ -58,7 +58,7 @@
         "icms",
         "stf"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 1743939,
         "autor": "Alexas_Fotos",
@@ -71,7 +71,10 @@
         "autor": "Alexas_Fotos",
         "pagina": "https://pixabay.com/photos/baguette-loaf-baked-goods-food-1743939/",
         "busca": "fresh bread bakery"
-      }
+      },
+      "media_id": "18074721935784395",
+      "permalink": "https://www.instagram.com/p/DgscCZdjGiv/",
+      "publicado_em": "2026-12-08 13:31"
     },
     {
       "slot": 3,
