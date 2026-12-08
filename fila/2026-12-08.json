@@ -94,12 +94,18 @@
         "recuperacaoextrajudicial",
         "falencia"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 5151136,
         "autor": "manfredrichter",
         "pagina": "https://pixabay.com/photos/beer-bottles-bottles-empty-brown-5151136/",
         "url": "https://pixabay.com/get/g83db51e4d3f1901211dbda6ec4147200331c41af4a22bf48abeda18888a0c9ab1bf3d4155573be3fa4bfad2b28c07390c91be46b666ef5901183f6851c37f21f_1280.jpg",
+        "busca": "glass bottles row"
+      },
+      "foto": {
+        "id": 5151136,
+        "autor": "manfredrichter",
+        "pagina": "https://pixabay.com/photos/beer-bottles-bottles-empty-brown-5151136/",
         "busca": "glass bottles row"
       }
     }
