@@ -94,7 +94,7 @@
         "recuperacaoextrajudicial",
         "falencia"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "republicado": {
         "motivo": "tema encostado no logo e foto sem ligação com a Dolly (garrafa PET verde); post refeito a pedido do Patrick; 2.ª refação: manchete trocada a pedido do Patrick",
         "anteriores": [
@@ -125,7 +125,10 @@
         "autor": "PublicDomainPictures",
         "pagina": "https://pixabay.com/photos/beer-beverage-bottle-bottling-20639/",
         "busca": "bottling plant"
-      }
+      },
+      "media_id": "17916951183477824",
+      "permalink": "https://www.instagram.com/p/DgtHYIjjj9s/",
+      "publicado_em": "2026-12-08 19:49"
     }
   ]
 }
