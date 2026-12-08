@@ -102,7 +102,14 @@
         "publicado_em_anterior": "2026-12-08 19:18",
         "foto_anterior": 5151136
       },
-      "revisado_em": "2026-12-08 19:40"
+      "revisado_em": "2026-12-08 19:40",
+      "foto_fixa": {
+        "id": 20639,
+        "autor": "PublicDomainPictures",
+        "pagina": "https://pixabay.com/photos/beer-beverage-bottle-bottling-20639/",
+        "url": "https://pixabay.com/get/gb838b4e30886bac853b8b921b21b423dd2890d431001e253820baba3dbbe0fee4ce6e16410db9ed95f67e233e77939fc_1280.jpg",
+        "busca": "bottling plant"
+      }
     }
   ]
 }
