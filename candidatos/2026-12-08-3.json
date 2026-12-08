@@ -1,28 +1,43 @@
 {
   "data": "2026-12-08",
   "slot": 3,
-  "assinatura": "[[\"soda bottles production line\",\"glass bottles factory\",\"bottle caps close up\"],\"Fora da recuperação judicial desde maio, Dolly tenta renegociar <em>R$ 88 milhões</em>\",\"Recuperação judicial e falência\",null,null]",
+  "assinatura": "[[\"soda bubbles close up\",\"glass bottles row\",\"bottling plant conveyor\"],\"Fora da recuperação judicial desde maio, Dolly tenta renegociar <em>R$ 88 milhões</em>\",\"Recuperação judicial e falência\",null,null]",
   "buscas": [
-    "soda bottles production line",
-    "glass bottles factory",
-    "bottle caps close up"
+    "soda bubbles close up",
+    "glass bottles row",
+    "bottling plant conveyor"
   ],
-  "gerado_em": "2026-12-08 06:51",
+  "gerado_em": "2026-12-08 06:52",
   "candidatas": [
     {
       "n": 1,
-      "id": 1869523,
-      "autor": "Pexels",
-      "pagina": "https://pixabay.com/photos/beach-beer-bottle-close-up-bokeh-1869523/",
-      "url": "https://pixabay.com/get/gd6de3f39ed98bcbc71e10e67e5605b89f1cbf49dea9c1056fb04500bd274bf6ab2d3d6276d156588fd3f03b85d6cef4051a4b3952d00d836c57104d0eb5b8170_1280.jpg",
-      "previa": "https://pixabay.com/get/gceada6280b684b8da1631f55a0dcddede1a82712ff6c9a83410bf697eb95cbba01cdf0ab34aa8bbb8c3a40cf98f7909dcc4303144ae933db98775880a4646af9_640.jpg",
-      "busca": "bottle caps close up",
-      "tags": "beach, beer, bottle, close-up, bokeh, island, landscape, leisure, nature, ocean, outdoors, relaxation, sand, sea, seascape, seashore, shore, travel, tropical, vacation, beer, beer, beer, beer, beer, bottle",
-      "curtidas": 217,
-      "downloads": 136879,
-      "largura": 6480,
-      "altura": 4320,
+      "id": 4890369,
+      "autor": "Orxxen",
+      "pagina": "https://pixabay.com/photos/bottle-caps-bottle-beer-soda-4890369/",
+      "url": "https://pixabay.com/get/g18a4edba6950d4ed2c4283187860ccfb9570f52027d42cc945f33f344609e69f096ed4ad8ffadaa41e9927907ed25039e67c4a4a0896264ff3c701d9cb4e3e09_1280.jpg",
+      "previa": "https://pixabay.com/get/g31f5635497560d7474e515198782181f722a0df7d6e36f18c23b9d6d8bcd8dda6c88b3808757291a2cd7ba43fae4b55f2a8c88d45b653964b56db71b93cc11cd_640.jpg",
+      "busca": "glass bottles row",
+      "tags": "bottle caps, bottle, beer, soda, sheet metal piece, glass bottle, drink, alcohol, refreshment, beverages, aluminium, crown shaped, glass, alcoholic, beer, beer, beer, beer, beer, soda, alcohol",
+      "curtidas": 76,
+      "downloads": 47637,
+      "largura": 3339,
+      "altura": 3339,
       "escolha_editores": true
+    },
+    {
+      "n": 2,
+      "id": 5151136,
+      "autor": "manfredrichter",
+      "pagina": "https://pixabay.com/photos/beer-bottles-bottles-empty-brown-5151136/",
+      "url": "https://pixabay.com/get/g83db51e4d3f1901211dbda6ec4147200331c41af4a22bf48abeda18888a0c9ab1bf3d4155573be3fa4bfad2b28c07390c91be46b666ef5901183f6851c37f21f_1280.jpg",
+      "previa": "https://pixabay.com/get/gc86a706fb6957c28a6017249dd537f9cddf00b85d65189057f0f0160e62357053882bc3082edb67a5b26a4abb63590fe877e3d9a966af1f1217135a391f1185a_640.jpg",
+      "busca": "glass bottles row",
+      "tags": "beer bottles, bottles, empty, brown, beer, drink, alcohol, glass bottle, alcoholic, bottleneck, refreshment, thirst, filling, disposal, environmental protection, recycling, open, box, throw away society, close up, beer crate, beer bottles, beer, beer, beer, beer, beer, bottleneck, recycling, recycling",
+      "curtidas": 44,
+      "downloads": 7792,
+      "largura": 6000,
+      "altura": 4000,
+      "escolha_editores": false
     }
   ]
 }
