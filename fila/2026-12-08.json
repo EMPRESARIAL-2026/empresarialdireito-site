@@ -82,9 +82,9 @@
       "manchete": "Fora da recuperação judicial desde maio, Dolly tenta renegociar <em>R$ 88 milhões</em>",
       "tema": "Recuperação judicial e falência",
       "fotos": [
-        "soda bubbles close up",
-        "glass bottles row",
-        "bottling plant conveyor"
+        "green plastic bottles",
+        "plastic bottles soda",
+        "pet bottles recycling"
       ],
       "estilo": "B",
       "legenda": "Dá para sair de uma recuperação judicial e partir logo para outra renegociação?\n\nO Grupo Dolly, fabricante de refrigerantes, levou à Justiça de São Paulo um plano de recuperação extrajudicial para renegociar cerca de R$ 88 milhões, a maior parte em créditos trabalhistas e o restante devido a micro e pequenas empresas. O pedido vem poucos meses depois do fim da recuperação judicial aberta em 2018, e as dívidas tributárias, alvo de pedidos de falência da União e do Estado de São Paulo, ficaram fora do plano.\n\nE você, acha que a recuperação extrajudicial é um bom caminho depois de uma recuperação judicial tão longa? Conta aqui nos comentários.\n\nFonte: WSCOM.",
@@ -94,23 +94,15 @@
         "recuperacaoextrajudicial",
         "falencia"
       ],
-      "status": "publicado",
-      "foto_fixa": {
-        "id": 5151136,
-        "autor": "manfredrichter",
-        "pagina": "https://pixabay.com/photos/beer-bottles-bottles-empty-brown-5151136/",
-        "url": "https://pixabay.com/get/g83db51e4d3f1901211dbda6ec4147200331c41af4a22bf48abeda18888a0c9ab1bf3d4155573be3fa4bfad2b28c07390c91be46b666ef5901183f6851c37f21f_1280.jpg",
-        "busca": "glass bottles row"
+      "status": "pendente",
+      "republicado": {
+        "motivo": "tema encostado no logo e foto sem ligação com a Dolly (garrafa PET verde); post refeito a pedido do Patrick",
+        "media_id_anterior": "18036786146926810",
+        "permalink_anterior": "https://www.instagram.com/p/DgtD1X0Fz0C/",
+        "publicado_em_anterior": "2026-12-08 19:18",
+        "foto_anterior": 5151136
       },
-      "foto": {
-        "id": 5151136,
-        "autor": "manfredrichter",
-        "pagina": "https://pixabay.com/photos/beer-bottles-bottles-empty-brown-5151136/",
-        "busca": "glass bottles row"
-      },
-      "media_id": "18036786146926810",
-      "permalink": "https://www.instagram.com/p/DgtD1X0Fz0C/",
-      "publicado_em": "2026-12-08 19:18"
+      "revisado_em": "2026-12-08 19:40"
     }
   ]
 }
