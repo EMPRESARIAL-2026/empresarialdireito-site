@@ -4,30 +4,25 @@
   "posts": [
     {
       "slot": 1,
-      "noticia": "src/noticias/2026-12-07-brookfield-vende-linhas-transmissao-6-5-bilhoes.md",
-      "manchete": "Linhas de energia da Brookfield trocam de mãos em negócio de <em>R$ 6,5 bilhões</em>",
-      "tema": "Societário",
+      "noticia": "src/noticias/2026-12-07-juiza-desconsideracao-expansiva-honorarios-grupo-familiar.md",
+      "manchete": "Empresa não pagou honorários, e Justiça manda cobrar de <em>sócios e do grupo</em>",
+      "tema": "Processo e execução",
       "fotos": [
-        "high voltage transmission tower",
-        "electricity pylon detail",
-        "power lines landscape"
+        "steel chain links close up",
+        "documents folders stack",
+        "office building facade detail"
       ],
       "estilo": "A",
-      "legenda": "Quanto vale uma concessão de transmissão de energia no Brasil?\n\nA Quantum, braço de transmissão da Brookfield, vendeu as transmissoras Sertaneja, Chimarrão e Pampa, que somam cerca de 1,9 mil km de linhas na Bahia, no Piauí e no Rio Grande do Sul. A compradora é a Verene, ligada ao Grupo Energía Bogotá e à La Caisse, e a operação avalia os ativos em aproximadamente R$ 6,5 bilhões.\n\nNa prática: as concessões, que vão até 2047 e 2049 e têm receita anual permitida de R$ 678 milhões, passam a novo controlador, e a conclusão do negócio ainda depende de aprovação da Aneel e do Cade.\n\nFonte: Brazil Journal.",
+      "legenda": "A dívida de uma empresa pode alcançar os sócios e outras sociedades do mesmo grupo?\n\nA 49.ª Vara Cível do Rio de Janeiro desconsiderou a personalidade jurídica de uma empresa que deixou de pagar honorários de sucumbência e incluiu na cobrança dois sócios e duas outras sociedades do grupo familiar, que passam a responder de forma solidária. A juíza identificou confusão patrimonial e operacional, já que a devedora, optante do Simples, faturava serviços prestados pelas outras empresas, e aplicou a chamada desconsideração expansiva.\n\nNa prática: em grupos que dividem estrutura, equipe e faturamento entre várias empresas, o patrimônio de todas pode ser chamado a responder pela dívida de uma só.\n\nFonte: Migalhas.",
       "hashtags": [
         "direitoempresarial",
-        "fusoeseaquisicoes",
-        "energia",
-        "infraestrutura"
+        "desconsideracao",
+        "grupoeconomico",
+        "execucao"
       ],
       "status": "pendente",
-      "foto_fixa": {
-        "id": 3442674,
-        "autor": "djedj",
-        "pagina": "https://pixabay.com/photos/electric-power-energy-pylon-detail-3442674/",
-        "url": "https://pixabay.com/get/g8ce5c13d078c3b77c3566d18ba29e2fb0342c52a473a68007257e3469dc406f5e522d4ccef24a64469e2781f2536b5a793d8630fb93c7816f832173b3f4ece34_1280.jpg",
-        "busca": "electricity pylon detail"
-      }
+      "revisado_em": "2026-12-08 08:10",
+      "substituiu": "src/noticias/2026-12-07-brookfield-vende-linhas-transmissao-6-5-bilhoes.md"
     },
     {
       "slot": 2,
