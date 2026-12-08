@@ -79,7 +79,7 @@
     {
       "slot": 3,
       "noticia": "src/noticias/2026-12-07-grupo-dolly-recuperacao-extrajudicial-88-milhoes.md",
-      "manchete": "Fora da recuperação judicial desde maio, Dolly tenta renegociar <em>R$ 88 milhões</em>",
+      "manchete": "Após fim da recuperação judicial, Dolly tenta renegociar <em>R$ 88 milhões</em>",
       "tema": "Recuperação judicial e falência",
       "fotos": [
         "plastic bottles",
@@ -94,31 +94,32 @@
         "recuperacaoextrajudicial",
         "falencia"
       ],
-      "status": "publicado",
+      "status": "pendente",
       "republicado": {
-        "motivo": "tema encostado no logo e foto sem ligação com a Dolly (garrafa PET verde); post refeito a pedido do Patrick",
-        "media_id_anterior": "18036786146926810",
-        "permalink_anterior": "https://www.instagram.com/p/DgtD1X0Fz0C/",
-        "publicado_em_anterior": "2026-12-08 19:18",
-        "foto_anterior": 5151136
+        "motivo": "tema encostado no logo e foto sem ligação com a Dolly (garrafa PET verde); post refeito a pedido do Patrick; 2.ª refação: manchete trocada a pedido do Patrick",
+        "anteriores": [
+          {
+            "media_id_anterior": "18036786146926810",
+            "permalink_anterior": "https://www.instagram.com/p/DgtD1X0Fz0C/",
+            "publicado_em_anterior": "2026-12-08 19:18",
+            "foto_anterior": 5151136
+          },
+          {
+            "media_id_anterior": "18118351568168436",
+            "permalink_anterior": "https://www.instagram.com/p/DgtHCMODNfp/",
+            "publicado_em_anterior": "2026-12-08 19:46",
+            "foto_anterior": 20639
+          }
+        ]
       },
-      "revisado_em": "2026-12-08 19:40",
+      "revisado_em": "2026-12-08 20:05",
       "foto_fixa": {
         "id": 20639,
         "autor": "PublicDomainPictures",
         "pagina": "https://pixabay.com/photos/beer-beverage-bottle-bottling-20639/",
         "url": "https://pixabay.com/get/gb838b4e30886bac853b8b921b21b423dd2890d431001e253820baba3dbbe0fee4ce6e16410db9ed95f67e233e77939fc_1280.jpg",
         "busca": "bottling plant"
-      },
-      "foto": {
-        "id": 20639,
-        "autor": "PublicDomainPictures",
-        "pagina": "https://pixabay.com/photos/beer-beverage-bottle-bottling-20639/",
-        "busca": "bottling plant"
-      },
-      "media_id": "18118351568168436",
-      "permalink": "https://www.instagram.com/p/DgtHCMODNfp/",
-      "publicado_em": "2026-12-08 19:46"
+      }
     }
   ]
 }
