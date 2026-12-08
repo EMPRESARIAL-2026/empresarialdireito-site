@@ -20,7 +20,7 @@
         "grupoeconomico",
         "execucao"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "revisado_em": "2026-12-08 08:10",
       "substituiu": "src/noticias/2026-12-07-brookfield-vende-linhas-transmissao-6-5-bilhoes.md",
       "foto_fixa": {
@@ -28,6 +28,12 @@
         "autor": "papazachariasa",
         "pagina": "https://pixabay.com/photos/connection-chain-iron-steel-tie-4815645/",
         "url": "https://pixabay.com/get/g27cef6e27c28c2733e6e0d06f3edc0502e836b8f8fa9d624c179cd9d9ada6101d1e80a9fef7d5e6fb120fd42786e7286667d31f98654cb44af1e8891b677852d_1280.jpg",
+        "busca": "steel chain links close up"
+      },
+      "foto": {
+        "id": 4815645,
+        "autor": "papazachariasa",
+        "pagina": "https://pixabay.com/photos/connection-chain-iron-steel-tie-4815645/",
         "busca": "steel chain links close up"
       }
     },
