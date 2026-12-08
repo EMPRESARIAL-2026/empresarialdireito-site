@@ -94,7 +94,7 @@
         "recuperacaoextrajudicial",
         "falencia"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 5151136,
         "autor": "manfredrichter",
@@ -107,7 +107,10 @@
         "autor": "manfredrichter",
         "pagina": "https://pixabay.com/photos/beer-bottles-bottles-empty-brown-5151136/",
         "busca": "glass bottles row"
-      }
+      },
+      "media_id": "18036786146926810",
+      "permalink": "https://www.instagram.com/p/DgtD1X0Fz0C/",
+      "publicado_em": "2026-12-08 19:18"
     }
   ]
 }
