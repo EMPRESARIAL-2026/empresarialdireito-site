@@ -92,7 +92,7 @@
         "reformatributaria",
         "cbs"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "revisado_em": "2026-12-09 16:49",
       "substituiu": "src/noticias/2026-12-08-nunes-marques-cassa-reintegracao-rio-saneamento.md",
       "foto_fixa": {
@@ -100,6 +100,12 @@
         "autor": "Lommiz",
         "pagina": "https://pixabay.com/photos/the-sun-rising-brasilia-capital-4471884/",
         "url": "https://pixabay.com/get/g9508182282b21d22984a20e0b8573f5414145137ee24b61478990e52a9d186031da501fcac4e85e1aa389ff938f334f9cd98677d04b493c8a3dc8f9b0f005f59_1280.jpg",
+        "busca": "national congress brasilia"
+      },
+      "foto": {
+        "id": 4471884,
+        "autor": "Lommiz",
+        "pagina": "https://pixabay.com/photos/the-sun-rising-brasilia-capital-4471884/",
         "busca": "national congress brasilia"
       }
     }
