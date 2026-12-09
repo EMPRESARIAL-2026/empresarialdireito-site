@@ -1,7 +1,7 @@
 # Curadoria diária do Instagram (@empresarial.direito)
 
 Instruções para as tarefas agendadas do Claude que montam e revisam a fila: 3 posts de notícia por dia útil e o resumo da semana no sábado.
-A publicação em si é feita pelo GitHub Actions (`.github/workflows/instagram.yml`): ~8h, ~12h30 e ~18h30 de segunda a sexta; ~9h30 no sábado.
+A publicação em si é feita pelo GitHub Actions (`.github/workflows/instagram.yml`): ~8h, ~12h30 e ~18h30 de segunda a sexta; ~9h30 no sábado. O disparo real é às 7h53, 12h23, 18h23 e 9h23 (sábado), e pode atrasar alguns minutos.
 
 ## Regra
 
@@ -18,9 +18,12 @@ A publicação em si é feita pelo GitHub Actions (`.github/workflows/instagram.
 ## Revisões do dia (11h33 e 17h33)
 
 - A revisão das 11h33 só mexe no horário 2; a das 17h33, só no horário 3.
+- Prazo: conte a partir do disparo real (12h23 e 18h23). Se faltarem menos de 30 minutos, não mexa. Uma troca completa (leitura, notícia nova no site com conferência, build, fila e prancha de fotos) leva uns 40 minutos.
 - Só troque se o post ainda estiver com `"status": "pendente"`. Se estiver `gerado`, `publicado` ou `erro`, não mexa.
 - Só troque se houver notícia **do próprio dia** claramente mais forte que a prevista (mais critérios cumpridos, maior alcance, fato que todo mundo vai comentar). Na dúvida, mantenha o post previsto: trocar é exceção.
-- A notícia nova precisa estar no site. Se ainda não estiver, publique-a primeiro em `src/noticias/` (mesmo formato, build sem erro, commit no `main`) e só depois use no post.
+- **Post previsto com fonte fraca:** se a notícia prevista estiver fora da "Regra de fonte" (link de agregador ou site regional, sem confirmação em fonte confiável), ela não cumpre os critérios, e qualquer notícia do próprio dia que passe neles é mais forte. Troque.
+- Mantenha o perfil do horário (ver "Ordem do dia"): no horário 2, efeito prático; no horário 3, debate, de preferência com a legenda B.
+- A notícia nova precisa estar no site. Se ainda não estiver, publique-a primeiro conforme "Notícia nova no site" (com a conferência independente) e só depois use no post. Se ela não passar na conferência, não troque.
 - Respeite as mesmas regras de critérios, equilíbrio de temas, manchete, legenda e fotos. Ao trocar, acrescente `"revisado_em": "AAAA-MM-DD HH:mm"` e `"substituiu": "<arquivo da notícia anterior>"` no post, e mantenha `"status": "pendente"`.
 
 ## Critérios (a notícia precisa cumprir pelo menos dois)
@@ -31,19 +34,33 @@ A publicação em si é feita pelo GitHub Actions (`.github/workflows/instagram.
 4. Novidade ou virada: primeira decisão, mudança de entendimento, tema repetitivo afetado, prazo que vence.
 5. Tensão ou debate: tema dividido, disputa entre partes conhecidas, algo que gera comentário.
 
-**Fora:** andamento processual sem efeito (vista, adiamento), salvo se o valor ou o tema forem muito grandes; notícia técnica demais para quem não é da área; duas do mesmo tema no mesmo dia; notícia fora da janela de tempo acima; notícia que já foi ao Instagram (confira as filas anteriores em `fila/`).
+**Fora:** andamento processual sem efeito (vista, adiamento), salvo se o valor ou o tema forem muito grandes; notícia técnica demais para quem não é da área; duas do mesmo tema no mesmo dia; notícia fora da janela de tempo acima; notícia que já foi ao Instagram (confira as filas anteriores em `fila/`); notícia do site fora da "Regra de fonte" abaixo (confira o campo `link` de cada candidata, inclusive das que já estão no site).
 
-Se a janela não tiver 3 notícias nesse nível, busque uma notícia forte do dia anterior em fonte confiável, publique-a primeiro no site (mesmo formato de `src/noticias/`, commit no `main`) e use-a no post.
+Se a janela não tiver 3 notícias nesse nível, busque uma notícia forte do dia anterior em fonte confiável, publique-a primeiro no site conforme "Notícia nova no site" e use-a no post. Se ainda assim não houver 3 boas, grave só as que houver: qualidade acima de volume.
 
-**Fontes confiáveis** (as mesmas da página Notícias do site): Valor Econômico e Pipeline, JOTA, Migalhas, ConJur, notícias do STJ, STF, TJSP, CARF, CVM e INPI, Agência Senado e Agência Câmara, Planalto, Brazil Journal, InfoMoney, Exame, Forbes Brasil, Bloomberg Línea, Estadão, Folha, O Globo, Agência Brasil, Reuters. Quando a notícia vier de agregador, use a fonte original.
+## Fontes (regras do Patrick, 09/12/2026)
+
+**Fontes confiáveis** (as mesmas da tarefa de notícias do site): Valor Econômico e Pipeline, JOTA, Migalhas, ConJur, notícias do STJ, STF, TST, TJSP, CARF, CVM, CADE, Banco Central, ANPD e INPI, Agência Senado e Agência Câmara, Planalto, Brazil Journal, NeoFeed, InfoMoney, Exame, Forbes Brasil, Bloomberg Línea, CNN Brasil, Times Brasil, Money Times, InvestNews, Estadão, Folha, O Globo, Agência Brasil, Reuters.
+
+**Regra de fonte:** o link da notícia (e o "Fonte:" da legenda) deve ser a fonte primária (tribunal, órgão, Congresso, comunicado ou fato relevante da própria empresa) ou um veículo da lista acima. Agregadores, republicadores e sites regionais (por exemplo Atlas Público, Sitecontabil, WSCOM, SpaceMoney, Gazeta Mercantil, Diário do Grande ABC, A Crítica de Campo Grande) não entram quando o mesmo fato estiver numa fonte melhor. Se o fato só aparecer numa fonte fraca, a notícia só vale se outra fonte confiável, lida na mesma execução, confirmar o fato principal; caso contrário, fica fora. Ex.: em 09/12/2026, a decisão do STF sobre a Rio+ Saneamento só aparecia no Atlas Público (o DJe do STF não abre daqui), e o post das 18h30 foi trocado.
+
+## Notícia nova no site (montagem ou revisão)
+
+Quando uma tarefa do Instagram precisar incluir notícia em `src/noticias/`, valem as mesmas regras da tarefa de notícias do site (Patrick, 09/12/2026):
+
+- Mesmo formato dos outros arquivos (titulo, data, tema, veiculo, link, imagem e credito_imagem vazios, resumo), com o tema da lista de 17 temas abaixo.
+- Título e resumo com palavras próprias. Cada frase sustentada pela matéria do link, sem interpretação, lição, recomendação ou previsão que a fonte não faça; atribua cada declaração a quem de fato a fez e não exagere o estágio do fato.
+- **Conferência independente (obrigatória):** antes do commit, um verificador que não viu a redação (Agent tool, subagent_type "general-purpose") busca e lê a matéria e confere link, data, hora, nomes, números e resultado, respondendo OK, CORRIGIR ou RETIRAR. Aplique as correções; se vier RETIRAR, ou se o fato principal não puder ser confirmado, a notícia não entra e não vai ao post.
+- `npm ci` e `npm run build` sem erro; commit só com esse arquivo no `main` ("Notícias: inclusão para o Instagram de DD/MM/AAAA" + linhas de atribuição) e push.
 
 ## Leitura das matérias (regra de 08/12/2026)
 
 Antes de escrever um post (ou um item do resumo de sábado), leia a matéria original. Nas execuções agendadas, a leitura (WebFetch) só é liberada para endereços que apareceram num resultado de busca: o link copiado do arquivo da notícia em `src/noticias/` pede uma aprovação que ninguém está lá para dar, e a leitura falha.
 
-1. Para cada notícia, faça primeiro uma WebSearch ("standard") com o título e o veículo.
+1. Para cada notícia, faça primeiro uma WebSearch ("standard") com o título e o veículo (se ajudar, com allowed_domains no domínio do veículo).
 2. Leia a matéria pelo link como ele aparecer nos resultados da busca.
-3. Se ela não aparecer na busca ou não abrir, confira os fatos em outra fonte confiável dos resultados e diga ao Patrick, na mensagem final, quais notícias não foram lidas na fonte original. Nas revisões do dia, se não der para conferir a notícia nova, não troque o post.
+3. Valor Econômico, Pipeline, STF (portal, notícias e DJe) e TST não abrem daqui: para esses, leia a mesma notícia em outra fonte confiável dos resultados.
+4. Se ela não aparecer na busca ou não abrir, confira os fatos em outra fonte confiável dos resultados e diga ao Patrick, na mensagem final, quais notícias não foram lidas na fonte original. Na montagem, se nenhuma fonte abrir, escreva o post só com o que está no arquivo do site, sem acrescentar números, nomes ou detalhes. Nas revisões do dia, se não der para conferir a notícia nova, não troque o post.
 
 ## Equilíbrio de temas
 
