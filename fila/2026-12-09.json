@@ -56,7 +56,7 @@
         "creditorural",
         "dividasrurais"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 5271624,
         "autor": "manfredrichter",
@@ -69,7 +69,10 @@
         "autor": "manfredrichter",
         "pagina": "https://pixabay.com/photos/wheat-field-wheat-spike-wheat-ears-5271624/",
         "busca": "wheat ears close up"
-      }
+      },
+      "media_id": "18036690398856828",
+      "permalink": "https://www.instagram.com/p/DgvEKe3l-4N/",
+      "publicado_em": "2026-12-09 14:00"
     },
     {
       "slot": 3,
