@@ -94,7 +94,14 @@
       ],
       "status": "pendente",
       "revisado_em": "2026-12-09 16:49",
-      "substituiu": "src/noticias/2026-12-08-nunes-marques-cassa-reintegracao-rio-saneamento.md"
+      "substituiu": "src/noticias/2026-12-08-nunes-marques-cassa-reintegracao-rio-saneamento.md",
+      "foto_fixa": {
+        "id": 5991196,
+        "autor": "renatolaky",
+        "pagina": "https://pixabay.com/photos/national-congress-brasilia-building-5991196/",
+        "url": "https://pixabay.com/get/gd1127e9fdeba2d870f1b0bd18e1fcd3316241c57cb23629dd293a95cd8804055e4eae24c9e548f6ca2cb98082ce13865b767fe75e8d393ab7edd5a5d3e2bc2dd_1280.jpg",
+        "busca": "brasilia congress"
+      }
     }
   ]
 }
