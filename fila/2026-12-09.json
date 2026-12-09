@@ -56,12 +56,18 @@
         "creditorural",
         "dividasrurais"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 5271624,
         "autor": "manfredrichter",
         "pagina": "https://pixabay.com/photos/wheat-field-wheat-spike-wheat-ears-5271624/",
         "url": "https://pixabay.com/get/g05e87298f9ad5a02051e97a589c5c98a1c84ca8e1772c844d39a3a7f7932b3a4212ce7beb37ca9c702af3fc56b3a72d12f4ade6a3e7db343256e82881070ea2e_1280.jpg",
+        "busca": "wheat ears close up"
+      },
+      "foto": {
+        "id": 5271624,
+        "autor": "manfredrichter",
+        "pagina": "https://pixabay.com/photos/wheat-field-wheat-spike-wheat-ears-5271624/",
         "busca": "wheat ears close up"
       }
     },
