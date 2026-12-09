@@ -6,5 +6,5 @@ veiculo: "ConJur"
 link: "https://conjur.com.br/2026-dez-05/stj-afasta-crime-tributario-em-amortizacao-de-agio-interno-glosada-pelo-fisco/"
 imagem: ""
 credito_imagem: ""
-resumo: "Por maioria, a 5ª Turma do STJ concedeu o HC 1.045.629 e absolveu o sócio-administrador condenado pelo TRF4 por ter amortizado, em 2007 e 2008, ágio gerado em incorporação entre empresas do mesmo grupo, depois glosado pela Receita. Prevaleceu o voto do ministro Reynaldo Soares da Fonseca: a condenação penal exige prova do dolo de enganar o Fisco, que não pode ser presumido a partir da autuação administrativa. O precedente interessa a empresas e administradores que discutem planejamentos tributários anteriores à Lei 12.973/2014, que passou a vedar o ágio entre partes relacionadas."
+resumo: "Por 4 votos a 1, a 5ª Turma do STJ concedeu o HC 1.045.629 e absolveu o sócio-administrador condenado em primeira instância, com sentença mantida pelo TRF4, pela amortização de ágio gerado em incorporação entre empresas coligadas, realizada entre 2007 e 2008 e depois glosada pela Receita. Prevaleceu o voto divergente do ministro Reynaldo Soares da Fonseca: a condenação penal exige prova do dolo de enganar o Fisco, que não pode ser presumido a partir da autuação administrativa. Na época dos fatos, nenhuma lei vedava o ágio interno, proibição que só veio com a Lei 12.973/2014."
 ---

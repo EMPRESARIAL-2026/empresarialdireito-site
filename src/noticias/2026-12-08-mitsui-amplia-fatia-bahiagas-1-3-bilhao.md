@@ -6,5 +6,5 @@ veiculo: "CNN Brasil"
 link: "https://www.cnnbrasil.com.br/infra/governo-da-bahia-vende-fatia-da-bahiagas-para-a-mitsui-por-r-13-bilhao/"
 imagem: ""
 credito_imagem: ""
-resumo: "O governo da Bahia vendeu à Mitsui 41,5% da distribuidora de gás Bahiagás por cerca de R$ 1,33 bilhão, em contrato publicado no Diário Oficial nesta terça (8). A operação dispensou leilão porque a japonesa exerceu o direito de preferência previsto no acordo de acionistas e já tinha o aval sem restrições do Cade. A Mitsui passa a deter 83% do capital, enquanto o estado conserva 51% das ações ordinárias e o controle da companhia."
+resumo: "O governo da Bahia vendeu à Mitsui 41,5% da distribuidora de gás Bahiagás por cerca de R$ 1,33 bilhão, em contrato publicado no Diário Oficial nesta terça (8). Não houve leilão porque a japonesa usou o direito de preferência previsto no acordo de acionistas; a Superintendência-Geral do Cade já havia aprovado a operação sem restrições. A Mitsui passa a deter 83% do capital, enquanto o estado conserva 51% das ações ordinárias e o controle da companhia."
 ---

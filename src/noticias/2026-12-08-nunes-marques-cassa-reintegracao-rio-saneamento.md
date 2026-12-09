@@ -1,5 +1,5 @@
 ---
-titulo: "Nunes Marques derruba ordem de reintegrar 460 demitidos pela Rio+ Saneamento"
+titulo: "Nunes Marques derruba ordem de reintegrar cerca de 460 demitidos pela Rio+ Saneamento"
 data: "2026-12-08 19:08"
 tema: "Tribunais"
 veiculo: "Atlas Público"
