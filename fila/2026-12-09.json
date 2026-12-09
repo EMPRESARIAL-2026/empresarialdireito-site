@@ -80,9 +80,9 @@
       "manchete": "Comissão do Senado aprova CBS de <em>10,5%</em> para 2027, abaixo dos 11,3% do TCU",
       "tema": "Tributário",
       "fotos": [
-        "brasilia congress",
-        "shopping receipt",
-        "calculator receipt"
+        "national congress brasilia",
+        "congresso nacional",
+        "brasilia congress dome"
       ],
       "estilo": "B",
       "legenda": "Qual deve ser a alíquota do novo tributo federal sobre o consumo?\n\nA Comissão de Assuntos Econômicos do Senado aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a CBS em 2027, abaixo dos 11,3% calculados pelo TCU e em percentual acertado com a Fazenda e a Receita Federal. A CBS substitui PIS, Cofins e IPI e começa a ser cobrada em janeiro; o texto ainda vai ao Plenário e, se a resolução não for aprovada até 22 de dezembro, vale o percentual do TCU.\n\nE você, acha que 10,5% é a alíquota certa para a CBS? Conta aqui nos comentários.\n\nFonte: Agência Senado.",
@@ -94,14 +94,7 @@
       ],
       "status": "pendente",
       "revisado_em": "2026-12-09 16:49",
-      "substituiu": "src/noticias/2026-12-08-nunes-marques-cassa-reintegracao-rio-saneamento.md",
-      "foto_fixa": {
-        "id": 5991196,
-        "autor": "renatolaky",
-        "pagina": "https://pixabay.com/photos/national-congress-brasilia-building-5991196/",
-        "url": "https://pixabay.com/get/gd1127e9fdeba2d870f1b0bd18e1fcd3316241c57cb23629dd293a95cd8804055e4eae24c9e548f6ca2cb98082ce13865b767fe75e8d393ab7edd5a5d3e2bc2dd_1280.jpg",
-        "busca": "brasilia congress"
-      }
+      "substituiu": "src/noticias/2026-12-08-nunes-marques-cassa-reintegracao-rio-saneamento.md"
     }
   ]
 }
