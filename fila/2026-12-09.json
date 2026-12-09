@@ -76,30 +76,25 @@
     },
     {
       "slot": 3,
-      "noticia": "src/noticias/2026-12-08-nunes-marques-cassa-reintegracao-rio-saneamento.md",
-      "manchete": "Ministro do STF derruba volta de cerca de <em>460 demitidos</em> da Rio+ Saneamento",
-      "tema": "Tribunais",
+      "noticia": "src/noticias/2026-12-09-cae-senado-aprova-cbs-10-5-por-cento-2027.md",
+      "manchete": "Comissão do Senado aprova CBS de <em>10,5%</em> para 2027, abaixo dos 11,3% do TCU",
+      "tema": "Tributário",
       "fotos": [
-        "water treatment plant",
-        "wastewater treatment",
-        "water tap drop"
+        "brasilia congress",
+        "shopping receipt",
+        "calculator receipt"
       ],
       "estilo": "B",
-      "legenda": "Demissão em massa precisa do aval do sindicato?\n\nO ministro Nunes Marques, do STF, cassou a sentença trabalhista que havia anulado a dispensa de cerca de 460 empregados da Rio+ Saneamento e mandado reintegrá-los (Reclamação n.º 103.612). Para ele, o Tema 638 exige a participação prévia do sindicato, mas não a sua autorização nem um acordo coletivo, e o caso volta à Justiça do Trabalho para nova decisão.\n\nE você, acha que ouvir o sindicato basta ou a demissão coletiva deveria depender de negociação fechada? Conta aqui nos comentários.\n\nFonte: Atlas Público.",
+      "legenda": "Qual deve ser a alíquota do novo tributo federal sobre o consumo?\n\nA Comissão de Assuntos Econômicos do Senado aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a CBS em 2027, abaixo dos 11,3% calculados pelo TCU e em percentual acertado com a Fazenda e a Receita Federal. A CBS substitui PIS, Cofins e IPI e começa a ser cobrada em janeiro; o texto ainda vai ao Plenário e, se a resolução não for aprovada até 22 de dezembro, vale o percentual do TCU.\n\nE você, acha que 10,5% é a alíquota certa para a CBS? Conta aqui nos comentários.\n\nFonte: Agência Senado.",
       "hashtags": [
         "direitoempresarial",
-        "stf",
-        "direitotrabalhista",
-        "demissaocoletiva"
+        "tributario",
+        "reformatributaria",
+        "cbs"
       ],
       "status": "pendente",
-      "foto_fixa": {
-        "id": 2057924,
-        "autor": "Arcaion",
-        "pagina": "https://pixabay.com/photos/water-tap-waterworks-cup-drink-2057924/",
-        "url": "https://pixabay.com/get/g352946a3c1282e3ba078f2c346d9be6fd19a70578ae6470eb8ff8e9aba55ea12944da0ae9dc9221464990dbbb4cdcd0c6ad3e62385d57267bad634c0ded87507_1280.jpg",
-        "busca": "water tap drop"
-      }
+      "revisado_em": "2026-12-09 16:49",
+      "substituiu": "src/noticias/2026-12-08-nunes-marques-cassa-reintegracao-rio-saneamento.md"
     }
   ]
 }
