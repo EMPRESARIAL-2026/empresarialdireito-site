@@ -1,7 +1,7 @@
 ---
 titulo: "TRT-2 multa empresa por esconder comando para inteligência artificial em petição"
 data: "2026-12-08 21:18"
-tema: "Processo e execução"
+tema: "Processo"
 veiculo: "ConJur"
 link: "https://conjur.com.br/2026-dez-08/prompt-injection-gera-multa-por-ato-atentatorio-a-dignidade-da-justica/"
 imagem: ""

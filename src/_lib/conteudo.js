@@ -50,7 +50,7 @@ const linkify = (t) => md.renderInline(String(t || ""));
 const TIPOS = { "Artigo": "artigos", "Na imprensa": "artigos", "Comentário": "artigos", "Opinião": "opiniao" };
 
 // Temas fixos de Conteúdos (filtro por tema). A ordem é a dos botões.
-export const TEMAS = ["Societário", "Contratos e arbitragem", "Propriedade intelectual", "Recuperação judicial e falência", "Tributário", "Startups e investimentos", "Trabalhista", "Execução e processo", "Gestão jurídica"];
+export const TEMAS = ["Societário", "Contratos e arbitragem", "Propriedade intelectual", "Recuperação judicial e falência", "Tributário", "Startups e investimentos", "Trabalhista", "Processo", "Gestão jurídica"];
 const slugTema = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 // Temas escolhidos na lista + o "Novo tema" digitado à mão no /admin (separe vários com ponto e vírgula).
 const capitaliza = (t) => t.charAt(0).toUpperCase() + t.slice(1);

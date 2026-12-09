@@ -21,7 +21,7 @@ Notícias, artigos, cursos e professores são editados pela área **https://empr
 
 ## Notícias
 
-- Tema (lista ampliada em 05/12/2026): Societário, Recuperação judicial e falência, Propriedade intelectual, Tributário, Contratos e arbitragem, Mercado de capitais, Concorrência, Bancário e crédito, Tecnologia e dados, Startups e investimentos, Trabalhista, Compliance e anticorrupção, Regulatório, Agronegócio, Processo e execução, Tribunais ou Mundo corporativo. "Tribunais" é para notícia centrada na decisão ou na pauta de um tribunal específico ("STJ vai decidir…", "STF pacifica…"); "Mundo corporativo" é a reserva para grandes negócios e crises de empresas que não caibam nos outros.
+- Tema (lista ampliada em 05/12/2026): Societário, Recuperação judicial e falência, Propriedade intelectual, Tributário, Contratos e arbitragem, Mercado de capitais, Concorrência, Bancário e crédito, Tecnologia e dados, Startups e investimentos, Trabalhista, Compliance e anticorrupção, Regulatório, Agronegócio, Processo, Tribunais ou Mundo corporativo. "Tribunais" é para notícia centrada na decisão ou na pauta de um tribunal específico ("STJ vai decidir…", "STF pacifica…"); "Mundo corporativo" é a reserva para grandes negócios e crises de empresas que não caibam nos outros.
 - Resumo sempre com palavras próprias, com o link e o nome do veículo.
 - Imagem: endereço da imagem de compartilhamento da matéria; em branco (ou se o veículo bloquear), entra a imagem padrão do tema.
 - As notícias são incluídas automaticamente três vezes por dia por tarefas agendadas do Claude; também podem ser incluídas, corrigidas ou apagadas pelo /admin.

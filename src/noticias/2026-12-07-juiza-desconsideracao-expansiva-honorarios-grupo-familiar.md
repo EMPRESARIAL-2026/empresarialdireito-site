@@ -1,7 +1,7 @@
 ---
 titulo: "Justiça do Rio estende a sócios e empresas do mesmo grupo dívida de honorários"
 data: "2026-12-07 17:30"
-tema: "Processo e execução"
+tema: "Processo"
 veiculo: "Migalhas"
 link: "https://www.migalhas.com.br/quentes/470020/juiza-aplica-desconsideracao-expansiva-para-garantir-pagamento-de-honorarios"
 imagem: ""
