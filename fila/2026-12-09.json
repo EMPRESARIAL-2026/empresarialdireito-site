@@ -20,7 +20,14 @@
         "acordodeacionistas",
         "fusoeseaquisicoes"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 7075036,
+        "autor": "11082974",
+        "pagina": "https://pixabay.com/photos/gas-stove-flame-burner-stove-7075036/",
+        "url": "https://pixabay.com/get/g6badf99649eea61ef26e657dfa55d41d90c7df40c55eab0f57228e178f8ee70a5a0d08eba8b31477528fede3c19f5328d1ff6dd9d9fca530d5a8e005e841d564_1280.jpg",
+        "busca": "gas flame blue"
+      }
     },
     {
       "slot": 2,
@@ -40,7 +47,14 @@
         "creditorural",
         "dividasrurais"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 5271624,
+        "autor": "manfredrichter",
+        "pagina": "https://pixabay.com/photos/wheat-field-wheat-spike-wheat-ears-5271624/",
+        "url": "https://pixabay.com/get/g05e87298f9ad5a02051e97a589c5c98a1c84ca8e1772c844d39a3a7f7932b3a4212ce7beb37ca9c702af3fc56b3a72d12f4ade6a3e7db343256e82881070ea2e_1280.jpg",
+        "busca": "wheat ears close up"
+      }
     },
     {
       "slot": 3,
@@ -60,7 +74,14 @@
         "direitotrabalhista",
         "demissaocoletiva"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 2057924,
+        "autor": "Arcaion",
+        "pagina": "https://pixabay.com/photos/water-tap-waterworks-cup-drink-2057924/",
+        "url": "https://pixabay.com/get/g352946a3c1282e3ba078f2c346d9be6fd19a70578ae6470eb8ff8e9aba55ea12944da0ae9dc9221464990dbbb4cdcd0c6ad3e62385d57267bad634c0ded87507_1280.jpg",
+        "busca": "water tap drop"
+      }
     }
   ]
 }
