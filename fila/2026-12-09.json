@@ -1,0 +1,66 @@
+{
+  "data": "2026-12-09",
+  "criado_em": "2026-12-09 06:55",
+  "posts": [
+    {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-08-mitsui-amplia-fatia-bahiagas-1-3-bilhao.md",
+      "manchete": "Mitsui leva mais 41,5% da Bahiagás por <em>R$ 1,33 bilhão</em>; Bahia mantém o controle",
+      "tema": "Societário",
+      "fotos": [
+        "gas flame blue",
+        "gas pipeline",
+        "industrial valve pipes"
+      ],
+      "estilo": "A",
+      "legenda": "Um sócio pode dobrar sua fatia numa companhia estadual sem passar por leilão?\n\nO governo da Bahia vendeu à japonesa Mitsui 41,5% das ações da distribuidora de gás Bahiagás por R$ 1,33 bilhão, em contrato publicado no Diário Oficial do Estado na terça-feira (8). A Mitsui, que já era sócia, exerceu o direito de preferência previsto no acordo de acionistas e passa a deter 83% do capital, com aprovação sem restrições do Cade.\n\nNa prática: o estado conserva 51% das ações com direito a voto e, com elas, o controle da empresa. O caso mostra como o acordo de acionistas e a divisão entre ações ordinárias e preferenciais definem quem manda, mesmo quando outro sócio fica com a maior parte do capital.\n\nFonte: CNN Brasil.",
+      "hashtags": [
+        "direitoempresarial",
+        "societario",
+        "acordodeacionistas",
+        "fusoeseaquisicoes"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-08-lei-15577-renegociacao-dividas-rurais-vetos.md",
+      "manchete": "Lei abre renegociação de dívidas de produtores que perderam <em>duas ou mais safras</em>",
+      "tema": "Agronegócio",
+      "fotos": [
+        "soybean field",
+        "wheat ears close up",
+        "farm field aerial"
+      ],
+      "estilo": "A",
+      "legenda": "Quem perdeu duas ou mais safras entre 2019 e 2025 vai poder renegociar a dívida rural.\n\nA Lei n.º 15.577, publicada na terça-feira (8), abre a renegociação para produtores e cooperativas com perdas causadas por clima extremo ou queda de preços, com limites de R$ 400 mil a R$ 4 milhões conforme a linha, juros de 6% a 12% ao ano e até oito anos para pagar. Para quem perdeu três ou mais safras por eventos climáticos, as condições excepcionais chegam a R$ 8 milhões e dez anos, sempre com dois anos de carência.\n\nNa prática: a contratação ainda depende de regulamentação do Conselho Monetário Nacional, e o produtor terá 120 dias a partir dela para aderir às linhas principais. Ficou de fora, por veto, a renegociação de CCBs usadas para quitar crédito rural, e o Congresso ainda pode rever os vetos.\n\nFonte: Agência Senado.",
+      "hashtags": [
+        "direitoempresarial",
+        "agronegocio",
+        "creditorural",
+        "dividasrurais"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-08-nunes-marques-cassa-reintegracao-rio-saneamento.md",
+      "manchete": "Ministro do STF derruba volta de cerca de <em>460 demitidos</em> da Rio+ Saneamento",
+      "tema": "Tribunais",
+      "fotos": [
+        "water treatment plant",
+        "wastewater treatment",
+        "water tap drop"
+      ],
+      "estilo": "B",
+      "legenda": "Demissão em massa precisa do aval do sindicato?\n\nO ministro Nunes Marques, do STF, cassou a sentença trabalhista que havia anulado a dispensa de cerca de 460 empregados da Rio+ Saneamento e mandado reintegrá-los (Reclamação n.º 103.612). Para ele, o Tema 638 exige a participação prévia do sindicato, mas não a sua autorização nem um acordo coletivo, e o caso volta à Justiça do Trabalho para nova decisão.\n\nE você, acha que ouvir o sindicato basta ou a demissão coletiva deveria depender de negociação fechada? Conta aqui nos comentários.\n\nFonte: Atlas Público.",
+      "hashtags": [
+        "direitoempresarial",
+        "stf",
+        "direitotrabalhista",
+        "demissaocoletiva"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
