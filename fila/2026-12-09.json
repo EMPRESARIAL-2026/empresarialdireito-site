@@ -20,12 +20,18 @@
         "acordodeacionistas",
         "fusoeseaquisicoes"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 7075036,
         "autor": "11082974",
         "pagina": "https://pixabay.com/photos/gas-stove-flame-burner-stove-7075036/",
         "url": "https://pixabay.com/get/g6badf99649eea61ef26e657dfa55d41d90c7df40c55eab0f57228e178f8ee70a5a0d08eba8b31477528fede3c19f5328d1ff6dd9d9fca530d5a8e005e841d564_1280.jpg",
+        "busca": "gas flame blue"
+      },
+      "foto": {
+        "id": 7075036,
+        "autor": "11082974",
+        "pagina": "https://pixabay.com/photos/gas-stove-flame-burner-stove-7075036/",
         "busca": "gas flame blue"
       }
     },
