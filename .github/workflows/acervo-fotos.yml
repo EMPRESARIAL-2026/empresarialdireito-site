@@ -1,0 +1,41 @@
+# Fotos do Pixabay para os posts repaginados do acervo (só leitura; não publica nada).
+name: Acervo - fotos
+
+on:
+  push:
+    branches: [inventario-instagram]
+    paths: ['acervo/pedido.json', 'acervo/fotos.mjs', '.github/workflows/acervo-fotos.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: inventario-instagram
+  cancel-in-progress: false
+
+jobs:
+  fotos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: ImageMagick
+        run: which montage || (sudo apt-get update && sudo apt-get install -y imagemagick)
+      - name: Buscar fotos
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: node acervo/fotos.mjs
+      - name: Gravar no branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add acervo
+          git commit -m "Acervo: fotos ($(date -u +%Y-%m-%dT%H:%MZ))" || echo "Nada a gravar"
+          git pull --rebase -q || true
+          git push
