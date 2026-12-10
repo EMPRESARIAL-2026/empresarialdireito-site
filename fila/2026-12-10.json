@@ -92,7 +92,7 @@
         "processocivil",
         "astreintes"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 606590,
         "autor": "Republica",
@@ -105,7 +105,10 @@
         "autor": "Republica",
         "pagina": "https://pixabay.com/photos/stones-crushed-rock-construction-606590/",
         "busca": "quarry crushed stone"
-      }
+      },
+      "media_id": "18101839343121347",
+      "permalink": "https://www.instagram.com/p/DgyP05flSX9/",
+      "publicado_em": "2026-12-10 19:39"
     }
   ]
 }
