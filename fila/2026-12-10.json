@@ -56,12 +56,18 @@
         "stj",
         "tributario"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 4148841,
         "autor": "tianya1223",
         "pagina": "https://pixabay.com/photos/movie-seat-cinema-theater-hall-4148841/",
         "url": "https://pixabay.com/get/g2acfd01d65c8cc8db2d43e2ede1caabab07aa31b3e396ee646d42d9b47a21b800b7d88d69e6671adc2c7073758b1e2f4be6ed9625eb4694348a65ad5eb387f18_1280.jpg",
+        "busca": "empty event hall chairs"
+      },
+      "foto": {
+        "id": 4148841,
+        "autor": "tianya1223",
+        "pagina": "https://pixabay.com/photos/movie-seat-cinema-theater-hall-4148841/",
         "busca": "empty event hall chairs"
       }
     },
