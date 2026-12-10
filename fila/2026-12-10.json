@@ -1,0 +1,66 @@
+{
+  "data": "2026-12-10",
+  "criado_em": "2026-12-10 06:45",
+  "posts": [
+    {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-09-cosan-vende-10-rumo-cofco-3-4-bilhoes.md",
+      "manchete": "Cosan vende 10% da Rumo à chinesa Cofco por <em>R$ 3,42 bilhões</em> e mantém o controle",
+      "tema": "Societário",
+      "fotos": [
+        "freight train grain wagons",
+        "railway tracks perspective",
+        "freight train"
+      ],
+      "estilo": "A",
+      "legenda": "A Cosan vendeu 10% da Rumo à Cofco por R$ 3,42 bilhões, sem abrir mão do controle da ferrovia.\n\nO negócio, comunicado ao mercado na quarta-feira (9), sai em duas etapas: 4,99% do capital pagos à vista, por R$ 1,67 bilhão, e mais 5,01% depois de cumpridas as condições previstas, entre elas a aprovação do Cade. O dinheiro vai para a redução da dívida da holding.\n\nNa prática: concluída a segunda etapa, passa a valer um acordo de acionistas de 20 anos em que a Cosan segue no controle e a Cofco tem veto só em temas protetivos, como estatuto e estrutura de capital. Como a Cofco também é cliente da Rumo, a estrutura prevê um comitê de neutralidade para proteger informações comerciais sensíveis.\n\nFonte: AgFeed.",
+      "hashtags": [
+        "direitoempresarial",
+        "societario",
+        "acordodeacionistas",
+        "cade"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-09-trfs-validam-fim-antecipado-perse-stj-tese.md",
+      "manchete": "Fim antecipado do Perse vence em <em>56 de 57</em> decisões dos TRFs; STJ dará a palavra final",
+      "tema": "Tribunais",
+      "fotos": [
+        "empty concert stage lights",
+        "empty event hall chairs",
+        "banquet hall tables"
+      ],
+      "estilo": "A",
+      "legenda": "A Receita podia encerrar o Perse antes do prazo? Nos TRFs, a resposta tem sido sim.\n\nLevantamento do advogado Guilherme Musskoff, do Guerzoni Advogados, reuniu 57 acórdãos dos tribunais regionais federais sobre o fim antecipado do programa do setor de eventos, e só um, do TRF-1, reconheceu ao contribuinte o direito de manter o benefício. A Receita encerrou o Perse em 1º de abril de 2025, ao atingir o teto de R$ 15 bilhões, embora a Lei 14.148/2021 previsse 60 meses de vigência.\n\nNa prática: os processos sobre o tema estão suspensos até o STJ fixar a tese no REsp 2.261.411, relatado pelo ministro Francisco Falcão, pelo regime de relevância.\n\nFonte: ConJur.",
+      "hashtags": [
+        "direitoempresarial",
+        "perse",
+        "stj",
+        "tributario"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-09-justica-mg-multa-mineradora-sigma-litio.md",
+      "manchete": "Juiz manda Sigma depositar <em>R$ 48,5 milhões</em> e critica nota da empresa a investidores",
+      "tema": "Processo",
+      "fotos": [
+        "lithium mineral",
+        "open pit mine",
+        "quarry crushed stone"
+      ],
+      "estilo": "B",
+      "legenda": "Multa judicial pode ser tratada como custo do negócio?\n\nEm ação civil pública do Ministério Público de Minas Gerais, o juiz de Araçuaí deu 15 dias para a mineradora de lítio Sigma depositar R$ 48,5 milhões em multas por descumprir liminares sobre ruído noturno e acesso de famílias isoladas na mina Grota do Cirilo, sob pena de bloqueio pelo Sisbajud. Ele elevou a multa futura para R$ 750 mil por dia e por obrigação descumprida, mantendo o teto de R$ 200 milhões.\n\nO juiz também criticou com dureza a nota da empresa a investidores que dizia não haver pagamento devido e previa anos até o fim do processo. Segundo o ConJur, essa posição tratava a multa como custo do negócio ou contingência remota.\n\nE você, como uma empresa deve informar ao mercado uma multa judicial ainda em discussão? Conta aqui nos comentários.\n\nFonte: ConJur.",
+      "hashtags": [
+        "direitoempresarial",
+        "mineracao",
+        "processocivil",
+        "astreintes"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
