@@ -92,12 +92,18 @@
         "processocivil",
         "astreintes"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 606590,
         "autor": "Republica",
         "pagina": "https://pixabay.com/photos/stones-crushed-rock-construction-606590/",
         "url": "https://pixabay.com/get/g156f3f0df678b6b809c5bf37610c80521cf87262c5ae11f12f237b2fd56873a8a5784f4fb3a95bccf38647fbe3e24403872b46901817b1d7d790738e016274b4_1280.jpg",
+        "busca": "quarry crushed stone"
+      },
+      "foto": {
+        "id": 606590,
+        "autor": "Republica",
+        "pagina": "https://pixabay.com/photos/stones-crushed-rock-construction-606590/",
         "busca": "quarry crushed stone"
       }
     }
