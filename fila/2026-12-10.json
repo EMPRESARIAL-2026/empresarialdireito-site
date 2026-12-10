@@ -56,7 +56,7 @@
         "stj",
         "tributario"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 4148841,
         "autor": "tianya1223",
@@ -69,7 +69,10 @@
         "autor": "tianya1223",
         "pagina": "https://pixabay.com/photos/movie-seat-cinema-theater-hall-4148841/",
         "busca": "empty event hall chairs"
-      }
+      },
+      "media_id": "17963318367257564",
+      "permalink": "https://www.instagram.com/p/DgxowJmjfpO/",
+      "publicado_em": "2026-12-10 13:58"
     },
     {
       "slot": 3,
