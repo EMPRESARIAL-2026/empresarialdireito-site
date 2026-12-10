@@ -20,12 +20,18 @@
         "acordodeacionistas",
         "cade"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 5248195,
         "autor": "Van3ssa_",
         "pagina": "https://pixabay.com/photos/railway-train-tracks-sunset-5248195/",
         "url": "https://pixabay.com/get/g29b2e74c2429d6d50105dff2b904010d6959a9d4e6762db1e49a351af262c280c9c55a6bf30492403146acc7fece17305043ec0e70549b301d7a836fa74ed0b0_1280.jpg",
+        "busca": "railway tracks perspective"
+      },
+      "foto": {
+        "id": 5248195,
+        "autor": "Van3ssa_",
+        "pagina": "https://pixabay.com/photos/railway-train-tracks-sunset-5248195/",
         "busca": "railway tracks perspective"
       }
     },
