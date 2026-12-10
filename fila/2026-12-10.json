@@ -20,7 +20,14 @@
         "acordodeacionistas",
         "cade"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 5248195,
+        "autor": "Van3ssa_",
+        "pagina": "https://pixabay.com/photos/railway-train-tracks-sunset-5248195/",
+        "url": "https://pixabay.com/get/g29b2e74c2429d6d50105dff2b904010d6959a9d4e6762db1e49a351af262c280c9c55a6bf30492403146acc7fece17305043ec0e70549b301d7a836fa74ed0b0_1280.jpg",
+        "busca": "railway tracks perspective"
+      }
     },
     {
       "slot": 2,
@@ -40,7 +47,14 @@
         "stj",
         "tributario"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 4148841,
+        "autor": "tianya1223",
+        "pagina": "https://pixabay.com/photos/movie-seat-cinema-theater-hall-4148841/",
+        "url": "https://pixabay.com/get/g2acfd01d65c8cc8db2d43e2ede1caabab07aa31b3e396ee646d42d9b47a21b800b7d88d69e6671adc2c7073758b1e2f4be6ed9625eb4694348a65ad5eb387f18_1280.jpg",
+        "busca": "empty event hall chairs"
+      }
     },
     {
       "slot": 3,
@@ -60,7 +74,14 @@
         "processocivil",
         "astreintes"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 606590,
+        "autor": "Republica",
+        "pagina": "https://pixabay.com/photos/stones-crushed-rock-construction-606590/",
+        "url": "https://pixabay.com/get/g156f3f0df678b6b809c5bf37610c80521cf87262c5ae11f12f237b2fd56873a8a5784f4fb3a95bccf38647fbe3e24403872b46901817b1d7d790738e016274b4_1280.jpg",
+        "busca": "quarry crushed stone"
+      }
     }
   ]
 }
