@@ -1,0 +1,3 @@
+# Branch de dados do inventário do Instagram: a Netlify não deve publicar nada daqui.
+[build]
+  ignore = "exit 0"
