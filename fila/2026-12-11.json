@@ -99,7 +99,29 @@
         "pagina": "https://pixabay.com/photos/vault-vault-door-bank-safe-2383965/",
         "url": "https://pixabay.com/get/g0af1feaf9aec50526e264063044c75ad2c12d3dfc763cdef34cebe222043f20d508e645346c6c15159e5b6a07873cb253fba8f84d7101929a72c9b95d75e6b6d_1280.jpg",
         "busca": "bank vault door"
-      }
+      },
+      "observacao": "Patrick pediu em 11/12/2026 (16h30) que este post saia às 18h30 e que o da OAB (horário 4) saia também, às 19h30. Não trocar na revisão das 17h33."
+    },
+    {
+      "slot": 4,
+      "noticia": "src/noticias/2026-12-11-oab-stf-lei-eleva-custas-justica-federal-stj.md",
+      "manchete": "OAB vai ao STF contra lei que multiplica <em>custas</em> na Justiça Federal e no STJ",
+      "tema": "Processo",
+      "fotos": [
+        "rubber stamp documents",
+        "calculator close up",
+        "law books library"
+      ],
+      "estilo": "B",
+      "legenda": "Custas mais altas afastam quem precisa da Justiça?\n\nO Conselho Federal da OAB ajuizou no STF a ADI 8.057 contra a Lei 15.498/2026, que muda as custas da Justiça Federal e do STJ a partir de 1.º de janeiro de 2027. Nas causas cíveis, o piso passa de R$ 10,64 para R$ 193,20, e o teto, de R$ 1.915,38 para R$ 107.332,80; para a OAB, o aumento cria uma barreira econômica ao acesso à Justiça. O relator, ministro Cristiano Zanin, cobrou da Presidência da República e do Congresso Nacional que prestem informações com urgência.\n\nE você, acha que os novos valores dificultam o acesso aos tribunais? Conta aqui nos comentários.\n\nFonte: ConJur.",
+      "hashtags": [
+        "direitoempresarial",
+        "custasjudiciais",
+        "stf",
+        "oab"
+      ],
+      "status": "pendente",
+      "observacao": "Post extra pedido pelo Patrick em 11/12/2026 (16h30). Publicação manual (workflow Instagram, acao publicar, horario 4) às 19h30."
     }
   ]
 }
