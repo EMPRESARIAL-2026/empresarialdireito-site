@@ -92,7 +92,7 @@
         "bancos",
         "federalizacao"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 2383965,
         "autor": "jenniferfgallagher",
@@ -100,7 +100,13 @@
         "url": "https://pixabay.com/get/g0af1feaf9aec50526e264063044c75ad2c12d3dfc763cdef34cebe222043f20d508e645346c6c15159e5b6a07873cb253fba8f84d7101929a72c9b95d75e6b6d_1280.jpg",
         "busca": "bank vault door"
       },
-      "observacao": "Patrick pediu em 11/12/2026 (16h30) que este post saia às 18h30 e que o da OAB (horário 4) saia também, às 19h30. Não trocar na revisão das 17h33."
+      "observacao": "Patrick pediu em 11/12/2026 (16h30) que este post saia às 18h30 e que o da OAB (horário 4) saia também, às 19h30. Não trocar na revisão das 17h33.",
+      "foto": {
+        "id": 2383965,
+        "autor": "jenniferfgallagher",
+        "pagina": "https://pixabay.com/photos/vault-vault-door-bank-safe-2383965/",
+        "busca": "bank vault door"
+      }
     },
     {
       "slot": 4,
