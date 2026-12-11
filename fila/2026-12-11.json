@@ -20,12 +20,18 @@
         "bigtechs",
         "pacotefiscal"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 2749588,
         "autor": "chaitawat",
         "pagina": "https://pixabay.com/photos/fiber-optic-cable-blue-network-2749588/",
         "url": "https://pixabay.com/get/g7fc692d3576e5b117e455c607e12db0719a6342f036d65a03824ef217aa830bf7f11bf02207f2d27a5f215f4416d4e12f927f7a257ac02220fa34173274743b5_1280.jpg",
+        "busca": "fiber optic cable"
+      },
+      "foto": {
+        "id": 2749588,
+        "autor": "chaitawat",
+        "pagina": "https://pixabay.com/photos/fiber-optic-cable-blue-network-2749588/",
         "busca": "fiber optic cable"
       }
     },
