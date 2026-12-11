@@ -7,33 +7,81 @@
       "noticia": "src/noticias/2026-12-10-senado-altera-pacote-fiscal-volta-camara.md",
       "manchete": "Senado aprova <em>Cide-Digital</em> de 5% para big techs, e texto volta à Câmara",
       "tema": "Tributário",
-      "fotos": ["server room blue light", "fiber optic cable", "circuit board close up"],
+      "fotos": [
+        "server room blue light",
+        "fiber optic cable",
+        "circuit board close up"
+      ],
       "estilo": "A",
       "legenda": "As grandes empresas de tecnologia vão pagar uma nova contribuição de 5%?\n\nO Senado aprovou na quinta-feira (10/12), por 47 votos a 25, o projeto do pacote fiscal que cria a Cide-Digital, voltada às big techs. O relator, senador Renan Filho (MDB-AL), acolheu emenda que permite reduzir a alíquota em até 75% para empresas com uso intensivo de mão de obra ou conforme a essencialidade do serviço.\n\nNa prática: nada passa a valer por enquanto. Como o texto mudou, ele volta à Câmara dos Deputados. O mesmo projeto eleva a CSLL dos bancos de 20% para 25% a partir de abril de 2027 e dobra, de 3,5% para 7%, a taxa que a Receita retém sobre o que arrecada para o Sistema S.\n\nFonte: Agência Brasil.",
-      "hashtags": ["direitoempresarial", "tributario", "bigtechs", "pacotefiscal"],
-      "status": "pendente"
+      "hashtags": [
+        "direitoempresarial",
+        "tributario",
+        "bigtechs",
+        "pacotefiscal"
+      ],
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 2749588,
+        "autor": "chaitawat",
+        "pagina": "https://pixabay.com/photos/fiber-optic-cable-blue-network-2749588/",
+        "url": "https://pixabay.com/get/g7fc692d3576e5b117e455c607e12db0719a6342f036d65a03824ef217aa830bf7f11bf02207f2d27a5f215f4416d4e12f927f7a257ac02220fa34173274743b5_1280.jpg",
+        "busca": "fiber optic cable"
+      }
     },
     {
       "slot": 2,
       "noticia": "src/noticias/2026-12-10-ccj-camara-cobranca-empresas-mesmo-grupo.md",
       "manchete": "CCJ aprova projeto que barra cobrança automática de dívida a <em>empresas do mesmo grupo</em>",
       "tema": "Processo",
-      "fotos": ["glass office towers looking up", "corporate buildings facade", "stacked documents folders"],
+      "fotos": [
+        "glass office towers looking up",
+        "corporate buildings facade",
+        "stacked documents folders"
+      ],
       "estilo": "A",
       "legenda": "A dívida de uma empresa pode ser cobrada direto de outra do mesmo grupo?\n\nA Comissão de Constituição e Justiça da Câmara aprovou o PL 4.946/2023, do deputado Sidney Leite (PSD-AM), que altera o Código de Processo Civil para impedir esse redirecionamento automático. Pelo texto, antes de atingir o patrimônio das outras empresas do grupo, o juiz terá de instaurar o incidente de desconsideração da personalidade jurídica, com contraditório e direito de defesa.\n\nNa prática: a relatora, deputada Laura Carneiro (PSD-RJ), citou decisões do STJ que já exigem esse procedimento. Como a tramitação é conclusiva, o projeto segue para o Senado, salvo recurso para votação no Plenário da Câmara, e só vira lei se for aprovado nas duas Casas.\n\nFonte: Agência Câmara.",
-      "hashtags": ["direitoempresarial", "grupoeconomico", "desconsideracao", "processocivil"],
-      "status": "pendente"
+      "hashtags": [
+        "direitoempresarial",
+        "grupoeconomico",
+        "desconsideracao",
+        "processocivil"
+      ],
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 3302126,
+        "autor": "ArtisticOperations",
+        "pagina": "https://pixabay.com/photos/skyline-district-houston-texas-3302126/",
+        "url": "https://pixabay.com/get/g48bd2696162f0c64abe54da6b04d64cbdd3e7d99b80ab4f75b375bd7efd89d918119657719b9f2ee2c8f26787dbdb595da046a492dc9981a7ba2494f918ce197_1280.jpg",
+        "busca": "glass office towers looking up"
+      }
     },
     {
       "slot": 3,
       "noticia": "src/noticias/2026-12-10-cldf-aprova-venda-federalizacao-brb.md",
       "manchete": "Câmara do DF aprova projeto que autoriza vender ou <em>federalizar o BRB</em>",
       "tema": "Bancário e crédito",
-      "fotos": ["bank vault door", "safe deposit boxes", "brazilian real coins"],
+      "fotos": [
+        "bank vault door",
+        "safe deposit boxes",
+        "brazilian real coins"
+      ],
       "estilo": "B",
       "legenda": "O BRB deve passar para a União ou para o setor privado?\n\nCom o banco em crise após perdas em operações com o Banco Master, a Câmara Legislativa do Distrito Federal aprovou na noite de 9/12, em dois turnos, o PL 2.551/2026, que autoriza o governo distrital a vender ações ou transferir o controle do BRB, com prioridade para a federalização e, se ela não ocorrer, venda direta precedida de avaliação independente e com preservação dos empregos dos concursados. A emenda à Lei Orgânica que acompanha a proposta passou em primeiro turno por 17 votos a 7, e o segundo turno está previsto para o dia 21.\n\nE você, qual saída faz mais sentido para o banco? Conta aqui nos comentários.\n\nFonte: Agência Brasil.",
-      "hashtags": ["direitoempresarial", "brb", "bancos", "federalizacao"],
-      "status": "pendente"
+      "hashtags": [
+        "direitoempresarial",
+        "brb",
+        "bancos",
+        "federalizacao"
+      ],
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 2383965,
+        "autor": "jenniferfgallagher",
+        "pagina": "https://pixabay.com/photos/vault-vault-door-bank-safe-2383965/",
+        "url": "https://pixabay.com/get/g0af1feaf9aec50526e264063044c75ad2c12d3dfc763cdef34cebe222043f20d508e645346c6c15159e5b6a07873cb253fba8f84d7101929a72c9b95d75e6b6d_1280.jpg",
+        "busca": "bank vault door"
+      }
     }
   ]
 }
