@@ -129,7 +129,7 @@
         "stf",
         "oab"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "observacao": "Post extra pedido pelo Patrick em 11/12/2026 (16h30). Publicação manual (workflow Instagram, acao publicar, horario 4) às 19h30.",
       "foto_fixa": {
         "id": 820330,
@@ -143,7 +143,10 @@
         "autor": "fancycrave1",
         "pagina": "https://pixabay.com/photos/calculator-business-office-820330/",
         "busca": "calculator close up"
-      }
+      },
+      "media_id": "18137028112749141",
+      "permalink": "https://www.instagram.com/p/Dg0zvEFDA3U/",
+      "publicado_em": "2026-12-11 19:32"
     }
   ]
 }
