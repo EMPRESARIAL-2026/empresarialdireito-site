@@ -92,7 +92,7 @@
         "bancos",
         "federalizacao"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 2383965,
         "autor": "jenniferfgallagher",
@@ -106,7 +106,10 @@
         "autor": "jenniferfgallagher",
         "pagina": "https://pixabay.com/photos/vault-vault-door-bank-safe-2383965/",
         "busca": "bank vault door"
-      }
+      },
+      "media_id": "17917624602485007",
+      "permalink": "https://www.instagram.com/p/Dg0zhFFmmkp/",
+      "publicado_em": "2026-12-11 19:30"
     },
     {
       "slot": 4,
