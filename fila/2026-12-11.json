@@ -129,13 +129,19 @@
         "stf",
         "oab"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "observacao": "Post extra pedido pelo Patrick em 11/12/2026 (16h30). Publicação manual (workflow Instagram, acao publicar, horario 4) às 19h30.",
       "foto_fixa": {
         "id": 820330,
         "autor": "fancycrave1",
         "pagina": "https://pixabay.com/photos/calculator-business-office-820330/",
         "url": "https://pixabay.com/get/gf5df2a405419fa03705a3a55c3fb3f0c8091876b9c7540aecc086106e48466e47dd7e68f6b1a3129050aa54ce7be2043527fa2b9c794b1574ca3f5d9a90c6e0a_1280.jpg",
+        "busca": "calculator close up"
+      },
+      "foto": {
+        "id": 820330,
+        "autor": "fancycrave1",
+        "pagina": "https://pixabay.com/photos/calculator-business-office-820330/",
         "busca": "calculator close up"
       }
     }
