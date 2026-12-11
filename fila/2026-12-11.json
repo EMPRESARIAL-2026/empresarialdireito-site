@@ -56,12 +56,18 @@
         "desconsideracao",
         "processocivil"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 3302126,
         "autor": "ArtisticOperations",
         "pagina": "https://pixabay.com/photos/skyline-district-houston-texas-3302126/",
         "url": "https://pixabay.com/get/g48bd2696162f0c64abe54da6b04d64cbdd3e7d99b80ab4f75b375bd7efd89d918119657719b9f2ee2c8f26787dbdb595da046a492dc9981a7ba2494f918ce197_1280.jpg",
+        "busca": "glass office towers looking up"
+      },
+      "foto": {
+        "id": 3302126,
+        "autor": "ArtisticOperations",
+        "pagina": "https://pixabay.com/photos/skyline-district-houston-texas-3302126/",
         "busca": "glass office towers looking up"
       }
     },
