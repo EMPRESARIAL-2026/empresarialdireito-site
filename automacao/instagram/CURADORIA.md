@@ -113,6 +113,7 @@ Arquivo `fila/AAAA-MM-DD.json` (data de hoje, horário de Brasília) no branch `
 ```
 
 - **manchete:** reescrita para o Instagram, não é o título do site. Até ~14 palavras, frase de jornal (fato concreto + consequência). Um termo-chave entre `<em>…</em>` (sai em verde-limão). Só `<em>` e `<br>` são aceitos.
+  - **Verbos neutros** (Patrick, 11/12/2026): para aumento ou queda de valores, custas, tributos, prazos e números, use verbos neutros como "aumenta", "eleva", "reduz" ou "corta", e não verbos que reforcem a intensidade, como "multiplica", "dispara", "explode" ou "despenca". Ex.: "OAB vai ao STF contra lei que aumenta custas na Justiça Federal e no STJ" (e não "multiplica").
 - **tema:** o mesmo tema da notícia no site, um destes 17: Societário; Recuperação judicial e falência; Propriedade intelectual; Tributário; Contratos e arbitragem; Mercado de capitais; Concorrência; Bancário e crédito; Tecnologia e dados; Startups e investimentos; Trabalhista; Compliance e anticorrupção; Regulatório; Agronegócio; Processo; Tribunais; Mundo corporativo.
 - **fotos:** 2 ou 3 buscas **em inglês** para o Pixabay, da mais específica para a mais genérica, ligadas ao assunto concreto (setor, objeto, cenário). Sem clichê repetido (martelo de juiz todo dia). Depois, escolha a foto pela prancha de candidatas (ver "Curadoria das fotos") e grave em `foto_fixa`. Sem `foto_fixa`, a automação usa a primeira candidata automática, como reserva.
 - **permitir_pessoas** (opcional, `true`): só se a foto precisar de pessoas e a notícia não for negativa.
