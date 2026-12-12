@@ -61,7 +61,14 @@
         "agronegocio",
         "societario"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 1595773,
+        "autor": "stevepb",
+        "pagina": "https://pixabay.com/photos/newspaper-news-media-print-media-1595773/",
+        "url": "https://pixabay.com/get/g10970d48efbbfcebb72b9a0db37c40cea1c2facbec581406185eade46846a6a44a6f6ab81c84dd3ebcd17a3e363b545b9bcc5d23f89be589493cce3910760dc3_1280.jpg",
+        "busca": "folded newspapers"
+      }
     }
   ]
 }
