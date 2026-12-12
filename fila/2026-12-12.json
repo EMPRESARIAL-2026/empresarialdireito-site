@@ -61,7 +61,7 @@
         "agronegocio",
         "societario"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 1595773,
         "autor": "stevepb",
@@ -74,7 +74,10 @@
         "autor": "stevepb",
         "pagina": "https://pixabay.com/photos/newspaper-news-media-print-media-1595773/",
         "busca": "folded newspapers"
-      }
+      },
+      "media_id": "18112526954342172",
+      "permalink": "https://www.instagram.com/p/Dg2c4hCDAOi/",
+      "publicado_em": "2026-12-12 10:50"
     }
   ]
 }
