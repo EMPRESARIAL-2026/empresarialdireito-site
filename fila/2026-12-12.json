@@ -1,0 +1,67 @@
+{
+  "data": "2026-12-12",
+  "criado_em": "2026-12-12 07:45",
+  "posts": [
+    {
+      "slot": 1,
+      "tipo": "resumo",
+      "periodo": "07/12 a 11/12",
+      "itens": [
+        {
+          "noticia": "src/noticias/2026-12-11-camara-conclui-pacote-fiscal-cide-digital-sancao.md",
+          "tema": "Tributário",
+          "manchete": "Pacote fiscal com <em>Cide-Digital</em> de 5% e CSLL maior para bancos vai à sanção",
+          "resumo": "A Câmara concluiu a votação na madrugada de 11/12. A CSLL dos bancos sobe de 20% para 25% em abril de 2027, quando também começa a Cide-Digital.",
+          "fonte": "Agência Câmara",
+          "foto_id": 2749588
+        },
+        {
+          "noticia": "src/noticias/2026-12-09-cae-senado-aprova-cbs-10-5-por-cento-2027.md",
+          "tema": "Tributário",
+          "manchete": "Senado aprova CBS de <em>10,5%</em> para 2027, abaixo dos 11,3% calculados pelo TCU",
+          "resumo": "Aprovada na CAE e no Plenário em 9/12, a alíquota de referência do tributo que substitui PIS, Cofins e IPI segue para promulgação.",
+          "fonte": "Agência Senado",
+          "foto_id": 4471884
+        },
+        {
+          "noticia": "src/noticias/2026-12-08-lei-15577-renegociacao-dividas-rurais-vetos.md",
+          "tema": "Agronegócio",
+          "manchete": "Nova lei abre renegociação de dívidas de quem perdeu <em>duas ou mais safras</em>",
+          "resumo": "A Lei n.º 15.577 tem limites de até R$ 8 milhões e juros de 5% a 12% ao ano. A contratação depende de regulamentação do CMN.",
+          "fonte": "Agência Senado",
+          "foto_id": 5271624
+        },
+        {
+          "noticia": "src/noticias/2026-12-09-cosan-vende-10-rumo-cofco-3-4-bilhoes.md",
+          "tema": "Societário",
+          "manchete": "Cosan vende 10% da Rumo à chinesa Cofco por <em>R$ 3,42 bilhões</em>",
+          "resumo": "A Cosan segue no controle da ferrovia. A segunda etapa depende do Cade, e o dinheiro vai reduzir a dívida da holding.",
+          "fonte": "AgFeed",
+          "foto_id": 5248195
+        },
+        {
+          "noticia": "src/noticias/2026-12-11-oab-stf-lei-eleva-custas-justica-federal-stj.md",
+          "tema": "Processo",
+          "manchete": "OAB vai ao STF contra lei que aumenta <em>custas</em> na Justiça Federal e no STJ",
+          "resumo": "Pela lei, que vale a partir de 2027, o teto das custas cíveis passa de R$ 1.915,38 para R$ 107.332,80. O relator, Zanin, pediu informações com urgência.",
+          "fonte": "ConJur",
+          "foto_id": 820330
+        }
+      ],
+      "fotos": [
+        "newspaper close up texture",
+        "folded newspapers",
+        "old documents paper stack"
+      ],
+      "legenda": "Resumo da semana: as notícias que marcaram o Direito Empresarial de 07/12 a 11/12.\n\n1. Pacote fiscal com Cide-Digital de 5% e CSLL maior para bancos vai à sanção\n2. Senado aprova CBS de 10,5% para 2027, abaixo dos 11,3% calculados pelo TCU\n3. Nova lei abre renegociação de dívidas de quem perdeu duas ou mais safras\n4. Cosan vende 10% da Rumo à chinesa Cofco por R$ 3,42 bilhões\n5. OAB vai ao STF contra lei que aumenta custas na Justiça Federal e no STJ\n\nQual delas mais impacta o seu trabalho? Conta aqui nos comentários.\n\nFontes: Agência Câmara, Agência Senado, AgFeed, ConJur.",
+      "hashtags": [
+        "direitoempresarial",
+        "resumodasemana",
+        "tributario",
+        "agronegocio",
+        "societario"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
