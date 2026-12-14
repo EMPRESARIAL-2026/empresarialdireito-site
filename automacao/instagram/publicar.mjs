@@ -318,6 +318,7 @@ async function candidatos() {
         const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{margin:0;background:#fff;font:22px sans-serif}
           .g{display:grid;grid-template-columns:repeat(3,432px);gap:24px;padding:24px}figure{margin:0}img{width:432px;height:540px;display:block}
           figcaption{padding:8px 2px;color:#001250;line-height:1.25}b{font-size:30px}small{font-size:18px;color:#555}</style></head><body><div class="g">${celulas}</div></body></html>`;
+        fs.mkdirSync(SAIDA, { recursive: true });
         const htmlPrancha = path.join(SAIDA, `prancha-${data}-${post.slot}.html`);
         fs.writeFileSync(htmlPrancha, html);
         const prancha = await navegador.newPage({ viewport: { width: 1392, height: 600 } });
