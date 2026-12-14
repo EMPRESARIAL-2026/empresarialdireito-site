@@ -95,7 +95,7 @@
         "stf",
         "jornadadetrabalho"
       ],
-      "status": "publicado",
+      "status": "pendente",
       "foto_fixa": {
         "id": 565645,
         "autor": "Niky_filipova",
@@ -109,9 +109,20 @@
         "pagina": "https://pixabay.com/photos/hourglass-time-sand-clock-flask-1463328/",
         "busca": "hourglass sand"
       },
-      "media_id": "18124477889084431",
-      "permalink": "https://www.instagram.com/p/Dg8irpNj6II/",
-      "publicado_em": "2026-12-14 19:37"
+      "refeito": [
+        {
+          "media_id": "18124477889084431",
+          "permalink": "https://www.instagram.com/p/Dg8irpNj6II/",
+          "foto": {
+            "id": 1463328,
+            "autor": "AlLes",
+            "pagina": "https://pixabay.com/photos/hourglass-time-sand-clock-flask-1463328/",
+            "busca": "hourglass sand"
+          },
+          "apagado_em": "2026-12-14 20:47",
+          "apagado_por": "Patrick, no app"
+        }
+      ]
     }
   ]
 }
