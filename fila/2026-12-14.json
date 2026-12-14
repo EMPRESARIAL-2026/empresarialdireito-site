@@ -95,12 +95,18 @@
         "stf",
         "jornadadetrabalho"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 1463328,
         "autor": "AlLes",
         "pagina": "https://pixabay.com/photos/hourglass-time-sand-clock-flask-1463328/",
         "url": "https://pixabay.com/get/g8e9ef194f4bf1637f6ced8c94896633c8ed40e7a930a6e1c1a3d137d71bd97490fb33e44f3864b51cf00d02e5dfd722657b2388b589783e93c3fc481da55ccc6_1280.png",
+        "busca": "hourglass sand"
+      },
+      "foto": {
+        "id": 1463328,
+        "autor": "AlLes",
+        "pagina": "https://pixabay.com/photos/hourglass-time-sand-clock-flask-1463328/",
         "busca": "hourglass sand"
       }
     }
