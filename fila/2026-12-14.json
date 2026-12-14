@@ -58,12 +58,18 @@
         "ompi",
         "biodiversidade"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 7225579,
         "autor": "snibl111",
         "pagina": "https://pixabay.com/photos/dandelion-seeds-flower-macro-7225579/",
         "url": "https://pixabay.com/get/g351f4f404dd8fa313d38b6e404a7ce687bcc9a0d6348e18922854d3feb70a591a90a6f43f7e31a4f8471f775253e818dcdafa98e4762ee8a566377680865c231_1280.jpg",
+        "busca": "plant seeds macro"
+      },
+      "foto": {
+        "id": 7225579,
+        "autor": "snibl111",
+        "pagina": "https://pixabay.com/photos/dandelion-seeds-flower-macro-7225579/",
         "busca": "plant seeds macro"
       }
     },
