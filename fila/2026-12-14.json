@@ -21,7 +21,7 @@
         "inteligenciaartificial",
         "whatsapp"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 564815,
         "autor": "blickpixel",
@@ -34,7 +34,10 @@
         "autor": "blickpixel",
         "pagina": "https://pixabay.com/photos/circuit-board-computer-chip-564815/",
         "busca": "circuit board macro"
-      }
+      },
+      "media_id": "18120710996326618",
+      "permalink": "https://www.instagram.com/p/Dg7cueUmLvk/",
+      "publicado_em": "2026-12-14 09:25"
     },
     {
       "slot": 2,
