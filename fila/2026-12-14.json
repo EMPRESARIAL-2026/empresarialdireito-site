@@ -1,0 +1,69 @@
+{
+  "data": "2026-12-14",
+  "criado_em": "2026-12-14 06:50",
+  "posts": [
+    {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-12-cade-processo-meta-assistentes-ia-whatsapp.md",
+      "manchete": "Cade abre processo para apurar se a Meta barra <em>IAs rivais</em> no WhatsApp",
+      "tema": "Concorrência",
+      "fotos": [
+        "smartphone dark background",
+        "circuit board macro",
+        "server room"
+      ],
+      "estilo": "A",
+      "legenda": "A Meta usa o WhatsApp para favorecer o próprio assistente de IA?\n\nA Superintendência-Geral do Cade instaurou, na sexta-feira (11), processo administrativo contra WhatsApp e Facebook, do grupo Meta, para apurar se a empresa restringe no aplicativo assistentes de inteligência artificial de terceiros enquanto mantém o Meta AI disponível. A apuração começou em dezembro de 2025, após representações das empresas responsáveis pelos assistentes Luzia e Zapia, e já levou a uma medida preventiva, referendada pelo Tribunal do Cade, e a um auto de infração por descumprimento dessa medida.\n\nNa prática: as empresas serão notificadas para apresentar defesa e indicar provas; depois, a Superintendência emite parecer pela condenação ou pelo arquivamento, e a decisão final cabe ao Tribunal do Cade. Se houver condenação, a Lei n.º 12.529/2011 prevê multas e medidas para fazer cessar a conduta.\n\nFonte: Migalhas.",
+      "hashtags": [
+        "direitoempresarial",
+        "cade",
+        "concorrencia",
+        "inteligenciaartificial",
+        "whatsapp"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-11-camara-aprova-tratado-ompi-recursos-geneticos.md",
+      "manchete": "Câmara aprova tratado que exige informar na patente a <em>origem de recursos genéticos</em>",
+      "tema": "Propriedade intelectual",
+      "fotos": [
+        "plant seeds macro",
+        "tropical leaves close up",
+        "laboratory plant sample"
+      ],
+      "estilo": "A",
+      "legenda": "Quem pede patente poderá ter de dizer de onde veio o recurso genético usado na invenção?\n\nA Câmara dos Deputados aprovou o PDL 1367/26, que aprova o tratado da Organização Mundial da Propriedade Intelectual (OMPI) sobre propriedade intelectual, recursos genéticos e conhecimentos tradicionais associados, assinado em maio de 2024. Pelo tratado, o pedido de patente deve indicar o país de origem dos recursos genéticos e os povos indígenas ou comunidades locais que forneceram o conhecimento tradicional associado.\n\nNa prática: a exigência não alcança pedidos de patente depositados antes de o tratado entrar em vigor para o país. O projeto agora segue para o Senado.\n\nFonte: Agência Câmara.",
+      "hashtags": [
+        "direitoempresarial",
+        "propriedadeintelectual",
+        "patentes",
+        "ompi",
+        "biodiversidade"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-13-dino-vota-manter-transicao-escala-6x1-16-dezembro.md",
+      "manchete": "Dino vota para manter a transição da escala 6x1 a partir de <em>16 de dezembro</em>",
+      "tema": "Trabalhista",
+      "fotos": [
+        "time clock punch card",
+        "wall clock office",
+        "desk calendar close up"
+      ],
+      "estilo": "B",
+      "legenda": "Sua empresa está pronta para a jornada de 42 horas na quarta-feira?\n\nO ministro Flávio Dino, relator no STF das ações contra a emenda que prevê o fim da escala 6x1, antecipou no domingo (13) voto que rejeita o adiamento geral da primeira etapa, prevista para 16 de dezembro, quando o limite semanal cai de 44 para 42 horas, com dois dias de repouso remunerado e sem redução de salário. Pelo voto, sem autorização coletiva, a jornada pode ser distribuída em cinco dias de até 8h24; o plenário julga as ações em sessão virtual extraordinária que vai até terça-feira (15).\n\nE você, acha que o prazo de transição é suficiente para as empresas se adaptarem? Conta aqui nos comentários.\n\nFonte: Migalhas.",
+      "hashtags": [
+        "direitoempresarial",
+        "direitotrabalhista",
+        "escala6x1",
+        "stf",
+        "jornadadetrabalho"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
