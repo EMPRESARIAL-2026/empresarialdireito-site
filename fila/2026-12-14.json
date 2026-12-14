@@ -95,7 +95,7 @@
         "stf",
         "jornadadetrabalho"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 565645,
         "autor": "Niky_filipova",
@@ -122,7 +122,10 @@
           "apagado_em": "2026-12-14 20:47",
           "apagado_por": "Patrick, no app"
         }
-      ]
+      ],
+      "media_id": "18131403566486331",
+      "permalink": "https://www.instagram.com/p/Dg8rEGGl4i7/",
+      "publicado_em": "2026-12-14 20:50"
     }
   ]
 }
