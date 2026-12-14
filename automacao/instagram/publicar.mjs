@@ -91,7 +91,9 @@ async function idDaConta() {
 // ---------- foto (Pixabay) ----------
 // Termos que indicam ilustração, render ou imagem de IA: o padrão da casa é fotografia real.
 const NAO_FOTO = ['illustration', 'render', '3d', 'ai', 'generated', 'artificial intelligence', 'digital art', 'vector', 'cartoon', 'clipart', 'drawing', 'painting', 'mockup', 'text', 'logo', 'icon',
-  'figure', 'figurine', 'toy', 'toys', 'funny', 'humor', 'cute', 'frog'];
+  'figure', 'figurine', 'toy', 'toys', 'funny', 'humor', 'cute', 'frog',
+  // objeto recortado em fundo branco (foto de catálogo): sob o véu vira fundo azul chapado com objetos soltos (14/12/2026)
+  'isolated', 'white background', 'cutout', 'cut out', 'transparent', 'png', 'studio shot'];
 
 function tagsDe(h) {
   const brutas = h.tags.toLowerCase().split(/,\s*/);
@@ -129,7 +131,7 @@ async function buscarCandidatas(buscas, usadas, permitirPessoas, maximo = 9) {
         const termos = q.toLowerCase().split(/\s+/).filter((t) => t.length > 2);
         if (!termos.every((t) => texto.includes(t.replace(/s$/, '')))) continue;
         if (!permitirPessoas && palavras.some((t) => PESSOAS.includes(t))) continue;
-        if (frases.some((t) => NAO_FOTO.includes(t)) || palavras.some((t) => ['illustration', 'render', 'cartoon', 'vector'].includes(t))) continue;
+        if (frases.some((t) => NAO_FOTO.includes(t)) || palavras.some((t) => ['illustration', 'render', 'cartoon', 'vector', 'isolated', 'cutout'].includes(t))) continue;
         if (h.imageWidth < 1920 || h.imageHeight < 1080) continue;
         lista.push({ id: h.id, autor: h.user, pagina: h.pageURL, url: h.largeImageURL, previa: h.webformatURL,
           busca: q, tags: h.tags, curtidas: h.likes, downloads: h.downloads, largura: h.imageWidth, altura: h.imageHeight,
@@ -245,6 +247,28 @@ async function gerarArtes(post, foto, prefixo, pasta = SAIDA) {
 // Para cada post pendente sem foto escolhida, busca até 9 fotos candidatas, monta a capa com cada uma e grava
 // uma prancha numerada (candidatos/AAAA-MM-DD-N.jpg) e a lista (candidatos/AAAA-MM-DD-N.json) no branch instagram.
 // A curadoria do Claude olha a prancha e grava a escolhida em "foto_fixa" na fila.
+// Fração da borda da foto (no corte 4:5 do post) que é branco ou cinza-claro chapado.
+// Foto de catálogo, com o objeto recortado em fundo branco, fica ruim sob o véu azul (lição de 14/12/2026).
+async function fundoChapado(pagina, arquivo) {
+  const src = 'data:image/jpeg;base64,' + fs.readFileSync(arquivo).toString('base64');
+  return pagina.evaluate(async (s) => {
+    const img = new Image(); img.src = s; await img.decode();
+    const W = 60, H = 75, c = document.createElement('canvas'); c.width = W; c.height = H;
+    const x = c.getContext('2d');
+    const r = Math.max(W / img.width, H / img.height), w = img.width * r, h = img.height * r;
+    x.drawImage(img, (W - w) / 2, (H - h) / 2, w, h);
+    const d = x.getImageData(0, 0, W, H).data;
+    let borda = 0, claro = 0;
+    for (let y = 0; y < H; y++) for (let i = 0; i < W; i++) {
+      if (i > 5 && i < W - 6 && y > 6 && y < H - 7) continue;
+      const k = (y * W + i) * 4; borda++;
+      const mx = Math.max(d[k], d[k + 1], d[k + 2]), mn = Math.min(d[k], d[k + 1], d[k + 2]);
+      if (mn > 232 && mx - mn < 18) claro++;
+    }
+    return claro / borda;
+  }, src);
+}
+
 async function candidatos() {
   const hoje = hojeSP();
   const pastaFila = path.join(DADOS, 'fila');
@@ -265,20 +289,25 @@ async function candidatos() {
         const assinatura = JSON.stringify([post.fotos || [], post.manchete, post.tema, post.itens || null, post.periodo || null]);
         const anterior = lerJSON(base + '.json', null);
         if (anterior && anterior.assinatura === assinatura) continue;
-        const lista = await buscarCandidatas(post.fotos, usadas, post.permitir_pessoas === true, 9);
+        // Busca algumas a mais, porque as de fundo branco chapado são descartadas depois de baixadas.
+        const lista = await buscarCandidatas(post.fotos, usadas, post.permitir_pessoas === true, 13);
         log(`${data} horário ${post.slot}: ${lista.length} candidatas.`);
         const capas = [];
-        for (const [n, c] of lista.entries()) {
+        for (const c of lista) {
+          if (capas.length >= 9) break;
           const pagina = await navegador.newPage({ viewport: { width: 1080, height: 1350 } });
           try {
             const tmp = path.join(AQUI, 'foto-tmp.jpg');
             await baixar(c.url, tmp);
+            const branco = await fundoChapado(pagina, tmp);
+            if (branco > 0.4) { log(`Candidata ${c.id} descartada: fundo branco chapado (${Math.round(branco * 100)}% da borda).`); continue; }
             await montarNaPagina(pagina, post, 'foto-tmp.jpg');
             await pagina.waitForTimeout(250);
-            const capa = path.join(SAIDA, `cand-${data}-${post.slot}-${n + 1}.jpg`);
+            const n = capas.length + 1;
+            const capa = path.join(SAIDA, `cand-${data}-${post.slot}-${n}.jpg`);
             fs.mkdirSync(SAIDA, { recursive: true });
             await pagina.locator('#s1').screenshot({ path: capa, type: 'jpeg', quality: 80 });
-            capas.push({ n: n + 1, capa, c });
+            capas.push({ n, capa, c });
           } catch (e) { log(`Candidata ${c.id} ignorada: ${e.message}`); }
           finally { await pagina.close(); }
         }
