@@ -21,12 +21,18 @@
         "inteligenciaartificial",
         "whatsapp"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 564815,
         "autor": "blickpixel",
         "pagina": "https://pixabay.com/photos/circuit-board-computer-chip-564815/",
         "url": "https://pixabay.com/get/g2cd99b8b0487bffaff0ab78c6469f01bd10674a6d79f7567df7ae05719bb52d272519cbfd895b8a63dbf84910f9e243be87f02db9ea53bb5b87a8f07909440c3_1280.jpg",
+        "busca": "circuit board macro"
+      },
+      "foto": {
+        "id": 564815,
+        "autor": "blickpixel",
+        "pagina": "https://pixabay.com/photos/circuit-board-computer-chip-564815/",
         "busca": "circuit board macro"
       }
     },
