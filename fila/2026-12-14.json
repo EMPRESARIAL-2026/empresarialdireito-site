@@ -21,7 +21,14 @@
         "inteligenciaartificial",
         "whatsapp"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 564815,
+        "autor": "blickpixel",
+        "pagina": "https://pixabay.com/photos/circuit-board-computer-chip-564815/",
+        "url": "https://pixabay.com/get/g2cd99b8b0487bffaff0ab78c6469f01bd10674a6d79f7567df7ae05719bb52d272519cbfd895b8a63dbf84910f9e243be87f02db9ea53bb5b87a8f07909440c3_1280.jpg",
+        "busca": "circuit board macro"
+      }
     },
     {
       "slot": 2,
@@ -42,7 +49,14 @@
         "ompi",
         "biodiversidade"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 7225579,
+        "autor": "snibl111",
+        "pagina": "https://pixabay.com/photos/dandelion-seeds-flower-macro-7225579/",
+        "url": "https://pixabay.com/get/g351f4f404dd8fa313d38b6e404a7ce687bcc9a0d6348e18922854d3feb70a591a90a6f43f7e31a4f8471f775253e818dcdafa98e4762ee8a566377680865c231_1280.jpg",
+        "busca": "plant seeds macro"
+      }
     },
     {
       "slot": 3,
@@ -50,9 +64,9 @@
       "manchete": "Dino vota para manter a transição da escala 6x1 a partir de <em>16 de dezembro</em>",
       "tema": "Trabalhista",
       "fotos": [
-        "time clock punch card",
-        "wall clock office",
-        "desk calendar close up"
+        "calendar pages close up",
+        "hourglass sand",
+        "clock face close up"
       ],
       "estilo": "B",
       "legenda": "Sua empresa está pronta para a jornada de 42 horas na quarta-feira?\n\nO ministro Flávio Dino, relator no STF das ações contra a emenda que prevê o fim da escala 6x1, antecipou no domingo (13) voto que rejeita o adiamento geral da primeira etapa, prevista para 16 de dezembro, quando o limite semanal cai de 44 para 42 horas, com dois dias de repouso remunerado e sem redução de salário. Pelo voto, sem autorização coletiva, a jornada pode ser distribuída em cinco dias de até 8h24; o plenário julga as ações em sessão virtual extraordinária que vai até terça-feira (15).\n\nE você, acha que o prazo de transição é suficiente para as empresas se adaptarem? Conta aqui nos comentários.\n\nFonte: Migalhas.",
