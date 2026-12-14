@@ -1,27 +1,57 @@
 {
   "data": "2026-12-14",
   "slot": 3,
-  "assinatura": "[[\"time clock punch card\",\"wall clock office\",\"desk calendar close up\"],\"Dino vota para manter a transição da escala 6x1 a partir de <em>16 de dezembro</em>\",\"Trabalhista\",null,null]",
+  "assinatura": "[[\"calendar pages close up\",\"hourglass sand\",\"clock face close up\"],\"Dino vota para manter a transição da escala 6x1 a partir de <em>16 de dezembro</em>\",\"Trabalhista\",null,null]",
   "buscas": [
-    "time clock punch card",
-    "wall clock office",
-    "desk calendar close up"
+    "calendar pages close up",
+    "hourglass sand",
+    "clock face close up"
   ],
-  "gerado_em": "2026-12-14 06:50",
+  "gerado_em": "2026-12-14 06:52",
   "candidatas": [
     {
       "n": 1,
-      "id": 3344319,
-      "autor": "Skyblue-12",
-      "pagina": "https://pixabay.com/photos/time-clock-number-office-wall-3344319/",
-      "url": "https://pixabay.com/get/g0cc00a75d627f9168b62e780e5518046f44f9226e49c531134bf37b2ae96f7c36ad20d51cfd6a328a6ad13f6756d3c23de53eee9dc31ae9932aa871e778dff8f_1280.jpg",
-      "previa": "https://pixabay.com/get/gac2afe56374bcb114c0763995cf527fb99397bee75d87fb07b4a896cf94e91b816673ea66a36c23f9fbf7e795c39aef9c7b568f224b48a5ddbb3aa19efdc0d63_640.jpg",
-      "busca": "wall clock office",
-      "tags": "time, clock, number, office, wall, business, blue clock, blue numbers",
-      "curtidas": 1,
-      "downloads": 987,
-      "largura": 4724,
-      "altura": 3149,
+      "id": 1703330,
+      "autor": "stevepb",
+      "pagina": "https://pixabay.com/photos/hourglass-clock-time-deadline-hour-1703330/",
+      "url": "https://pixabay.com/get/g31c6a0068549a4e38f7347bb1e9de4a83a129344bdd53c9d0904d2e700fb27a6dd5504b81c72010788cdde15a435e1c4f5689a520ceb3179df04dc53e193db74_1280.jpg",
+      "previa": "https://pixabay.com/get/g4aa2242b2a570e616eb4410408006eac828528a951a3cfd4e638db921ec21d598cc55d79fb429e3ea82b6052b39766cad29b5a426a4996c21dd7d7472f1d7a60_640.jpg",
+      "busca": "hourglass sand",
+      "tags": "hourglass, clock, time, deadline, hour, rush, hurry, minute, late, seconds, measure, age, time passing, getting older, accurate, sands of time, measurement, reminder, appointment, countdown, urgency, schedule, urgent, aging, retro, organize, plan, time management, egg timer, clock, time, deadline, reminder, countdown, countdown, schedule, time management, time management, time management, time management, time management",
+      "curtidas": 423,
+      "downloads": 129815,
+      "largura": 5359,
+      "altura": 3573,
+      "escolha_editores": true
+    },
+    {
+      "n": 2,
+      "id": 620397,
+      "autor": "Nile",
+      "pagina": "https://pixabay.com/photos/new-year-background-hourglass-time-620397/",
+      "url": "https://pixabay.com/get/gbbb3f90dc368ab769a779f6bcdde2920d1ca46417a0ec3d4caaf20818fadc1a7130189e088e2b8bcf48812ebe008bc2a77f1f5b7032cee9446e2e0f5cc361c5e_1280.jpg",
+      "previa": "https://pixabay.com/get/geb6c7c09a03901c51b6e831b084aa6dcf64da836c8485d361a2d7f41020900cccc3a377c51f6b3ce5948446f34dbea12_640.jpg",
+      "busca": "hourglass sand",
+      "tags": "new year background, hourglass, time, hours, clock, amount of time, glass, timer, transcience, sand",
+      "curtidas": 1644,
+      "downloads": 414062,
+      "largura": 3056,
+      "altura": 2304,
+      "escolha_editores": true
+    },
+    {
+      "n": 3,
+      "id": 1463328,
+      "autor": "AlLes",
+      "pagina": "https://pixabay.com/photos/hourglass-time-sand-clock-flask-1463328/",
+      "url": "https://pixabay.com/get/g8e9ef194f4bf1637f6ced8c94896633c8ed40e7a930a6e1c1a3d137d71bd97490fb33e44f3864b51cf00d02e5dfd722657b2388b589783e93c3fc481da55ccc6_1280.png",
+      "previa": "https://pixabay.com/get/g7a7ae4ee302ab6e9a8d23d70d7a854c426aa69fb8a1245717c3f988152a59242a65a6862e18263a95643b02d8bb49c9d393a0604747eb72ca4215fb3e5bdb42e_640.png",
+      "busca": "hourglass sand",
+      "tags": "hourglass, time, sand, clock, flask, glass, hourglass, hourglass, hourglass, hourglass, hourglass, clock, clock, clock",
+      "curtidas": 231,
+      "downloads": 54791,
+      "largura": 2068,
+      "altura": 1788,
       "escolha_editores": false
     }
   ]
