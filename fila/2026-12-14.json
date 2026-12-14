@@ -95,7 +95,7 @@
         "stf",
         "jornadadetrabalho"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 565645,
         "autor": "Niky_filipova",
@@ -104,10 +104,10 @@
         "busca": "wall clock"
       },
       "foto": {
-        "id": 1463328,
-        "autor": "AlLes",
-        "pagina": "https://pixabay.com/photos/hourglass-time-sand-clock-flask-1463328/",
-        "busca": "hourglass sand"
+        "id": 565645,
+        "autor": "Niky_filipova",
+        "pagina": "https://pixabay.com/photos/alarm-clock-clock-analog-alarm-565645/",
+        "busca": "wall clock"
       },
       "refeito": [
         {
