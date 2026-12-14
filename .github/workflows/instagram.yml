@@ -16,7 +16,7 @@ on:
       acao:
         description: 'O que fazer'
         type: choice
-        options: [testar, previa, publicar]
+        options: [testar, previa, publicar, refazer]
         default: testar
       horario:
         description: 'Horário a publicar (1, 2 ou 3), só para "publicar"'
@@ -81,6 +81,8 @@ jobs:
             node publicar.mjs publicar "$H"
           elif [ "$ACAO" = "publicar" ]; then
             node publicar.mjs publicar "$HORARIO"
+          elif [ "$ACAO" = "refazer" ]; then
+            node publicar.mjs refazer "$HORARIO"
           elif [ "$ACAO" = "previa" ]; then
             node publicar.mjs previa "$DATA"
           else

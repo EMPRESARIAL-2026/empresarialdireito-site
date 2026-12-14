@@ -49,7 +49,7 @@ async function graph(metodo, caminho, params = {}) {
   const url = new URL(GRAPH + caminho);
   const corpo = new URLSearchParams({ ...params, access_token: TOKEN });
   let resp;
-  if (metodo === 'GET') { url.search = corpo.toString(); resp = await fetch(url); }
+  if (metodo === 'GET' || metodo === 'DELETE') { url.search = corpo.toString(); resp = await fetch(url, { method: metodo }); }
   else resp = await fetch(url, { method: 'POST', body: corpo });
   const json = await resp.json().catch(() => ({}));
   if (!resp.ok || json.error) {
@@ -133,6 +133,8 @@ async function buscarCandidatas(buscas, usadas, permitirPessoas, maximo = 9) {
         if (!permitirPessoas && palavras.some((t) => PESSOAS.includes(t))) continue;
         if (frases.some((t) => NAO_FOTO.includes(t)) || palavras.some((t) => ['illustration', 'render', 'cartoon', 'vector', 'isolated', 'cutout'].includes(t))) continue;
         if (h.imageWidth < 1920 || h.imageHeight < 1080) continue;
+        // PNG no Pixabay é objeto recortado com fundo transparente: no post vira objetos soltos num azul chapado (14/12/2026).
+        if (/\.png(\?|$)/i.test(h.largeImageURL || '')) continue;
         lista.push({ id: h.id, autor: h.user, pagina: h.pageURL, url: h.largeImageURL, previa: h.webformatURL,
           busca: q, tags: h.tags, curtidas: h.likes, downloads: h.downloads, largura: h.imageWidth, altura: h.imageHeight,
           escolha_editores: !!extra.editors_choice });
@@ -480,6 +482,25 @@ async function testar() {
   log(`Tudo certo. Se quiser fixar o ID, crie a variável IG_USER_ID = ${igId}.`);
 }
 
+// Apaga o post já publicado do horário <slot> da fila de hoje e publica de novo, com a foto_fixa atual
+// (usado quando a arte saiu ruim; pedido explícito do Patrick, 14/12/2026). Curtidas e comentários do post antigo se perdem.
+async function refazer(slot) {
+  const data = hojeSP();
+  const arqFila = path.join(DADOS, 'fila', `${data}.json`);
+  const fila = lerJSON(arqFila, null);
+  const post = fila && fila.posts.find((p) => p.slot === slot);
+  if (!post || !post.media_id) throw new Error(`Não há post publicado no horário ${slot} de ${data}.`);
+  if (!post.foto_fixa) throw new Error('Grave a nova foto_fixa na fila antes de refazer.');
+  log(`Apagando o post ${post.permalink} (media ${post.media_id})…`);
+  await graph('DELETE', `/${post.media_id}`);
+  post.refeito = [...(post.refeito || []), { media_id: post.media_id, permalink: post.permalink, foto: post.foto, apagado_em: agoraSP() }];
+  delete post.media_id; delete post.permalink; delete post.publicado_em;
+  post.status = 'pendente';
+  gravarJSON(arqFila, fila);
+  salvarNoBranch(`Instagram ${data} horário ${slot}: post antigo apagado`);
+  await publicar(slot);
+}
+
 // ---------- entrada ----------
 const [acao, arg] = process.argv.slice(2);
 try {
@@ -487,6 +508,7 @@ try {
   else if (acao === 'previa') await previa(arg || undefined);
   else if (acao === 'testar') await testar();
   else if (acao === 'candidatos') await candidatos();
+  else if (acao === 'refazer') await refazer(Number(arg));
   else { console.error('Uso: node publicar.mjs publicar <1|2|3> | previa [data] | testar | candidatos'); process.exit(2); }
 } catch (e) {
   console.error('[instagram] ERRO:', e.message);
