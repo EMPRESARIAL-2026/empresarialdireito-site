@@ -75,7 +75,16 @@ a:focus-visible{outline:2px solid #C4FF00;outline-offset:3px}
 .vh{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:900px){.pg{padding:40px 20px 8px}}
 
-.nw-chips{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 8px}
+.nw-fil{position:relative;margin:28px 0 8px}
+.nw-chips{display:flex;flex-wrap:nowrap;gap:10px;overflow-x:auto;scroll-behavior:smooth;scrollbar-width:none;padding:2px 0 4px}
+.nw-chips::-webkit-scrollbar{display:none}
+.nw-chips>*{flex:none;white-space:nowrap}
+.nw-seta{position:absolute;top:0;bottom:2px;z-index:2;display:flex;align-items:center;width:64px;border:0;padding:0;cursor:pointer;color:#001250;font:inherit}
+.nw-seta[hidden]{display:none}
+.nw-seta svg{width:38px;height:38px;padding:9px;border-radius:50%;background:#fff;border:1.5px solid #C9CDD8;box-sizing:border-box;flex:none}
+.nw-seta:hover svg{border-color:#001250;background:#001250;color:#fff}
+.nw-seta-e{left:0;justify-content:flex-start;background:linear-gradient(90deg,#fff 55%,rgba(255,255,255,0))}
+.nw-seta-d{right:0;justify-content:flex-end;background:linear-gradient(270deg,#fff 55%,rgba(255,255,255,0))}
 .nw-chip{font:inherit;font-size:15px;font-weight:600;color:#001250;background:#fff;border:1.5px solid #C9CDD8;border-radius:999px;padding:9px 18px;cursor:pointer}
 .nw-chip[aria-pressed="true"]{background:#001250;border-color:#001250;color:#fff}
 .nw-list{list-style:none;margin:0;padding:0;font-family:"Hanken Grotesk",system-ui,sans-serif}
@@ -120,7 +129,7 @@ html{scroll-behavior:smooth}
 .pg-top>div:first-child>p,.pg-top>div:first-child>.top-sub{flex:1 1 auto;max-width:760px;position:relative;top:calc(clamp(40px, 4.6vw, 60px) * 0.09)}
 @media (max-width:900px){.pg-top>div:first-child{flex-direction:column;align-items:flex-start;row-gap:12px}.pg-top>div:first-child>p,.pg-top>div:first-child>.top-sub{top:0}}
 
-@media (max-width:640px){.nw-chips{flex-wrap:nowrap !important;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-left:-20px !important;margin-right:-20px !important;padding:2px 20px 4px !important;scroll-padding-left:20px}.nw-chips::-webkit-scrollbar{display:none}.nw-chips>*{flex:none;white-space:nowrap}}
+@media (max-width:640px){.nw-chips{-webkit-overflow-scrolling:touch;margin-left:-20px !important;margin-right:-20px !important;padding:2px 20px 4px !important;scroll-padding-left:20px}.nw-seta{width:52px}.nw-seta-e{margin-left:-20px}.nw-seta-d{margin-right:-20px}.nw-seta svg{width:34px;height:34px;padding:8px}}
 </style>
 <meta property="og:site_name" content="Empresarial Direito">
 <meta property="og:locale" content="pt_BR">
@@ -189,7 +198,7 @@ html{scroll-behavior:smooth}
   </header>
 <main class="pg">
 <div class="pg-top"><div><h1>Notícias</h1><p>As principais notícias sobre Direito Empresarial e o mundo corporativo, atualizadas de manhã, à tarde e à noite. Cada notícia traz um resumo e o link para a fonte original.</p></div></div>
-{% endraw %}{% if pagination.pageNumber == 0 %}<div class="nw-chips" role="group" aria-label="Filtrar notícias por tema"><button type="button" class="nw-chip" data-f="todas" aria-pressed="true">Todas</button>{% for t in site.temasNoticiasLista %}<button type="button" class="nw-chip" data-f="{{ t.slug }}" aria-pressed="false">{{ t.nome }}</button>{% endfor %}</div>{% endif %}
+{% endraw %}{% if pagination.pageNumber == 0 %}<div class="nw-fil"><button type="button" class="nw-seta nw-seta-e" aria-label="Ver temas anteriores" tabindex="-1" hidden><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg></button><div class="nw-chips" role="group" aria-label="Filtrar notícias por tema"><button type="button" class="nw-chip" data-f="todas" aria-pressed="true">Todas</button>{% for t in site.temasNoticiasLista %}<button type="button" class="nw-chip" data-f="{{ t.slug }}" aria-pressed="false">{{ t.nome }}</button>{% endfor %}</div><button type="button" class="nw-seta nw-seta-d" aria-label="Ver mais temas" tabindex="-1" hidden><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button></div>{% endif %}
 <ul class="nw-list" id="nw-list">{% for n in lista %}<li class="nw-item" data-tema="{{ n.temaSlug }}"><a href="{{ n.link }}" target="_blank" rel="noopener">
 <time class="nw-when" datetime="{{ n.iso }}"><b>{{ n.dateShort }}</b>{% if n.hora %}<span>{{ n.hora }}</span>{% endif %}</time>
 <span><span class="nw-meta"><span class="nw-k">{{ n.tema }}</span><span>{{ n.source }}</span></span>
@@ -202,6 +211,18 @@ html{scroll-behavior:smooth}
 </main>
 <footer class="af"><div class="af-in"><span class="af-l"><span>© 2026 Empresarial Direito</span><a href="politica-de-privacidade.html">Política de privacidade</a></span><span class="af-l"><a href="mailto:empresarialdireitoblog@gmail.com">empresarialdireitoblog@gmail.com</a><a href="https://www.instagram.com/empresarial.direito/" target="_blank" rel="noopener">@empresarial.direito</a></span></div></footer>
 <script>
+(function(){
+  var row=document.querySelector('.nw-chips'), se=document.querySelector('.nw-seta-e'), sd=document.querySelector('.nw-seta-d');
+  if(!row || !se || !sd) return;
+  var atualiza=function(){ var max=row.scrollWidth-row.clientWidth; se.hidden=row.scrollLeft<=4; sd.hidden=row.scrollLeft>=max-4; };
+  var anda=function(dir){ row.scrollBy({left:dir*Math.max(160,row.clientWidth*0.7),behavior:'smooth'}); };
+  se.addEventListener('click',function(){ anda(-1); }); sd.addEventListener('click',function(){ anda(1); });
+  row.addEventListener('scroll',atualiza,{passive:true}); window.addEventListener('resize',atualiza);
+  row.addEventListener('click',function(e){ var c=e.target.closest&&e.target.closest('.nw-chip'); if(c) c.scrollIntoView({block:'nearest',inline:'nearest',behavior:'smooth'}); });
+  row.addEventListener('focusin',function(e){ if(e.target.classList.contains('nw-chip')) e.target.scrollIntoView({block:'nearest',inline:'nearest'}); });
+  window.addEventListener('load',function(){ var a=row.querySelector('.nw-chip[aria-pressed="true"]'); if(a && a.getAttribute('data-f')!=='todas') a.scrollIntoView({block:'nearest',inline:'center'}); atualiza(); });
+  atualiza();
+})();
 (function(){
   var list=document.getElementById('nw-list'), more=document.getElementById('nw-more'), btn=document.getElementById('nw-more-b'), empty=document.getElementById('nw-empty'), status=document.getElementById('nw-status');
   var chips=[].slice.call(document.querySelectorAll('.nw-chip'));
