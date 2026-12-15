@@ -1,0 +1,28 @@
+{
+  "data": "2026-12-15",
+  "slot": 3,
+  "assinatura": "[[\"airplane propeller close up\",\"small aircraft hangar\",\"airplane cockpit\"],\"Faltou um documento do avião, mas STJ decide que a venda <em>não se desfaz</em>\",\"Contratos e arbitragem\",null,null]",
+  "buscas": [
+    "airplane propeller close up",
+    "small aircraft hangar",
+    "airplane cockpit"
+  ],
+  "gerado_em": "2026-12-15 06:45",
+  "candidatas": [
+    {
+      "n": 1,
+      "id": 5735867,
+      "autor": "SayAgainSally",
+      "pagina": "https://pixabay.com/photos/airplane-aircraft-aircraft-propeller-5735867/",
+      "url": "https://pixabay.com/get/g9a01c9bf55d45a5cd20a6c854861c8e781e5ef429118b7c332d54cc417837b0a3ba382513a1fcf4ff9a9e5d21852ff5cd85d4db50d43b9877d90c975fbac8324_1280.jpg",
+      "previa": "https://pixabay.com/get/g6139093e8f9cb5539087d9ffbaa3751090429ce7bcb26ff609524f289b8f87c514ce0df004f52692f336c2af5f9bec2c96d025b1b5c746c6ec2f004afd080a60_640.jpg",
+      "busca": "airplane propeller close up",
+      "tags": "airplane, aircraft, aircraft propeller, plane, cessna plane, aviation, closeup",
+      "curtidas": 4,
+      "downloads": 1022,
+      "largura": 3888,
+      "altura": 2592,
+      "escolha_editores": false
+    }
+  ]
+}
