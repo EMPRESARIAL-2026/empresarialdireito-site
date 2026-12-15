@@ -20,12 +20,18 @@
         "raizen",
         "credores"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 439880,
         "autor": "JamesDeMers",
         "pagina": "https://pixabay.com/photos/sugarcane-cane-field-raw-sugar-crop-439880/",
         "url": "https://pixabay.com/get/gae73f35344295d602202a06f7acaecc011753bcc606f227c875fe4a563423aece18c3343bd2a22eb1396b89bf9d7e13e306bbc21b64bf9dd67023ca1f02791c4_1280.jpg",
+        "busca": "sugarcane plantation"
+      },
+      "foto": {
+        "id": 439880,
+        "autor": "JamesDeMers",
+        "pagina": "https://pixabay.com/photos/sugarcane-cane-field-raw-sugar-crop-439880/",
         "busca": "sugarcane plantation"
       }
     },
