@@ -93,7 +93,7 @@
         "stf",
         "jornadadetrabalho"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "revisado_em": "2026-12-15 17:40",
       "substituiu": "src/noticias/2026-12-14-stj-afasta-rescisao-venda-aviao-documento.md",
       "foto_fixa": {
@@ -108,7 +108,10 @@
         "autor": "Ralphs_Fotos",
         "pagina": "https://pixabay.com/photos/milling-cutters-metal-shavings-tool-3738903/",
         "busca": "workshop tools"
-      }
+      },
+      "media_id": "18054457925819807",
+      "permalink": "https://www.instagram.com/p/Dg_HznwCVuq/",
+      "publicado_em": "2026-12-15 19:39"
     }
   ]
 }
