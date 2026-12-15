@@ -1,0 +1,66 @@
+{
+  "data": "2026-12-15",
+  "criado_em": "2026-12-15 06:50",
+  "posts": [
+    {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-14-raizen-detalha-novas-dividas-recuperacao-extrajudicial.md",
+      "manchete": "Raízen detalha novas dívidas de <em>R$ 13,7 bilhões</em> e US$ 4,7 bilhões, com vencimentos até 2035",
+      "tema": "Recuperação judicial e falência",
+      "fotos": [
+        "sugar cane field",
+        "sugarcane close up",
+        "ethanol refinery"
+      ],
+      "estilo": "A",
+      "legenda": "Como ficam as novas dívidas da Raízen na recuperação extrajudicial?\n\nA companhia divulgou as condições dos instrumentos previstos no plano: R$ 13,7 bilhões em reais e US$ 4,7 bilhões em dólar, somadas a Raízen S.A. e a Raízen Energia. Na Raízen Energia, as debêntures pagam CDI + 1,25% ao ano, e as incentivadas, IPCA + 9%. Na Raízen S.A., as debêntures pagam CDI + 2,75%. Não há garantias cruzadas entre as duas empresas.\n\nNa prática: os investidores devem receber os novos títulos até 18 de dezembro, e a negociação deve começar até o dia 21. Os juros são semestrais, e os vencimentos ficam entre 2032 e 2035.\n\nFonte: InfoMoney.",
+      "hashtags": [
+        "direitoempresarial",
+        "recuperacaoextrajudicial",
+        "raizen",
+        "credores"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-14-receita-regulamenta-creditos-pis-cofins-compensar-cbs.md",
+      "manchete": "Receita define como usar o saldo de PIS e Cofins para <em>abater a CBS</em>",
+      "tema": "Tributário",
+      "fotos": [
+        "paper stack desk",
+        "binders shelf office",
+        "documents folder"
+      ],
+      "estilo": "A",
+      "legenda": "Sua empresa vai virar o ano com créditos de PIS e Cofins?\n\nA Receita Federal regulamentou, na Instrução Normativa n.º 2.355/2026, o uso do saldo que restar ao fim de 2026 para compensar débitos da própria empresa com a CBS. A regra alcança inclusive créditos que hoje não podem ser ressarcidos nem compensados com outros tributos federais.\n\nNa prática: o pedido é feito pela matriz, um por trimestre e por tributo, e só depois da entrega da EFD-Contribuições de dezembro de 2026. O prazo é de cinco anos, contados do fim do trimestre em que o crédito foi apurado, e o protocolo não suspende a cobrança da CBS.\n\nFonte: Migalhas.",
+      "hashtags": [
+        "direitoempresarial",
+        "reformatributaria",
+        "cbs",
+        "piscofins"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-14-stj-afasta-rescisao-venda-aviao-documento.md",
+      "manchete": "Faltou um documento do avião, mas STJ decide que a venda <em>não se desfaz</em>",
+      "tema": "Contratos e arbitragem",
+      "fotos": [
+        "airplane propeller close up",
+        "small aircraft hangar",
+        "airplane cockpit"
+      ],
+      "estilo": "B",
+      "legenda": "Um documento que faltou é motivo para desfazer a compra de um avião?\n\nPara a maioria da 3ª Turma do STJ, não neste caso. A compradora queria rescindir o contrato e receber o sinal de volta porque não recebeu a caderneta inicial americana, registro de manutenção do fabricante que não é exigido para voar no Brasil. O TJMG tinha dado razão a ela, mas o STJ restabeleceu a sentença que havia negado o pedido: a falha de informação só leva ao fim do contrato quando compromete a utilidade do que foi comprado, o que não ficou provado.\n\nE você, acha que a falta de um documento deveria bastar para desfazer o negócio? Conta aqui nos comentários.\n\nFonte: ConJur.",
+      "hashtags": [
+        "direitoempresarial",
+        "contratos",
+        "stj",
+        "boafe"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
