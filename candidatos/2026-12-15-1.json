@@ -1,12 +1,58 @@
 {
   "data": "2026-12-15",
   "slot": 1,
-  "assinatura": "[[\"sugar cane field\",\"sugarcane close up\",\"ethanol refinery\"],\"Raízen detalha novas dívidas de <em>R$ 13,7 bilhões</em> e US$ 4,7 bilhões, com vencimentos até 2035\",\"Recuperação judicial e falência\",null,null]",
+  "assinatura": "[[\"sugarcane plantation\",\"sugarcane\",\"fuel storage tanks\"],\"Raízen detalha novas dívidas de <em>R$ 13,7 bilhões</em> e US$ 4,7 bilhões, com vencimentos até 2035\",\"Recuperação judicial e falência\",null,null]",
   "buscas": [
-    "sugar cane field",
-    "sugarcane close up",
-    "ethanol refinery"
+    "sugarcane plantation",
+    "sugarcane",
+    "fuel storage tanks"
   ],
-  "gerado_em": "2026-12-15 06:45",
-  "candidatas": []
+  "gerado_em": "2026-12-15 06:47",
+  "candidatas": [
+    {
+      "n": 1,
+      "id": 439880,
+      "autor": "JamesDeMers",
+      "pagina": "https://pixabay.com/photos/sugarcane-cane-field-raw-sugar-crop-439880/",
+      "url": "https://pixabay.com/get/gae73f35344295d602202a06f7acaecc011753bcc606f227c875fe4a563423aece18c3343bd2a22eb1396b89bf9d7e13e306bbc21b64bf9dd67023ca1f02791c4_1280.jpg",
+      "previa": "https://pixabay.com/get/g37403b1b57d8f900fdefcc47d81b263cf490643693c1ff7936421a6d290b3fd24d8809a0a6c3af879f6045b6381b5d5a_640.jpg",
+      "busca": "sugarcane plantation",
+      "tags": "sugarcane, cane field, raw sugar, crop, agriculture, sugarcane plantation, sugar, sweet, farmland, green field, sugarcane, sugarcane, sugarcane, sugarcane, sugarcane",
+      "curtidas": 72,
+      "downloads": 14150,
+      "largura": 4964,
+      "altura": 3053,
+      "escolha_editores": false
+    },
+    {
+      "n": 2,
+      "id": 5015840,
+      "autor": "Capt-M",
+      "pagina": "https://pixabay.com/photos/oil-storage-tank-crude-oil-5015840/",
+      "url": "https://pixabay.com/get/g7a0114c03c90d546435f7f386b5563a0fa4aff9fc78f9976ce0dd53d98a45ce96737acaf6df20c63c61e0ad23ef293c905e360d0c3dc7d40820e47c28d566886_1280.jpg",
+      "previa": "https://pixabay.com/get/gaba62687e785dfee7a9e6162a6daa6286dd034a004eb590067370d7e3015fcd4390176f22d786381cf1834f8e99a30e23822c0ec65a502f476ed8624c050660a_640.jpg",
+      "busca": "fuel storage tanks",
+      "tags": "oil storage tank, crude oil, oil terminal, tank farm, oil refinery, kuwait flag, tower, al ahmadi port, oil industry, fuel oil, jetty, blue farm, blue industry, crude oil, crude oil, crude oil, crude oil, crude oil, oil terminal, tank farm, oil refinery, oil refinery",
+      "curtidas": 24,
+      "downloads": 12070,
+      "largura": 4000,
+      "altura": 1824,
+      "escolha_editores": false
+    },
+    {
+      "n": 3,
+      "id": 21278,
+      "autor": "PublicDomainPictures",
+      "pagina": "https://pixabay.com/photos/tanks-oil-industry-fuel-gas-21278/",
+      "url": "https://pixabay.com/get/g48fb65d762a6eb25f5f345c53cbe87899ebacb6acd8db230ade518c04a55eddd93aa0d59bd9dc7e28695b79d5d6a9586_1280.jpg",
+      "previa": "https://pixabay.com/get/g12e96b76de3bf763346e0e815401104ade9ff37518cb1d3934edb9af24476de3bd7f2b6d7cefb9c2ec0e0870563dc1a8_640.jpg",
+      "busca": "fuel storage tanks",
+      "tags": "tanks, oil, industry, fuel, gas, industrial, refinery, factory, storage, blue industry, gas, refinery, refinery, refinery, refinery, refinery",
+      "curtidas": 8,
+      "downloads": 5329,
+      "largura": 2931,
+      "altura": 2636,
+      "escolha_editores": false
+    }
+  ]
 }

@@ -1,28 +1,88 @@
 {
   "data": "2026-12-15",
   "slot": 3,
-  "assinatura": "[[\"airplane propeller close up\",\"small aircraft hangar\",\"airplane cockpit\"],\"Faltou um documento do avião, mas STJ decide que a venda <em>não se desfaz</em>\",\"Contratos e arbitragem\",null,null]",
+  "assinatura": "[[\"propeller aircraft\",\"cockpit\",\"airplane wing\"],\"Faltou um documento do avião, mas STJ decide que a venda <em>não se desfaz</em>\",\"Contratos e arbitragem\",null,null]",
   "buscas": [
-    "airplane propeller close up",
-    "small aircraft hangar",
-    "airplane cockpit"
+    "propeller aircraft",
+    "cockpit",
+    "airplane wing"
   ],
-  "gerado_em": "2026-12-15 06:45",
+  "gerado_em": "2026-12-15 06:47",
   "candidatas": [
     {
       "n": 1,
-      "id": 5735867,
-      "autor": "SayAgainSally",
-      "pagina": "https://pixabay.com/photos/airplane-aircraft-aircraft-propeller-5735867/",
-      "url": "https://pixabay.com/get/g9a01c9bf55d45a5cd20a6c854861c8e781e5ef429118b7c332d54cc417837b0a3ba382513a1fcf4ff9a9e5d21852ff5cd85d4db50d43b9877d90c975fbac8324_1280.jpg",
-      "previa": "https://pixabay.com/get/g6139093e8f9cb5539087d9ffbaa3751090429ce7bcb26ff609524f289b8f87c514ce0df004f52692f336c2af5f9bec2c96d025b1b5c746c6ec2f004afd080a60_640.jpg",
-      "busca": "airplane propeller close up",
-      "tags": "airplane, aircraft, aircraft propeller, plane, cessna plane, aviation, closeup",
-      "curtidas": 4,
-      "downloads": 1022,
+      "id": 5430378,
+      "autor": "schauhi",
+      "pagina": "https://pixabay.com/photos/flyer-flying-aircraft-sky-5430378/",
+      "url": "https://pixabay.com/get/g07038e22b130c8c39538fa7809e922347c75e5d9447e0aa0e7079ec985ed8a2c47a04899fb45c8759597dd0564d19315e3f31a19770f677912bd6a2bb01a8ac6_1280.jpg",
+      "previa": "https://pixabay.com/get/gd9bd3515feb138e2e91080e34149592851d00af21ea5d2bb324a74c70876dafa0cde4b84ba1931592b1e3029c22333bfe0c712a68927e8654391d607d1164167_640.jpg",
+      "busca": "propeller aircraft",
+      "tags": "flyer, nature, flying, aircraft, sky, vacations, travel, aviation, propeller plane",
+      "curtidas": 58,
+      "downloads": 36232,
+      "largura": 3147,
+      "altura": 1825,
+      "escolha_editores": true
+    },
+    {
+      "n": 2,
+      "id": 2795557,
+      "autor": "cocoparisienne",
+      "pagina": "https://pixabay.com/photos/double-decker-plane-mountains-fog-2795557/",
+      "url": "https://pixabay.com/get/g66a3353c1d95fff7ceb5a0f1fc6773071622c5f582f848f3553bdc2c15cbc4cf71d14e7f66425ca223549706378be1ae8127eea4b3b714800cec3e03080bcabe_1280.jpg",
+      "previa": "https://pixabay.com/get/g2267cbb4f64e4035cbb8cb6f4e70edf87a865aa03313edcd56667cf76e3709736dc89bf90144fb02cfdc9a96199592e15c7ba2352256da5b7fc0ac850e1102ec_640.jpg",
+      "busca": "propeller aircraft",
+      "tags": "double decker, plane, mountains, fog, heaven, clouds, planes, antique car, flying, propeller, small planes, light aircraft, landscape, summit, nature, top",
+      "curtidas": 789,
+      "downloads": 262589,
+      "largura": 3616,
+      "altura": 2030,
+      "escolha_editores": true
+    },
+    {
+      "n": 3,
+      "id": 1499171,
+      "autor": "garten-gg",
+      "pagina": "https://pixabay.com/photos/aircraft-propeller-wings-flight-1499171/",
+      "url": "https://pixabay.com/get/gfcd58237e0a1709c4b41b11366d2c761ea5db7f1f815a71311f65fdfbc926176852844c0ee6970a98455c41b0702d73da6e2a660666ce86eec7bc22b17fbf4c9_1280.jpg",
+      "previa": "https://pixabay.com/get/g6185779e7e6e3f33cd183727d63847ae8c79de86eb925c9ab5ce1cb3f8e36b0b7b173c35938a84ff01a88f714cfdb776f58978abe6c4b67da0718cd8c3e93237_640.jpg",
+      "busca": "propeller aircraft",
+      "tags": "aircraft, propeller, wings, flight, flying, flying plane, airplane, biplane, small plane, clouds, nature, sky, double decker, antonov, propeller plane, oldtimer, m17, old, adventure, travel, aviation",
+      "curtidas": 631,
+      "downloads": 183835,
+      "largura": 9620,
+      "altura": 2884,
+      "escolha_editores": true
+    },
+    {
+      "n": 4,
+      "id": 1813731,
+      "autor": "cocoparisienne",
+      "pagina": "https://pixabay.com/photos/aircraft-double-decker-biplane-1813731/",
+      "url": "https://pixabay.com/get/gbad828c56fd4476f4661ac4ba4f7bc749da10caf44728c954864c2c484f5cedcb309538179cd64878d6729952f3b95b57b229db72574bef6fa07d39c84e5bf00_1280.jpg",
+      "previa": "https://pixabay.com/get/g419dad48a0ef89bf466b858cfd702459952969bc8930465d7d40e8281231248216ae8df3567e294f6c59d06560d5b1739b04f792bc3f1d820c4b3b05abc3ff00_640.jpg",
+      "busca": "propeller aircraft",
+      "tags": "aircraft, nature, double decker, biplane, flight, silhouettes, clouds, sky, plane, airplane, small plane, flying plane, propeller plane, flying, aviation, weather, storm, cumulus, dark clouds, atmosphere, cumulus clouds, sunbeam, backlighting",
+      "curtidas": 641,
+      "downloads": 179809,
+      "largura": 3454,
+      "altura": 2366,
+      "escolha_editores": true
+    },
+    {
+      "n": 5,
+      "id": 9478129,
+      "autor": "Bluesnap",
+      "pagina": "https://pixabay.com/photos/harvard-pilot-adjusting-oxygen-mask-9478129/",
+      "url": "https://pixabay.com/get/g0e8cc8b48497dfb770da95cc5b3ef1fa40172003ea1e387d79e22f39c09c4aca038e82451750ac62e8e6ef7bdc7f61317fecd72d2529743e9ddeeb04e9c7c1a7_1280.jpg",
+      "previa": "https://pixabay.com/get/g87501d65e9ea2ee855a5e846d2d2b640f65e13a1ed8f13e9e8ec698e2241a86dbec4eed690164db2c51dc8c9935942945243d4598d740a2442d0d7f3b06f1da7_640.jpg",
+      "busca": "cockpit",
+      "tags": "harvard pilot, adjusting oxygen mask, flying suit, cockpit, preparing for takeoff, south african air force museum, aviation",
+      "curtidas": 67,
+      "downloads": 22498,
       "largura": 3888,
       "altura": 2592,
-      "escolha_editores": false
+      "escolha_editores": true
     }
   ]
 }
