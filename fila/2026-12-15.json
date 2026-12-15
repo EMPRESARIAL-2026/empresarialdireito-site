@@ -20,7 +20,14 @@
         "raizen",
         "credores"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 439880,
+        "autor": "JamesDeMers",
+        "pagina": "https://pixabay.com/photos/sugarcane-cane-field-raw-sugar-crop-439880/",
+        "url": "https://pixabay.com/get/gae73f35344295d602202a06f7acaecc011753bcc606f227c875fe4a563423aece18c3343bd2a22eb1396b89bf9d7e13e306bbc21b64bf9dd67023ca1f02791c4_1280.jpg",
+        "busca": "sugarcane plantation"
+      }
     },
     {
       "slot": 2,
@@ -40,7 +47,14 @@
         "cbs",
         "piscofins"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 626334,
+        "autor": "422737",
+        "pagina": "https://pixabay.com/photos/folder-federal-folder-filing-626334/",
+        "url": "https://pixabay.com/get/gf34639ad488dcccf91cf663e2c55350de43899176f5cf4aa0b04a1752986ed687c7d5d95e4e208515654ba7a92613ff84be01ad693dc2058f618622708beb18f_1280.jpg",
+        "busca": "file folders"
+      }
     },
     {
       "slot": 3,
@@ -60,7 +74,14 @@
         "stj",
         "boafe"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 1499171,
+        "autor": "garten-gg",
+        "pagina": "https://pixabay.com/photos/aircraft-propeller-wings-flight-1499171/",
+        "url": "https://pixabay.com/get/gfcd58237e0a1709c4b41b11366d2c761ea5db7f1f815a71311f65fdfbc926176852844c0ee6970a98455c41b0702d73da6e2a660666ce86eec7bc22b17fbf4c9_1280.jpg",
+        "busca": "propeller aircraft"
+      }
     }
   ]
 }
