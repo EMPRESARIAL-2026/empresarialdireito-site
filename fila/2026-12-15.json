@@ -20,7 +20,7 @@
         "raizen",
         "credores"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 439880,
         "autor": "JamesDeMers",
@@ -33,7 +33,10 @@
         "autor": "JamesDeMers",
         "pagina": "https://pixabay.com/photos/sugarcane-cane-field-raw-sugar-crop-439880/",
         "busca": "sugarcane plantation"
-      }
+      },
+      "media_id": "18081778787757347",
+      "permalink": "https://www.instagram.com/p/Dg-AM3BD6Vt/",
+      "publicado_em": "2026-12-15 09:14"
     },
     {
       "slot": 2,
