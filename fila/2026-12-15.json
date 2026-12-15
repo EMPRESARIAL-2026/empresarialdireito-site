@@ -95,7 +95,14 @@
       ],
       "status": "pendente",
       "revisado_em": "2026-12-15 17:40",
-      "substituiu": "src/noticias/2026-12-14-stj-afasta-rescisao-venda-aviao-documento.md"
+      "substituiu": "src/noticias/2026-12-14-stj-afasta-rescisao-venda-aviao-documento.md",
+      "foto_fixa": {
+        "id": 3738903,
+        "autor": "Ralphs_Fotos",
+        "pagina": "https://pixabay.com/photos/milling-cutters-metal-shavings-tool-3738903/",
+        "url": "https://pixabay.com/get/gb85b03c4ac21281765fb3246a7edd66e0d9daa817b3e95b43507a1338a49b598dea41e4bb69cb5e59941d3d1ac04e9a82552cc47888aa8f10c940f87848e1c38_1280.jpg",
+        "busca": "workshop tools"
+      }
     }
   ]
 }
