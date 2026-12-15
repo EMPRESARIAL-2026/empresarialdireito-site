@@ -56,12 +56,18 @@
         "cbs",
         "piscofins"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 626334,
         "autor": "422737",
         "pagina": "https://pixabay.com/photos/folder-federal-folder-filing-626334/",
         "url": "https://pixabay.com/get/gf34639ad488dcccf91cf663e2c55350de43899176f5cf4aa0b04a1752986ed687c7d5d95e4e208515654ba7a92613ff84be01ad693dc2058f618622708beb18f_1280.jpg",
+        "busca": "file folders"
+      },
+      "foto": {
+        "id": 626334,
+        "autor": "422737",
+        "pagina": "https://pixabay.com/photos/folder-federal-folder-filing-626334/",
         "busca": "file folders"
       }
     },
