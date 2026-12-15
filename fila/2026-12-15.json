@@ -76,30 +76,26 @@
     },
     {
       "slot": 3,
-      "noticia": "src/noticias/2026-12-14-stj-afasta-rescisao-venda-aviao-documento.md",
-      "manchete": "Faltou um documento do avião, mas STJ decide que a venda <em>não se desfaz</em>",
-      "tema": "Contratos e arbitragem",
+      "noticia": "src/noticias/2026-12-15-stf-maioria-manter-reducao-jornada-escala-6x1.md",
+      "manchete": "STF forma maioria para manter a redução da jornada a <em>42 horas</em> nesta quarta (16)",
+      "tema": "Trabalhista",
       "fotos": [
-        "propeller aircraft",
-        "cockpit",
-        "airplane wing"
+        "time clock factory",
+        "industrial workshop machinery",
+        "office desk morning light"
       ],
       "estilo": "B",
-      "legenda": "Um documento que faltou é motivo para desfazer a compra de um avião?\n\nPara a maioria da 3ª Turma do STJ, não neste caso. A compradora queria rescindir o contrato e receber o sinal de volta porque não recebeu a caderneta inicial americana, registro de manutenção do fabricante que não é exigido para voar no Brasil. O TJMG tinha dado razão a ela, mas o STJ restabeleceu a sentença que havia negado o pedido: a falha de informação só leva ao fim do contrato quando compromete a utilidade do que foi comprado, o que não ficou provado.\n\nE você, acha que a falta de um documento deveria bastar para desfazer o negócio? Conta aqui nos comentários.\n\nFonte: ConJur.",
+      "legenda": "Como a sua empresa vai organizar a jornada de 42 horas?\n\nO STF formou maioria nesta terça-feira (15) contra o adiamento da emenda que acaba com a escala 6x1: seis ministros votaram por manter o início da transição em 16 de dezembro, quando o limite semanal cai de 44 para 42 horas. Pelo voto do relator, Flávio Dino, sem acordo ou convenção coletiva, a empresa pode distribuir as 42 horas em cinco jornadas de até 8h24, sem hora extra pelos 24 minutos. A sessão virtual vai até as 23h59 de hoje.\n\nE você, prefere cinco jornadas de 8h24 ou uma distribuição diferente, negociada com o sindicato? Conta aqui nos comentários.\n\nFonte: ConJur.",
       "hashtags": [
         "direitoempresarial",
-        "contratos",
-        "stj",
-        "boafe"
+        "direitotrabalhista",
+        "escala6x1",
+        "stf",
+        "jornadadetrabalho"
       ],
       "status": "pendente",
-      "foto_fixa": {
-        "id": 1499171,
-        "autor": "garten-gg",
-        "pagina": "https://pixabay.com/photos/aircraft-propeller-wings-flight-1499171/",
-        "url": "https://pixabay.com/get/gfcd58237e0a1709c4b41b11366d2c761ea5db7f1f815a71311f65fdfbc926176852844c0ee6970a98455c41b0702d73da6e2a660666ce86eec7bc22b17fbf4c9_1280.jpg",
-        "busca": "propeller aircraft"
-      }
+      "revisado_em": "2026-12-15 17:40",
+      "substituiu": "src/noticias/2026-12-14-stj-afasta-rescisao-venda-aviao-documento.md"
     }
   ]
 }
