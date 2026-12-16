@@ -6,7 +6,7 @@ permalink: materiais.html
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Materiais | Empresarial Direito</title>
+<title>Materiais: Lei Seca Esquematizada | Empresarial Direito</title>
 <link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="Coleção Lei Seca Esquematizada, da Empresarial Direito: o texto da lei com notas na margem, esquemas, jurisprudência dos tribunais superiores e questões de prova. Em breve.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -191,61 +191,139 @@ html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){.dd>a svg{transition:none}}
 </style>
 <style>
-.pg{overflow-x:clip}
-.mt-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:center;margin-top:56px}
-.mt-tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:#001250;background:#C4FF00;border-radius:999px;padding:6px 14px}
-.mt-tag i{width:8px;height:8px;border-radius:50%;background:#001250;animation:mtp 1.8s ease-in-out infinite}
-@keyframes mtp{50%{opacity:.25}}
-.mt-hero h2{margin:20px 0 0;font-weight:800;font-size:clamp(36px,4.2vw,56px);line-height:1.04;letter-spacing:-0.03em;color:#001250}
-.mt-hero h2 small{display:block;font-size:18px;font-weight:700;letter-spacing:0;color:#017A70;margin-bottom:10px}
-.mt-lede{margin:22px 0 0;font-size:19px;line-height:1.6;color:#3E4868;max-width:560px}
-.mt-itens{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:14px;max-width:560px}
-.mt-itens li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;font-size:16.5px;line-height:1.5;color:#3E4868}
-.mt-itens li svg{margin-top:2px;color:#017A70}
-.mt-itens b{color:#001250}
-.mt-autores{margin:26px 0 0;font-size:15px;line-height:1.6;color:#5B6480}
-.mt-autores b{color:#001250}
-.mt-av{margin-top:32px;padding:26px 28px;border:1.5px solid #E4E4E4;border-radius:10px;max-width:560px;background:#fff}
-.mt-av h3{margin:0;font-size:19px;font-weight:800;color:#001250}
-.mt-av p.mt-av-s{margin:6px 0 16px;font-size:15.5px;line-height:1.55;color:#5B6480}
-.mt-row{display:flex;gap:10px}
-.mt-row input{flex:1;min-width:0;height:50px;padding:0 16px;font:inherit;font-size:16px;border:1.5px solid #C9CDD8;border-radius:6px;color:#001250}
-.mt-row input:focus{outline:none;border-color:#001250;box-shadow:0 0 0 3px rgba(0,18,80,.12)}
-.mt-row button{height:50px;padding:0 22px;border:0;border-radius:6px;background:#001250;color:#fff;font:inherit;font-weight:700;font-size:15.5px;cursor:pointer;white-space:nowrap}
-.mt-row button:hover{background:#017A70}
-.mt-err{margin:10px 0 0;font-size:14px;color:#B42318}
-.mt-help{margin:10px 0 0;font-size:13.5px;line-height:1.5;color:#7A8299}
-.mt-ok{margin:0;font-size:16px;line-height:1.55;color:#001250}
-.mt-ok b{display:block;font-size:19px;margin-bottom:4px}
-/* página ilustrativa */
-.mt-fig{margin:0;position:relative}
-.mt-pg{position:relative;background:#fff;border-radius:6px;box-shadow:0 30px 60px -20px rgba(0,18,80,.28),0 0 0 1px #E4E4E4;padding:34px 30px 30px;transform:rotate(1.2deg);font-family:"Source Serif 4",Georgia,serif}
-.mt-stack{position:relative;isolation:isolate}
-.mt-stack::before{content:"";position:absolute;inset:14px -10px -10px 18px;z-index:-1;background:#F1F2F5;border-radius:6px;box-shadow:0 0 0 1px #E4E4E4;transform:rotate(-2.2deg)}
-.mt-pg-h{display:flex;justify-content:space-between;font-family:"Hanken Grotesk",system-ui,sans-serif;font-size:11px;font-weight:700;letter-spacing:.02em;color:#8A91A8;padding-bottom:12px;border-bottom:1px solid #E4E4E4}
-.mt-pg-g{display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:20px;margin-top:18px}
-.mt-art{font-size:15px;line-height:1.62;color:#1C2440}
-.mt-art b{font-family:"Hanken Grotesk",system-ui,sans-serif;color:#001250}
-.mt-art mark{background:linear-gradient(transparent 55%,#C4FF00 55%,#C4FF00 92%,transparent 92%);color:inherit}
-.mt-nota{font-family:"Hanken Grotesk",system-ui,sans-serif;font-size:11.5px;line-height:1.45;color:#3E4868;border-left:2.5px solid #017A70;padding:2px 0 2px 10px;margin-bottom:14px}
-.mt-nota b{display:block;font-size:10.5px;color:#017A70;margin-bottom:3px}
+.mt{overflow-x:clip}
+.mt-in{max-width:1244px;margin:0 auto;padding:0 32px}
+/* abertura */
+.mt-hero{position:relative;background:#001250;color:#fff;overflow:hidden;isolation:isolate}
+.mt-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 70% at 78% 45%,rgba(1,122,112,.45),transparent 70%),radial-gradient(40% 50% at 12% 110%,rgba(196,255,0,.10),transparent 70%),repeating-linear-gradient(180deg,rgba(255,255,255,.035) 0 1px,transparent 1px 36px)}
+.mt-hero-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:56px;align-items:center;padding-top:88px;padding-bottom:96px}
+.mt-crumb{margin:0;font-size:15px;font-weight:600;color:rgba(255,255,255,.7)}
+.mt-crumb a{color:inherit;text-decoration:none}
+.mt-crumb a:hover{color:#fff}
+.mt-crumb span{margin:0 8px;opacity:.5}
+.mt-k{display:inline-flex;align-items:center;gap:9px;margin:26px 0 0;font-size:14px;font-weight:700;color:#C4FF00}
+.mt-k i{width:8px;height:8px;border-radius:50%;background:#C4FF00;box-shadow:0 0 0 0 rgba(196,255,0,.6);animation:mtPulse 2.2s ease-out infinite}
+@keyframes mtPulse{0%{box-shadow:0 0 0 0 rgba(196,255,0,.55)}80%,100%{box-shadow:0 0 0 10px rgba(196,255,0,0)}}
+.mt-h{margin:16px 0 0;font-weight:800;font-size:clamp(48px,6.2vw,92px);line-height:.98;letter-spacing:-0.04em}
+.mt-h .w{display:inline-block;animation:mtUp .9s cubic-bezier(.2,.7,.2,1) both}
+.mt-h .w:nth-child(2){animation-delay:.08s}.mt-h .w3{animation-delay:.18s}
+.mt-h .w3{position:relative}
+.mt-h .w3 svg{position:absolute;left:-2%;bottom:-.16em;width:104%;height:.32em;overflow:visible}
+.mt-h .w3 path{fill:none;stroke:#C4FF00;stroke-width:7;stroke-linecap:round;stroke-dasharray:640;stroke-dashoffset:640;animation:mtDraw 1.1s .75s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes mtUp{from{opacity:0;transform:translateY(.45em)}to{opacity:1;transform:none}}
+@keyframes mtDraw{to{stroke-dashoffset:0}}
+.mt-lede{margin:34px 0 0;font-size:clamp(18px,1.5vw,21px);line-height:1.6;color:rgba(255,255,255,.82);max-width:520px;animation:mtUp .9s .3s cubic-bezier(.2,.7,.2,1) both}
+.mt-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px;animation:mtUp .9s .4s cubic-bezier(.2,.7,.2,1) both}
+.mt-b1,.mt-b2{display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 26px;border-radius:6px;font-weight:700;font-size:16px;text-decoration:none;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.mt-b1{background:#C4FF00;color:#001250}
+.mt-b1:hover{background:#fff;transform:translateY(-1px)}
+.mt-b2{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+.mt-b2:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.mt-b1:focus-visible,.mt-b2:focus-visible{outline:3px solid #C4FF00;outline-offset:3px}
+/* página que se esquematiza */
+.mt-demo{perspective:1400px}
+.mt-tilt{position:relative;transform:rotateX(var(--rx,4deg)) rotateY(var(--ry,-7deg));transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1);animation:mtIn 1.1s .25s cubic-bezier(.2,.7,.2,1) both}
+@keyframes mtIn{from{opacity:0;transform:rotateX(14deg) rotateY(-18deg) translateY(30px)}}
+.mt-tilt::before{content:"";position:absolute;inset:18px -16px -16px 22px;border-radius:8px;background:#E9EBF2;transform:translateZ(-40px) rotate(-2.5deg);box-shadow:0 0 0 1px rgba(0,18,80,.08)}
+.mt-pg{position:relative;background:#fff;border-radius:8px;padding:30px 30px 28px;color:#1C2440;box-shadow:0 50px 90px -30px rgba(0,0,0,.6),0 0 0 1px rgba(0,18,80,.06);min-height:430px;display:flex;flex-direction:column;transition:opacity .45s}
+.mt-pg.out{opacity:0}
+.mt-pg-h{display:flex;justify-content:space-between;gap:12px;font-size:11.5px;font-weight:700;color:#8A91A8;padding-bottom:12px;border-bottom:1px solid #E4E4E4}
+.mt-pg-h b{color:#017A70;transition:opacity .4s}
+.mt-pg-g{display:grid;grid-template-columns:minmax(0,1fr) 132px;gap:20px;margin:20px 0 22px}
+.mt-art{margin:0;font-family:"Source Serif 4",Georgia,serif;font-size:16px;line-height:1.66;opacity:0;transform:translateY(8px);transition:opacity .6s,transform .6s}
+.mt-art strong{font-family:"Hanken Grotesk",system-ui,sans-serif;font-weight:800;color:#001250}
+.mt-art mark{color:inherit;background:linear-gradient(#C4FF00,#C4FF00) no-repeat 0 82%/0% 42%;transition:background-size .9s cubic-bezier(.6,0,.2,1);padding:0 1px}
+.mt-nota{font-size:12px;line-height:1.45;color:#3E4868;border-left:2.5px solid #017A70;padding:2px 0 2px 10px;margin-bottom:16px;opacity:0;transform:translateX(14px);transition:opacity .5s,transform .5s}
+.mt-nota b{display:block;font-size:11px;color:#017A70;margin-bottom:3px}
 .mt-nota.n2{border-color:#001250}.mt-nota.n2 b{color:#001250}
-.mt-box{margin-top:18px;font-family:"Hanken Grotesk",system-ui,sans-serif;background:#F1F2F5;border-radius:6px;padding:14px 16px;font-size:12.5px;line-height:1.5;color:#3E4868}
-.mt-box b{display:block;font-size:11px;color:#001250;margin-bottom:4px}
-.mt-esq{display:flex;align-items:center;gap:6px;margin-top:16px;font-family:"Hanken Grotesk",system-ui,sans-serif;font-size:11.5px;font-weight:700;color:#001250}
-.mt-esq span{border:1.5px solid #001250;border-radius:5px;padding:6px 8px;text-align:center;flex:1}
-.mt-esq span.on{background:#001250;color:#fff}
-.mt-esq svg{flex:none;color:#8A91A8}
-.mt-fig figcaption{margin-top:22px;text-align:center;font-size:13px;color:#8A91A8}
-.mt-mais{margin-top:88px;padding-top:40px;border-top:1px solid #E4E4E4;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.mt-jur{margin-top:auto;background:#F1F2F5;border-radius:6px;padding:14px 16px;font-size:13px;line-height:1.5;color:#3E4868;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.mt-jur b{display:flex;align-items:center;gap:8px;font-size:11.5px;color:#001250;margin-bottom:4px}
+.mt-jur b span{font-size:10px;padding:2px 6px;border-radius:3px;background:#001250;color:#fff}
+.mt-esq{display:flex;align-items:center;gap:6px;margin-top:18px;font-size:12px;font-weight:700;color:#001250}
+.mt-esq span{flex:1;border:1.5px solid #001250;border-radius:5px;padding:7px 6px;text-align:center;opacity:0;transform:scale(.9);transition:opacity .4s,transform .4s,background .4s,color .4s}
+.mt-esq span:first-child{background:#001250;color:#fff}
+.mt-esq svg{flex:none;color:#8A91A8;opacity:0;transition:opacity .3s}
+.mt-pg[data-s="1"] .mt-art,.mt-pg[data-s="2"] .mt-art,.mt-pg[data-s="3"] .mt-art,.mt-pg[data-s="4"] .mt-art,.mt-pg[data-s="5"] .mt-art{opacity:1;transform:none}
+.mt-pg[data-s="2"] mark,.mt-pg[data-s="3"] mark,.mt-pg[data-s="4"] mark,.mt-pg[data-s="5"] mark{background-size:100% 42%}
+.mt-pg[data-s="3"] .mt-nota,.mt-pg[data-s="4"] .mt-nota,.mt-pg[data-s="5"] .mt-nota{opacity:1;transform:none}
+.mt-pg .mt-nota.n2{transition-delay:.35s}
+.mt-pg[data-s="4"] .mt-jur,.mt-pg[data-s="5"] .mt-jur{opacity:1;transform:none}
+.mt-pg[data-s="5"] .mt-esq span,.mt-pg[data-s="5"] .mt-esq svg{opacity:1;transform:none}
+.mt-esq span:nth-of-type(2),.mt-esq svg:nth-of-type(1){transition-delay:.18s}
+.mt-esq span:nth-of-type(3),.mt-esq svg:nth-of-type(2){transition-delay:.36s}
+.mt-esq span:nth-of-type(4),.mt-esq svg:nth-of-type(3){transition-delay:.54s}
+.mt-leg{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:30px 0 0;padding:0;list-style:none}
+.mt-leg li{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:6px 12px;transition:color .4s,border-color .4s,background .4s}
+.mt-leg li i{width:6px;height:6px;border-radius:50%;background:currentColor}
+.mt-leg li.on{color:#fff;border-color:rgba(255,255,255,.45)}
+.mt-leg li.agora{color:#001250;background:#C4FF00;border-color:#C4FF00}
+/* camadas */
+.mt-cam{padding:112px 0 24px}
+.mt-sec-h{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 48px}
+.mt-sec-h h2{margin:0;font-weight:800;font-size:clamp(34px,3.8vw,52px);line-height:1.04;letter-spacing:-0.03em;color:#001250;max-width:620px;text-wrap:balance}
+.mt-sec-h p{margin:0;font-size:18px;line-height:1.6;color:#4B5575;max-width:440px}
+.mt-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:48px}
+.mt-card{border:1.5px solid #E4E4E4;border-radius:10px;padding:22px 22px 26px;background:#fff;transition:border-color .25s,box-shadow .25s,transform .25s}
+.mt-card:hover{border-color:#001250;box-shadow:0 24px 40px -24px rgba(0,18,80,.35);transform:translateY(-3px)}
+.mt-viz{height:112px;border-radius:6px;background:#F5F6F9;padding:16px;display:flex;gap:10px;margin-bottom:22px;overflow:hidden}
+.mt-viz .ls{flex:1;display:flex;flex-direction:column;gap:8px}
+.mt-viz .ls i{height:7px;border-radius:4px;background:#D5D9E4}
+.mt-viz .ls i:nth-child(2){width:92%}.mt-viz .ls i:nth-child(3){width:84%}.mt-viz .ls i:nth-child(4){width:70%}
+.mt-viz .ls i.g{background:#C4FF00}
+.mt-viz .nt{width:34%;border-left:2.5px solid #017A70;display:flex;flex-direction:column;gap:6px;padding-left:8px}
+.mt-viz .nt i{height:6px;border-radius:3px;background:#9FD8D2}
+.mt-viz .nt i:nth-child(2){width:80%}
+.mt-viz .jr{position:relative;flex:1;display:flex;flex-direction:column;gap:8px}
+.mt-viz .jr div{margin-top:4px;background:#fff;border-radius:5px;padding:9px;display:flex;flex-direction:column;gap:6px;box-shadow:0 0 0 1px #E4E4E4}
+.mt-viz .jr div b{font-size:9px;color:#fff;background:#001250;border-radius:3px;padding:1px 5px;align-self:flex-start}
+.mt-viz .jr div i{height:6px;border-radius:3px;background:#D5D9E4}
+.mt-viz .es{flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.mt-viz .es div{display:flex;align-items:center;gap:5px}
+.mt-viz .es span{flex:1;height:22px;border:1.5px solid #001250;border-radius:4px}
+.mt-viz .es span.f{background:#001250}
+.mt-viz .es em{width:8px;height:1.5px;background:#8A91A8}
+.mt-viz .es b{align-self:flex-start;font-size:10px;font-weight:700;color:#001250;background:#C4FF00;border-radius:3px;padding:2px 7px}
+.mt-card h3{margin:0;font-size:19px;font-weight:800;color:#001250}
+.mt-card p{margin:10px 0 0;font-size:15.5px;line-height:1.55;color:#4B5575}
+/* autores */
+.mt-aut{padding:96px 0 0}
+.mt-aut-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center;padding:44px 48px;border-radius:12px;background:#F5F6F9}
+.mt-aut h2{margin:0;font-weight:800;font-size:clamp(28px,2.8vw,38px);line-height:1.1;letter-spacing:-0.02em;color:#001250}
+.mt-aut-g>div>p{margin:12px 0 0;font-size:17px;line-height:1.6;color:#4B5575}
+.mt-aut-g>div>a{display:inline-block;margin-top:16px;font-weight:700;font-size:15px;color:#017A70;text-decoration:none;border-bottom:1.5px solid currentColor}
+.mt-aut ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.mt-aut li{text-align:center;font-size:14.5px;font-weight:700;color:#001250;line-height:1.3}
+.mt-aut li img{display:block;width:84px;height:84px;border-radius:50%;object-fit:cover;margin:0 auto 12px;box-shadow:0 0 0 4px #fff,0 10px 24px -10px rgba(0,18,80,.4)}
+/* aviso */
+.mt-av{padding:96px 0 0}
+.mt-av-c{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding:56px;border-radius:14px;background:#001250;color:#fff}
+.mt-av-c::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 80% at 100% 0%,rgba(1,122,112,.5),transparent 70%),repeating-linear-gradient(180deg,rgba(255,255,255,.035) 0 1px,transparent 1px 36px)}
+.mt-av-c h2{margin:0;font-weight:800;font-size:clamp(30px,3.2vw,44px);line-height:1.06;letter-spacing:-0.03em}
+.mt-av-c h2+p{margin:14px 0 0;font-size:17.5px;line-height:1.6;color:rgba(255,255,255,.78)}
+.mt-row{display:flex;gap:10px}
+.mt-row input{box-sizing:border-box;flex:1;min-width:0;height:56px;padding:0 18px;font:inherit;font-size:16px;border:1.5px solid rgba(255,255,255,.25);border-radius:6px;color:#fff;background:rgba(255,255,255,.06)}
+.mt-row input::placeholder{color:rgba(255,255,255,.5)}
+.mt-row input:focus{outline:none;border-color:#C4FF00;box-shadow:0 0 0 3px rgba(196,255,0,.25)}
+.mt-row button{height:56px;padding:0 24px;border:0;border-radius:6px;background:#C4FF00;color:#001250;font:inherit;font-weight:800;font-size:16px;cursor:pointer;white-space:nowrap;transition:background .2s}
+.mt-row button:hover{background:#fff}
+.mt-row button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.mt-err{margin:10px 0 0;font-size:14px;color:#FFB4AB}
+.mt-help{margin:12px 0 0;font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.6)}
+.mt-help a{color:inherit}
+.mt-ok{margin:0;font-size:17px;line-height:1.55;color:#fff}
+.mt-ok b{display:block;font-size:22px;color:#C4FF00;margin-bottom:6px}
+/* enquanto isso */
+.mt-mais{margin-top:72px;padding:36px 0 8px;border-top:1px solid #E4E4E4;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
 .mt-mais p{margin:0;font-size:17px;color:#3E4868}
 .mt-mais p b{color:#001250}
 .mt-mais div{display:flex;flex-wrap:wrap;gap:12px}
 .mt-mais a{display:inline-flex;align-items:center;height:46px;padding:0 20px;border:1.5px solid #001250;border-radius:4px;color:#001250;font-weight:700;font-size:15px;text-decoration:none}
 .mt-mais a:hover{background:#001250;color:#fff}
-@media (max-width:1000px){.mt-hero{grid-template-columns:1fr;gap:56px}.mt-fig{max-width:520px}}
-@media (max-width:640px){.mt-hero{margin-top:36px}.mt-row{flex-direction:column}.mt-row input{flex:none;width:100%}.mt-row button{width:100%}.mt-av{padding:22px 20px}.mt-pg{padding:24px 18px 20px}.mt-pg-g{grid-template-columns:minmax(0,1fr) 96px;gap:14px}.mt-art{font-size:14px}.mt-mais{margin-top:64px}}
-@media (prefers-reduced-motion:reduce){.mt-tag i{animation:none}}
+.mt-wrap{padding-bottom:72px}
+@media (max-width:1100px){.mt-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.mt-aut-g{grid-template-columns:1fr}}
+@media (max-width:1000px){.mt-hero-g{grid-template-columns:1fr;gap:64px;padding-top:64px}.mt-demo{max-width:560px}.mt-av-c{grid-template-columns:1fr;gap:28px;padding:40px 32px}}
+@media (max-width:640px){.mt-in{padding:0 20px}.mt-hero-g{padding-top:44px;padding-bottom:64px}.mt-pg{padding:22px 18px 20px;min-height:400px}.mt-pg-g{grid-template-columns:minmax(0,1fr) 92px;gap:12px}.mt-art{font-size:14.5px}.mt-nota{font-size:11px}.mt-esq{font-size:10.5px;gap:3px}.mt-esq span{padding:6px 2px}.mt-tilt::before{inset:12px -6px -10px 12px}.mt-cam{padding-top:72px}.mt-cards{grid-template-columns:1fr}.mt-aut{padding-top:64px}.mt-aut-g{padding:32px 22px}.mt-aut ul{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}.mt-av{padding-top:64px}.mt-av-c{padding:32px 22px}.mt-row{flex-direction:column}.mt-row input{flex:none;width:100%}.mt-row button{width:100%}.mt-b1,.mt-b2{flex:1 1 auto}}
+@media (prefers-reduced-motion:reduce){.mt-h .w,.mt-lede,.mt-ctas,.mt-tilt{animation:none}.mt-h .w3 path{animation:none;stroke-dashoffset:0}.mt-k i{animation:none}.mt-tilt{transition:none}.mt-pg *{transition:none !important}}
 </style>
 </head>
 <body>
@@ -290,54 +368,75 @@ html{scroll-behavior:smooth}
       </div>
     </nav>
   </header>
-<main class="pg">
-<div class="pg-top"><div><h1>Materiais</h1><p>Obras de consulta para quem estuda e pratica o Direito Empresarial, escritas pela equipe da Empresarial Direito.</p></div></div>
+<main class="mt">
 <section class="mt-hero" aria-labelledby="mt-t">
+<div class="mt-in mt-hero-g">
 <div>
-<span class="mt-tag"><i aria-hidden="true"></i>Em preparação</span>
-<h2 id="mt-t"><small>Coleção</small><span class="grifo">Lei Seca</span> Esquematizada</h2>
-<p class="mt-lede">A lei na íntegra, do jeito que se estuda e se consulta: o texto oficial, artigo por artigo, com tudo o que importa ao lado.</p>
-<ul class="mt-itens">
-<li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span><b>Texto oficial conferido</b>, sem cortes, com os dispositivos-chave destacados.</span></li>
-<li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span><b>Notas na margem</b> que explicam o artigo, apontam armadilhas e mostram como ele aparece na prática.</span></li>
-<li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span><b>Jurisprudência em destaque</b>, com os entendimentos do STJ e do STF ao lado do artigo que interpretam.</span></li>
-<li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span><b>Esquemas-resumo e questões de prova</b>, para revisar e saber o que já foi cobrado na OAB e em concursos.</span></li>
+<p class="mt-crumb"><a href="/materiais.html">Materiais</a><span aria-hidden="true">/</span>Coleção</p>
+<p class="mt-k"><i aria-hidden="true"></i>Em preparação</p>
+<h1 class="mt-h" id="mt-t"><span class="w">Lei</span> <span class="w">Seca</span><br><span class="w w3">Esquematizada<svg viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true"><path d="M6 28 C 120 12, 260 8, 380 16 S 560 30, 594 14"></path></svg></span></h1>
+<p class="mt-lede">A lei na íntegra, do jeito que se estuda e se consulta. Cada artigo com as notas, a jurisprudência, os esquemas e as questões de prova que importam, bem ali do lado.</p>
+<div class="mt-ctas"><a class="mt-b1" href="#avise">Quero ser avisado do lançamento</a><a class="mt-b2" href="#camadas">Ver como funciona</a></div>
+</div>
+<div class="mt-demo" aria-hidden="true">
+<div class="mt-tilt" id="mt-tilt">
+<div class="mt-pg" id="mt-pg" data-s="5">
+<div class="mt-pg-h"><span>Lei Seca Esquematizada</span><b id="mt-area">Recuperação judicial</b></div>
+<div class="mt-pg-g">
+<p class="mt-art" id="mt-art"><strong>Art. 47.</strong> A recuperação judicial tem por objetivo viabilizar a superação da situação de crise econômico-financeira do devedor, a fim de permitir a manutenção da fonte produtora, do emprego dos trabalhadores e dos interesses dos credores, promovendo, assim, <mark>a preservação da empresa, sua função social e o estímulo à atividade econômica</mark>.</p>
+<div><div class="mt-nota"><b id="mt-n1t">Atenção</b><span id="mt-n1">É a chave de leitura da lei inteira.</span></div><div class="mt-nota n2"><b id="mt-n2t">Na prática</b><span id="mt-n2">Argumento recorrente para proteger a empresa viável.</span></div></div>
+</div>
+<div class="mt-jur"><b>Jurisprudência <span>STJ</span></b>Os entendimentos dos tribunais superiores sobre o artigo, com a referência para conferir.</div>
+<div class="mt-esq" id="mt-esq"><span>Crise</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg><span>Pedido</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg><span>Plano</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg><span>Superação</span></div>
+</div>
+</div>
+<ul class="mt-leg" id="mt-leg"><li data-l="1"><i></i>Texto oficial</li><li data-l="3"><i></i>Notas</li><li data-l="4"><i></i>Jurisprudência</li><li data-l="5"><i></i>Esquema</li></ul>
+</div>
+</div>
+</section>
+<div class="mt-in mt-wrap">
+<section class="mt-cam" id="camadas" aria-labelledby="mt-c">
+<div class="mt-sec-h"><h2 id="mt-c">Quatro camadas sobre a lei</h2><p>Tudo o que você procuraria em vários lugares, organizado ao lado do artigo.</p></div>
+<div class="mt-cards">
+<article class="mt-card"><div class="mt-viz" aria-hidden="true"><div class="ls"><i></i><i class="g"></i><i></i><i></i></div></div><h3>Texto oficial</h3><p>A lei na íntegra, conferida com a fonte oficial, sem cortes e com os dispositivos que mais importam destacados.</p></article>
+<article class="mt-card"><div class="mt-viz" aria-hidden="true"><div class="ls"><i></i><i></i><i></i><i></i></div><div class="nt"><i></i><i></i><i></i></div></div><h3>Notas na margem</h3><p>O que o artigo quer dizer, onde estão as armadilhas e como ele aparece na prática.</p></article>
+<article class="mt-card"><div class="mt-viz" aria-hidden="true"><div class="jr"><div class="ls"><i></i><i></i></div><div><b>STJ</b><i></i><i style="width:70%"></i></div></div></div><h3>Jurisprudência</h3><p>Os entendimentos do STJ e do STF junto do artigo que interpretam, com a referência para conferir.</p></article>
+<article class="mt-card"><div class="mt-viz" aria-hidden="true"><div class="es"><div><span class="f"></span><em></em><span></span><em></em><span></span></div><b>Cai em prova</b></div></div><h3>Esquemas e questões</h3><p>Esquemas-resumo para revisar e as questões da OAB e de concursos que já cobraram cada dispositivo.</p></article>
+</div>
+</section>
+<section class="mt-aut" aria-labelledby="mt-a">
+<div class="mt-aut-g">
+<div><h2 id="mt-a">Escrita por quem advoga</h2><p>Os quatro sócios da Empresarial Direito assinam a coleção, a partir da prática diária com sociedades, contratos, marcas e recuperação judicial.</p><a href="/professores.html">Conhecer quem ensina</a></div>
+<ul>
+<li><img src="/assets/img/avatar-patrick.jpg" alt="" width="84" height="84" loading="lazy">Patrick Battaiola</li>
+<li><img src="/assets/img/avatar-flavio.jpg" alt="" width="84" height="84" loading="lazy">Flávio Juanes</li>
+<li><img src="/assets/img/avatar-gabriel.jpg" alt="" width="84" height="84" loading="lazy">Gabriel Comegno</li>
+<li><img src="/assets/img/avatar-carolina.jpg" alt="" width="84" height="84" loading="lazy">Carolina Bonfim</li>
 </ul>
-<p class="mt-autores">Por <b>Patrick Battaiola, Flávio Juanes, Gabriel Comegno e Carolina Bonfim</b>.</p>
-<div class="mt-av" id="mt-av">
+</div>
+</section>
+<section class="mt-av" id="avise" aria-labelledby="mt-v">
+<div class="mt-av-c">
+<div><h2 id="mt-v">Seja o primeiro a saber</h2><p>Deixe seu e-mail e avisamos assim que a coleção for lançada.</p></div>
+<div>
 <form id="mt-form" name="avisos-materiais" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
 <input type="hidden" name="form-name" value="avisos-materiais">
 <p hidden><label>Não preencha: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-<h3>Seja avisado do lançamento</h3>
-<p class="mt-av-s">Deixe seu e-mail e avisamos assim que a coleção estiver disponível.</p>
 <label class="vh" for="mt-email">Seu e-mail</label>
 <div class="mt-row"><input id="mt-email" type="email" name="email" autocomplete="email" placeholder="nome@exemplo.com" required aria-describedby="mt-help"><button type="submit">Quero ser avisado</button></div>
 <p id="mt-err" class="mt-err" role="alert" hidden>Digite um e-mail válido, como nome@exemplo.com.</p>
 <p id="mt-fail" class="mt-err" role="alert" hidden>Não conseguimos registrar seu e-mail agora. Tente de novo em instantes.</p>
-<p id="mt-help" class="mt-help">Só usamos seu e-mail para avisos da Empresarial Direito. Veja a <a href="/politica-de-privacidade.html" style="color:inherit">Política de privacidade</a>.</p>
+<p id="mt-help" class="mt-help">Só usamos seu e-mail para avisos da Empresarial Direito. Veja a <a href="/politica-de-privacidade.html">Política de privacidade</a>.</p>
 </form>
 <p class="mt-ok" id="mt-ok" role="status" hidden tabindex="-1"><b>Pronto, você está na lista.</b>Avisaremos por e-mail quando a coleção for lançada.</p>
 </div>
 </div>
-<figure class="mt-fig">
-<div class="mt-stack"><div class="mt-pg" aria-hidden="true">
-<div class="mt-pg-h"><span>Lei Seca Esquematizada</span><span>Recuperação judicial</span></div>
-<div class="mt-pg-g">
-<p class="mt-art"><b>Art. 47.</b> A recuperação judicial tem por objetivo viabilizar a superação da situação de crise econômico-financeira do devedor, a fim de permitir a manutenção da fonte produtora, do emprego dos trabalhadores e dos interesses dos credores, promovendo, assim, <mark>a preservação da empresa, sua função social e o estímulo à atividade econômica</mark>.</p>
-<div><div class="mt-nota"><b>Atenção</b>É a chave de leitura da lei inteira.</div><div class="mt-nota n2"><b>Na prática</b>Argumento recorrente para proteger a empresa viável.</div></div>
-</div>
-<div class="mt-box"><b>Jurisprudência</b>Ao lado do artigo, os entendimentos dos tribunais superiores que o interpretam.</div>
-<div class="mt-esq"><span class="on">Crise</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg><span>Pedido</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg><span>Plano</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg><span>Superação</span></div>
-</div></div>
-<figcaption>Página ilustrativa. O projeto gráfico final pode variar.</figcaption>
-</figure>
 </section>
 <section class="mt-mais" aria-label="Enquanto isso">
 <p><b>Enquanto isso,</b> acompanhe os conteúdos gratuitos e conheça os cursos.</p>
 <div><a href="/conteudos.html">Ver conteúdos</a><a href="/cursos.html">Ver cursos</a></div>
 </section>
-</main>
-</section>
+</div>
 </main>
 <footer class="af"><div class="af-in"><span class="af-l"><span>© 2026 Empresarial Direito</span><a href="politica-de-privacidade.html">Política de privacidade</a></span><span class="af-l"><a href="mailto:empresarialdireitoblog@gmail.com">empresarialdireitoblog@gmail.com</a><a href="https://www.instagram.com/empresarial.direito/" target="_blank" rel="noopener">@empresarial.direito</a></span></div></footer>
 <script>
@@ -349,6 +448,54 @@ html{scroll-behavior:smooth}
     mnav.style.display = open ? 'block' : 'none';
     burger.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
+})();
+</script>
+<script>
+(function(){
+  var pg=document.getElementById('mt-pg'), tilt=document.getElementById('mt-tilt'), leg=[].slice.call(document.querySelectorAll('#mt-leg li'));
+  if(!pg) return;
+  var reduz=window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var seta='<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>';
+  var A=[
+    {area:'Recuperação judicial', art:'Art. 47.', a:'A recuperação judicial tem por objetivo viabilizar a superação da situação de crise econômico-financeira do devedor, a fim de permitir a manutenção da fonte produtora, do emprego dos trabalhadores e dos interesses dos credores, promovendo, assim, ', g:'a preservação da empresa, sua função social e o estímulo à atividade econômica', b:'.', n1:['Atenção','É a chave de leitura da lei inteira.'], n2:['Na prática','Argumento recorrente para proteger a empresa viável.'], e:['Crise','Pedido','Plano','Superação']},
+    {area:'Direito de empresa', art:'Art. 966.', a:'Considera-se empresário quem exerce ', g:'profissionalmente atividade econômica organizada', b:' para a produção ou a circulação de bens ou de serviços.', n1:['Atenção','Quatro elementos definem o empresário.'], n2:['Na prática','O parágrafo único trata das profissões intelectuais.'], e:['Profissional','Econômica','Organizada','Bens e serviços']},
+    {area:'Propriedade industrial', art:'Art. 122.', a:'São suscetíveis de registro como marca os ', g:'sinais distintivos visualmente perceptíveis', b:', não compreendidos nas proibições legais.', n1:['Atenção','Sem distintividade, não há marca registrável.'], n2:['Na prática','As proibições estão no art. 124.'], e:['Sinal','Distintivo','Visual','Permitido']}
+  ];
+  var $=function(id){ return document.getElementById(id); };
+  var esc=function(t){ return t.replace(/&/g,'&amp;').replace(/</g,'&lt;'); };
+  var poe=function(x){
+    $('mt-area').textContent=x.area;
+    $('mt-art').innerHTML='<strong>'+esc(x.art)+'</strong> '+esc(x.a)+'<mark>'+esc(x.g)+'</mark>'+esc(x.b);
+    $('mt-n1t').textContent=x.n1[0]; $('mt-n1').textContent=x.n1[1]; $('mt-n2t').textContent=x.n2[0]; $('mt-n2').textContent=x.n2[1];
+    $('mt-esq').innerHTML=x.e.map(function(t){ return '<span>'+esc(t)+'</span>'; }).join(seta);
+  };
+  var marca=function(st){ pg.setAttribute('data-s', st); var ag=0; leg.forEach(function(l){ var n=+l.getAttribute('data-l'); if(n<=st) ag=n; }); leg.forEach(function(l){ var n=+l.getAttribute('data-l'); l.classList.toggle('on', n<=st); l.classList.toggle('agora', n===ag && st>0); }); };
+  if(reduz){ marca(5); return; }
+  marca(0);
+  var i=0, timers=[], rodando=false, visivel=true;
+  var limpa=function(){ timers.forEach(clearTimeout); timers=[]; };
+  var passo=function(ms,f){ timers.push(setTimeout(f,ms)); };
+  var ciclo=function(){
+    limpa(); rodando=true;
+    pg.classList.add('out');
+    passo(450,function(){ poe(A[i]); marca(0); pg.classList.remove('out'); });
+    passo(800,function(){ marca(1); });
+    passo(1900,function(){ marca(2); });
+    passo(3000,function(){ marca(3); });
+    passo(4300,function(){ marca(4); });
+    passo(5400,function(){ marca(5); });
+    passo(10500,function(){ i=(i+1)%A.length; if(visivel && !document.hidden) ciclo(); else rodando=false; });
+  };
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ visivel=es[0].isIntersecting; if(visivel && !rodando && !document.hidden) ciclo(); },{threshold:.2}).observe(pg);
+  } else ciclo();
+  document.addEventListener('visibilitychange',function(){ if(!document.hidden && visivel && !rodando) ciclo(); });
+  /* inclinação acompanhando o mouse */
+  var hero=document.querySelector('.mt-hero');
+  if(hero && tilt && matchMedia('(hover:hover) and (pointer:fine)').matches){
+    hero.addEventListener('pointermove',function(e){ var r=hero.getBoundingClientRect(), x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5; tilt.style.setProperty('--ry',(-7+x*12).toFixed(2)+'deg'); tilt.style.setProperty('--rx',(4-y*10).toFixed(2)+'deg'); });
+    hero.addEventListener('pointerleave',function(){ tilt.style.removeProperty('--ry'); tilt.style.removeProperty('--rx'); });
+  }
 })();
 </script>
 <script>
