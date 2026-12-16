@@ -1,0 +1,67 @@
+{
+  "data": "2026-12-16",
+  "criado_em": "2026-12-16 06:50",
+  "posts": [
+    {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-15-americanas-acordo-receita-divida-tributaria.md",
+      "manchete": "Americanas fecha acordo com a Receita sobre dívida de <em>R$ 7,5 bilhões</em> e pagará R$ 1,2 bilhão em dinheiro",
+      "tema": "Tributário",
+      "fotos": [
+        "shopping carts row",
+        "warehouse shelves boxes",
+        "supermarket aisle"
+      ],
+      "estilo": "A",
+      "legenda": "Como a Americanas vai quitar uma dívida tributária de R$ 7,5 bilhões?\n\nA varejista informou em fato relevante, na terça-feira (15), um acordo com a Receita Federal que alcança cerca de 75% do passivo tributário federal do grupo. Do total, R$ 3,5 bilhões saem em descontos sobre multas, juros e encargos, e R$ 2,8 bilhões poderão ser pagos com créditos de prejuízo fiscal e de base de cálculo negativa da CSLL.\n\nNa prática: o R$ 1,2 bilhão restante será pago em dinheiro, em até dez anos, com parcelas mensais de cerca de R$ 2,6 milhões nos três primeiros.\n\nFonte: Money Times.",
+      "hashtags": [
+        "direitoempresarial",
+        "direitotributario",
+        "americanas",
+        "receitafederal"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-15-stj-buser-fretamento-circuito-aberto-irregular.md",
+      "manchete": "Buser não pode oferecer fretamento <em>só de ida</em>, decide 2ª Turma do STJ",
+      "tema": "Tribunais",
+      "fotos": [
+        "bus interior seats",
+        "coach bus road",
+        "highway dusk"
+      ],
+      "estilo": "A",
+      "legenda": "Uma plataforma pode vender trechos avulsos em ônibus de fretamento?\n\nPara a 2ª Turma do STJ, não. Por unanimidade, o colegiado deu parcial provimento a recursos da ANTT e de um sindicato e restabeleceu a sentença que impede a Buser de oferecer viagens em circuito aberto, modalidade que dispensa o retorno do mesmo grupo. O TRF da 2ª Região havia considerado a atividade lícita.\n\nNa prática: continua válida a exigência do circuito fechado, em que o mesmo grupo faz a ida e a volta. A turma ressalvou que a ANTT pode regulamentar novos modelos no futuro.\n\nFonte: Migalhas.",
+      "hashtags": [
+        "direitoempresarial",
+        "stj",
+        "buser",
+        "antt",
+        "transporte"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-15-jbs-wesley-batista-preside-conselho-filho-ceo.md",
+      "manchete": "Acionistas da JBS elegem Wesley Batista presidente do conselho e confirmam o <em>filho como CEO global</em>",
+      "tema": "Societário",
+      "fotos": [
+        "conference room empty chairs",
+        "cattle pasture",
+        "boardroom table"
+      ],
+      "estilo": "B",
+      "legenda": "Pai na presidência do conselho e filho no cargo de CEO: funciona?\n\nNa JBS, será assim a partir de 1º de janeiro de 2027. Em assembleia na terça-feira (15), em Amsterdã, os acionistas elegeram Wesley Batista para presidir o conselho de administração e confirmaram Wesley Batista Filho como CEO global. Fundos de pensão, entre eles o americano CalPERS, foram contra a escolha do pai; a família Batista reúne cerca de 86% dos direitos de voto.\n\nE você, o que acha de pai e filho nessas duas posições em uma companhia aberta? Conta aqui nos comentários.\n\nFonte: Times Brasil.",
+      "hashtags": [
+        "direitoempresarial",
+        "societario",
+        "jbs",
+        "governancacorporativa"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
