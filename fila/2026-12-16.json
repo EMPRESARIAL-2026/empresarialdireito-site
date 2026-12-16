@@ -86,12 +86,18 @@
         "jbs",
         "governancacorporativa"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 4142561,
         "autor": "lettinck",
         "pagina": "https://pixabay.com/photos/architecture-business-amsterdam-4142561/",
         "url": "https://pixabay.com/get/g54d5f65803f50e29603be6998397543611fbd456c03afb81f335bdd39d8889fa85e0758968beebbc440876625cfbd25e7441a9dde7fb2d4ea866401ad2dcc006_1280.jpg",
+        "busca": "amsterdam office buildings"
+      },
+      "foto": {
+        "id": 4142561,
+        "autor": "lettinck",
+        "pagina": "https://pixabay.com/photos/architecture-business-amsterdam-4142561/",
         "busca": "amsterdam office buildings"
       }
     }
