@@ -20,12 +20,18 @@
         "americanas",
         "receitafederal"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 1275480,
         "autor": "652234",
         "pagina": "https://pixabay.com/photos/shopping-carts-grocery-shopping-1275480/",
         "url": "https://pixabay.com/get/g23172589439052ebe9a6bb2e33fed42170785b95454e228e09c096db3acdfc40fec3f6fd60851cc64f99876c634ebd7ec02381381f0f2a92af272f8677b0de75_1280.jpg",
+        "busca": "shopping cart"
+      },
+      "foto": {
+        "id": 1275480,
+        "autor": "652234",
+        "pagina": "https://pixabay.com/photos/shopping-carts-grocery-shopping-1275480/",
         "busca": "shopping cart"
       }
     },
