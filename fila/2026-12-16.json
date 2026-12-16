@@ -20,7 +20,7 @@
         "americanas",
         "receitafederal"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 1275480,
         "autor": "652234",
@@ -33,7 +33,10 @@
         "autor": "652234",
         "pagina": "https://pixabay.com/photos/shopping-carts-grocery-shopping-1275480/",
         "busca": "shopping cart"
-      }
+      },
+      "media_id": "18025694036729115",
+      "permalink": "https://www.instagram.com/p/DhAgI4CHmQe/",
+      "publicado_em": "2026-12-16 08:31"
     },
     {
       "slot": 2,
