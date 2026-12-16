@@ -8,9 +8,9 @@
       "manchete": "Americanas fecha acordo com a Receita sobre dívida de <em>R$ 7,5 bilhões</em> e pagará R$ 1,2 bilhão em dinheiro",
       "tema": "Tributário",
       "fotos": [
-        "shopping carts row",
-        "warehouse shelves boxes",
-        "supermarket aisle"
+        "shopping cart",
+        "warehouse boxes",
+        "shopping mall interior"
       ],
       "estilo": "A",
       "legenda": "Como a Americanas vai quitar uma dívida tributária de R$ 7,5 bilhões?\n\nA varejista informou em fato relevante, na terça-feira (15), um acordo com a Receita Federal que alcança cerca de 75% do passivo tributário federal do grupo. Do total, R$ 3,5 bilhões saem em descontos sobre multas, juros e encargos, e R$ 2,8 bilhões poderão ser pagos com créditos de prejuízo fiscal e de base de cálculo negativa da CSLL.\n\nNa prática: o R$ 1,2 bilhão restante será pago em dinheiro, em até dez anos, com parcelas mensais de cerca de R$ 2,6 milhões nos três primeiros.\n\nFonte: Money Times.",
@@ -41,7 +41,14 @@
         "antt",
         "transporte"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 349817,
+        "autor": "PublicDomainArchive",
+        "pagina": "https://pixabay.com/photos/seat-public-transport-bus-vehicle-349817/",
+        "url": "https://pixabay.com/get/g599968ef97ced303633008fe55cb5d1919f03a2145ba3dc424175742cfeae86d340eac7a09f3d6e93960cee119b4317ba160ecfb8ca7f39afba39f6bbaa08933_1280.jpg",
+        "busca": "bus interior seats"
+      }
     },
     {
       "slot": 3,
@@ -49,9 +56,9 @@
       "manchete": "Acionistas da JBS elegem Wesley Batista presidente do conselho e confirmam o <em>filho como CEO global</em>",
       "tema": "Societário",
       "fotos": [
-        "conference room empty chairs",
-        "cattle pasture",
-        "boardroom table"
+        "amsterdam office buildings",
+        "cattle herd field",
+        "leather office chair"
       ],
       "estilo": "B",
       "legenda": "Pai na presidência do conselho e filho no cargo de CEO: funciona?\n\nNa JBS, será assim a partir de 1º de janeiro de 2027. Em assembleia na terça-feira (15), em Amsterdã, os acionistas elegeram Wesley Batista para presidir o conselho de administração e confirmaram Wesley Batista Filho como CEO global. Fundos de pensão, entre eles o americano CalPERS, foram contra a escolha do pai; a família Batista reúne cerca de 86% dos direitos de voto.\n\nE você, o que acha de pai e filho nessas duas posições em uma companhia aberta? Conta aqui nos comentários.\n\nFonte: Times Brasil.",
