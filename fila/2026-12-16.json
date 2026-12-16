@@ -57,14 +57,16 @@
         "antt",
         "transporte"
       ],
-      "status": "pendente",
+      "status": "erro",
       "foto_fixa": {
         "id": 349817,
         "autor": "PublicDomainArchive",
         "pagina": "https://pixabay.com/photos/seat-public-transport-bus-vehicle-349817/",
         "url": "https://pixabay.com/get/g599968ef97ced303633008fe55cb5d1919f03a2145ba3dc424175742cfeae86d340eac7a09f3d6e93960cee119b4317ba160ecfb8ca7f39afba39f6bbaa08933_1280.jpg",
         "busca": "bus interior seats"
-      }
+      },
+      "erro": "Download da foto falhou: HTTP 429",
+      "erro_em": "2026-12-16 12:58"
     },
     {
       "slot": 3,
