@@ -86,7 +86,7 @@
         "jbs",
         "governancacorporativa"
       ],
-      "status": "gerado",
+      "status": "erro",
       "foto_fixa": {
         "id": 4142561,
         "autor": "lettinck",
@@ -99,7 +99,9 @@
         "autor": "lettinck",
         "pagina": "https://pixabay.com/photos/architecture-business-amsterdam-4142561/",
         "busca": "amsterdam office buildings"
-      }
+      },
+      "erro": "Meta POST /17841434571266645/media_publish: Media ID is not available (code 9007, subcode 2207027)",
+      "erro_em": "2026-12-16 18:57"
     }
   ]
 }
