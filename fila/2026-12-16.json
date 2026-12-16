@@ -20,7 +20,14 @@
         "americanas",
         "receitafederal"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 1275480,
+        "autor": "652234",
+        "pagina": "https://pixabay.com/photos/shopping-carts-grocery-shopping-1275480/",
+        "url": "https://pixabay.com/get/g23172589439052ebe9a6bb2e33fed42170785b95454e228e09c096db3acdfc40fec3f6fd60851cc64f99876c634ebd7ec02381381f0f2a92af272f8677b0de75_1280.jpg",
+        "busca": "shopping cart"
+      }
     },
     {
       "slot": 2,
@@ -68,7 +75,14 @@
         "jbs",
         "governancacorporativa"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 4142561,
+        "autor": "lettinck",
+        "pagina": "https://pixabay.com/photos/architecture-business-amsterdam-4142561/",
+        "url": "https://pixabay.com/get/g54d5f65803f50e29603be6998397543611fbd456c03afb81f335bdd39d8889fa85e0758968beebbc440876625cfbd25e7441a9dde7fb2d4ea866401ad2dcc006_1280.jpg",
+        "busca": "amsterdam office buildings"
+      }
     }
   ]
 }
