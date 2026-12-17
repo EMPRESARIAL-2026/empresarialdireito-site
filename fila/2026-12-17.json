@@ -58,7 +58,7 @@
         "lca",
         "impostoderenda"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 22527,
         "autor": "PixelAnarchy",
@@ -71,7 +71,10 @@
         "autor": "PixelAnarchy",
         "pagina": "https://pixabay.com/photos/architecture-building-windows-22527/",
         "busca": "apartment building facade"
-      }
+      },
+      "media_id": "18018599924817453",
+      "permalink": "https://www.instagram.com/p/DhDjev1FsL1/",
+      "publicado_em": "2026-12-17 12:58"
     },
     {
       "slot": 3,
