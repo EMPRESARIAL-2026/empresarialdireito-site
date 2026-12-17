@@ -94,12 +94,18 @@
         "recuperacaojudicial",
         "lei11101"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 5770315,
         "autor": "RobbieWi",
         "pagina": "https://pixabay.com/photos/warehouse-hall-parcel-center-5770315/",
         "url": "https://pixabay.com/get/g8ca14767b9d4ccdf1bfd386aba9d45b26a0834f778d416251680db87087f68e2004d9e05ce4068fc96a4d173b8d7db69d72545299e42305550a1c23f6cb27ea3_1280.jpg",
+        "busca": "warehouse shelves"
+      },
+      "foto": {
+        "id": 5770315,
+        "autor": "RobbieWi",
+        "pagina": "https://pixabay.com/photos/warehouse-hall-parcel-center-5770315/",
         "busca": "warehouse shelves"
       }
     }
