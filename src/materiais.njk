@@ -210,14 +210,15 @@ html{scroll-behavior:smooth}
 .mt-h .w:nth-child(2){animation-delay:.08s}.mt-h .w3{animation-delay:.18s}
 .mt-h .w3{position:relative;z-index:0}
 .mt-h .tx{display:inline-block}
-.mt-h .tx{border-radius:4px;background:linear-gradient(rgba(2,155,142,.9),rgba(2,155,142,.9)) no-repeat 0 92%/0% .045em;padding-bottom:.04em;outline:none;transition:background-color .25s;animation:mtSub .9s .7s cubic-bezier(.6,0,.2,1) forwards}
+.mt-h .tx{cursor:default;border-radius:3px;background:linear-gradient(rgba(2,155,142,.9),rgba(2,155,142,.9)) no-repeat 0 92%/0% .045em;padding-bottom:.04em;outline:none;transition:background-color .25s;animation:mtSub .9s .7s cubic-bezier(.6,0,.2,1) forwards}
 @keyframes mtSub{to{background-size:100% .045em}}
-.mt-h sup{font-size:.24em;font-weight:700;color:#029B8E;vertical-align:top;position:relative;top:.15em;margin-left:.12em;letter-spacing:0;transition:color .25s}
-.mt-h .tx:hover,.mt-h .tx:focus-visible{background-color:rgba(255,255,255,.06)}
+.mt-h sup{font-size:.24em;font-weight:700;color:#029B8E;vertical-align:top;position:relative;top:.15em;margin-left:.12em;letter-spacing:0}
+.mt-h .tx:hover,.mt-h .tx:focus-visible,.mt-hero:has(.mt-n1:hover) .mt-h .tx{background-color:rgba(196,255,0,.14);background-image:linear-gradient(#C4FF00,#C4FF00)}
+.mt-h .tx:focus-visible{outline:2px solid #C4FF00;outline-offset:3px}
 .mt-n1{display:flex;gap:14px;border-top:1px solid rgba(255,255,255,.2);padding:14px 14px 4px;margin-left:-14px;margin-right:-14px;border-radius:0 0 4px 4px;transition:background-color .25s,border-color .25s}
 .mt-n1 .n{flex:0 0 auto;font-size:14px;font-weight:700;color:#029B8E;padding-top:4px;transition:color .25s}
-.mt-hero:has(.mt-h .tx:hover) .mt-n1,.mt-hero:has(.mt-h .tx:focus-visible) .mt-n1,.mt-n1:hover{background:rgba(255,255,255,.06);border-top-color:#C4FF00}
-.mt-hero:has(.mt-h .tx:hover) .mt-n1 .n,.mt-hero:has(.mt-h .tx:focus-visible) .mt-n1 .n,.mt-n1:hover .n,.mt-hero:has(.mt-n1:hover) .mt-h sup,.mt-hero:has(.mt-h .tx:hover) .mt-h sup{color:#C4FF00}
+.mt-hero:has(.mt-h .tx:hover) .mt-n1,.mt-hero:has(.mt-h .tx:focus-visible) .mt-n1,.mt-n1:hover{background:rgba(255,255,255,.08);border-top-color:#C4FF00}
+.mt-hero:has(.mt-h .tx:hover) .mt-n1 .n,.mt-hero:has(.mt-h .tx:focus-visible) .mt-n1 .n,.mt-n1:hover .n{color:#C4FF00}
 @keyframes mtUp{from{opacity:0;transform:translateY(.45em)}to{opacity:1;transform:none}}
 .mt-lede{margin:34px 0 0;font-size:clamp(18px,1.5vw,21px);line-height:1.6;color:rgba(255,255,255,.82);max-width:520px;animation:mtUp .9s .3s cubic-bezier(.2,.7,.2,1) both}
 .mt-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px;animation:mtUp .9s .4s cubic-bezier(.2,.7,.2,1) both}
