@@ -21,7 +21,14 @@
         "bigtechs",
         "mercadosdigitais"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 8118380,
+        "autor": "cookieone",
+        "pagina": "https://pixabay.com/photos/technology-network-storage-industry-8118380/",
+        "url": "https://pixabay.com/get/g76c91152fe09916829d691cde806abcc72e38f32d6994e98385dd2ef386874fedbc432ee58074f4cc98f4ac6c28d76fed015bb2ad39f7bc52f95547d0ee1a2a5_1280.jpg",
+        "busca": "data center servers"
+      }
     },
     {
       "slot": 2,
@@ -29,9 +36,9 @@
       "manchete": "LCI e LCA emitidas a partir de 2027 terão <em>IR de 5%</em>, prevê lei sancionada",
       "tema": "Tributário",
       "fotos": [
-        "brazilian real banknote",
-        "apartment building facade",
-        "savings coins jar"
+        "house keys table",
+        "modern residential towers",
+        "soybean field"
       ],
       "estilo": "A",
       "legenda": "LCI e LCA vão deixar de ser isentas de imposto de renda?\n\nPara pessoas físicas, os papéis novos, sim. A Lei n.º 15.588/2026, sancionada sem vetos e publicada na quarta-feira (16), prevê IR de 5% sobre os rendimentos de alguns títulos hoje isentos, entre eles LCI e LCA. A mesma lei cria a Cide-Digital, de 5% sobre a receita bruta mensal de grandes empresas de tecnologia no Brasil, e eleva a CSLL dos bancos de 20% para 25%, ambas a partir de abril de 2027.\n\nNa prática: LCI e LCA emitidas e integralizadas até 31 de dezembro de 2026 continuam isentas, mesmo que sejam negociadas depois.\n\nFonte: ConJur.",
@@ -50,9 +57,9 @@
       "manchete": "CCJ aprova projeto que livra comprador de filial <em>das dívidas</em> na recuperação extrajudicial",
       "tema": "Recuperação judicial e falência",
       "fotos": [
-        "factory interior",
-        "industrial warehouse empty",
-        "factory building windows"
+        "warehouse shelves",
+        "metal machining factory",
+        "conveyor belt production"
       ],
       "estilo": "B",
       "legenda": "Quem compra uma filial de empresa em recuperação extrajudicial deve assumir as dívidas dela?\n\nPara a Comissão de Constituição e Justiça da Câmara, não. O colegiado aprovou o PL n.º 3.497/2021, que impede a transferência das dívidas da empresa em recuperação extrajudicial a quem comprar suas filiais ou unidades produtivas. Segundo a justificativa do projeto, a lei já traz essa proteção de forma expressa para a venda de certos ativos na recuperação judicial, mas não para a extrajudicial. O texto ainda não é lei: poderá seguir para o Senado, salvo recurso para votação no Plenário da Câmara.\n\nE você, acha que a regra deve ser a mesma nas duas recuperações? Conta aqui nos comentários.\n\nFonte: Agência Câmara.",
