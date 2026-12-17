@@ -21,12 +21,18 @@
         "bigtechs",
         "mercadosdigitais"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 8118380,
         "autor": "cookieone",
         "pagina": "https://pixabay.com/photos/technology-network-storage-industry-8118380/",
         "url": "https://pixabay.com/get/g76c91152fe09916829d691cde806abcc72e38f32d6994e98385dd2ef386874fedbc432ee58074f4cc98f4ac6c28d76fed015bb2ad39f7bc52f95547d0ee1a2a5_1280.jpg",
+        "busca": "data center servers"
+      },
+      "foto": {
+        "id": 8118380,
+        "autor": "cookieone",
+        "pagina": "https://pixabay.com/photos/technology-network-storage-industry-8118380/",
         "busca": "data center servers"
       }
     },
