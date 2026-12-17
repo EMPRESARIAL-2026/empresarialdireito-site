@@ -225,48 +225,33 @@ html{scroll-behavior:smooth}
 .mt-b2{border:1.5px solid rgba(255,255,255,.4);color:#fff}
 .mt-b2:hover{border-color:#fff;background:rgba(255,255,255,.06)}
 .mt-b1:focus-visible,.mt-b2:focus-visible{outline:3px solid #C4FF00;outline-offset:3px}
-/* página que se esquematiza */
-.mt-demo{perspective:1400px;width:100%;max-width:500px;justify-self:end}
-.mt-tilt{position:relative;transform:rotateX(var(--rx,4deg)) rotateY(var(--ry,-7deg));transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1);animation:mtIn 1.1s .25s cubic-bezier(.2,.7,.2,1) both}
-@keyframes mtIn{from{opacity:0;transform:rotateX(14deg) rotateY(-18deg) translateY(30px)}}
-.mt-tilt::before{content:"";position:absolute;inset:18px -16px -16px 22px;border-radius:8px;background:#E9EBF2;transform:translateZ(-40px) rotate(-2.5deg);box-shadow:0 0 0 1px rgba(0,18,80,.08)}
-.mt-pg{position:relative;background:#fff;border-radius:8px;padding:22px 22px 20px;color:#1C2440;box-shadow:0 50px 90px -30px rgba(0,0,0,.6),0 0 0 1px rgba(0,18,80,.06)}
-.mt-pg-h{display:flex;justify-content:space-between;gap:12px;font-size:11px;font-weight:700;color:#8A91A8;padding-bottom:11px;border-bottom:1px solid #E4E4E4}
-.mt-pg-h b{color:#017A70}
-.mt-inc{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-top:12px;padding:8px 11px;border-radius:6px;background:#001250;color:#fff;font-size:12px;opacity:0;transform:translateY(-6px);transition:opacity .5s,transform .5s}
-.mt-inc .k{font-size:10.5px;font-weight:800;color:#001250;background:#C4FF00;border-radius:3px;padding:2px 7px}
-.mt-inc b{font-size:15px;font-variant-numeric:tabular-nums;color:#C4FF00}
-.mt-inc em{font-style:normal;color:rgba(255,255,255,.65);margin-left:auto}
-.mt-pg-g{display:grid;grid-template-columns:minmax(0,1fr) 150px;column-gap:16px;row-gap:10px;margin-top:14px;align-items:start}
-.mt-art{margin:0;font-family:"Source Serif 4",Georgia,serif;font-size:13.5px;line-height:1.58;opacity:0;transform:translateY(8px);transition:opacity .6s,transform .6s}
-.mt-art strong{font-family:"Hanken Grotesk",system-ui,sans-serif;font-weight:800;color:#001250}
-.mt-art.salto{color:#8A91A8;font-size:13px;grid-column:1}
-.mt-art mark{color:inherit;background:linear-gradient(#C4FF00,#C4FF00) no-repeat 0 82%/0% 42%;transition:background-size .9s cubic-bezier(.6,0,.2,1);padding:0 1px}
-.mt-m{display:flex;flex-direction:column;gap:12px}
-.mt-m.r2{grid-row:span 2}
-.mt-nota{font-size:10.5px;line-height:1.42;color:#3E4868;border-left:2.5px solid #017A70;padding:1px 0 1px 9px;opacity:0;transform:translateX(14px);transition:opacity .5s,transform .5s}
-.mt-nota b{display:block;font-size:10px;font-weight:800;color:#017A70;margin-bottom:2px}
-.mt-nota.kp{border-color:#9BCB00}.mt-nota.kp b{color:#001250;background:#C4FF00;display:inline-block;border-radius:3px;padding:1px 6px;margin-bottom:4px}
-.mt-nota.ka{border-color:#B42318}.mt-nota.ka b{color:#B42318}
-.mt-nota.kn{border-color:#001250}.mt-nota.kn b{color:#001250}
-.mt-nota.kr{border-color:#8A91A8}.mt-nota.kr b{color:#5B6480}
-.mt-jur{grid-column:1;background:#F1F2F5;border-radius:6px;padding:10px 12px;font-size:11px;line-height:1.5;color:#3E4868;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
-.mt-jur b{display:inline-block;font-size:9.5px;font-weight:800;color:#fff;background:#001250;border-radius:3px;padding:1px 6px;margin-right:6px}
-.mt-jur small{display:block;margin-top:4px;font-size:10px;color:#8A91A8}
-.mt-pg.s1 .mt-art{opacity:1;transform:none}
-.mt-pg.s2 mark{background-size:100% 42%}
-.mt-pg.s3 .mt-inc,.mt-pg.s3 .kp,.mt-pg.s4 .ka,.mt-pg.s5 .mt-jur,.mt-pg.s6 .kn,.mt-pg.s7 .kr{opacity:1;transform:none}
-.mt-pg.fora{opacity:0;transition:opacity .45s}
-.mt-pg{transition:opacity .45s}
-.mt-leg{display:flex;justify-content:space-between;gap:4px;margin:30px 6px 0;padding:0;list-style:none;position:relative}
-.mt-leg::before{content:"";position:absolute;left:4px;right:4px;top:4px;height:1px;background:rgba(255,255,255,.18)}
-.mt-leg li{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:11.5px;font-weight:600;color:rgba(255,255,255,.45);white-space:nowrap;transition:color .4s}
-.mt-leg li:first-child{align-items:flex-start}.mt-leg li:last-child{align-items:flex-end}
-.mt-leg li i{width:9px;height:9px;border-radius:50%;background:#2A3A78;box-shadow:0 0 0 3px #001250;transition:background .4s,transform .4s}
-.mt-leg li.on{color:rgba(255,255,255,.85)}
-.mt-leg li.on i{background:#fff}
-.mt-leg li.agora{color:#C4FF00}
-.mt-leg li.agora i{background:#C4FF00;transform:scale(1.3)}
+/* páginas reais do material */
+.mt-pags{width:100%;max-width:520px;justify-self:end;animation:mtUp 1s .25s cubic-bezier(.2,.7,.2,1) both}
+.mt-monte{position:relative;aspect-ratio:900/1274;width:min(76%,400px);margin:56px 0 0 4%}
+.mt-fl{position:absolute;inset:0;margin:0;border-radius:6px;overflow:hidden;background:#fff;cursor:zoom-in;transform-origin:50% 100%;
+  box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 2px 6px rgba(0,8,40,.25),0 40px 80px -24px rgba(0,6,30,.85);
+  transition:transform .8s cubic-bezier(.2,.75,.15,1),filter .6s}
+.mt-fl img{display:block;width:100%;height:100%;user-select:none;-webkit-user-drag:none}
+.mt-fl.frente{z-index:2;transform:rotate(-1.5deg)}
+.mt-fl.tras{z-index:1;transform:translate(31%,-5%) rotate(5deg) scale(.94);filter:brightness(.92);cursor:pointer}
+.mt-fl.tras:hover,.mt-fl.tras.espia{transform:translate(38%,-8%) rotate(7deg) scale(.95);filter:brightness(1)}
+.mt-alvo{position:absolute;z-index:3;left:68.6%;top:8.8%;width:24.4%;height:11.6%;border-radius:6px;pointer-events:none;
+  box-shadow:0 0 0 2px #C4FF00,0 0 0 7px rgba(196,255,0,.22);opacity:0;transform:rotate(-1.5deg);transform-origin:-180% 760%;transition:opacity .5s}
+.mt-alvo.on{opacity:1;animation:mtAlvo 2.2s 2 ease-in-out}
+@keyframes mtAlvo{50%{box-shadow:0 0 0 2px #C4FF00,0 0 0 12px rgba(196,255,0,.08)}}
+.mt-alvo span{position:absolute;right:-4px;bottom:calc(100% + 14px);white-space:nowrap;font-size:13px;font-weight:700;color:#001250;background:#C4FF00;border-radius:999px;padding:6px 12px;box-shadow:0 10px 24px -8px rgba(0,8,40,.6)}
+.mt-alvo span::after{content:"";position:absolute;right:22px;top:100%;width:2px;height:14px;background:#C4FF00}
+.mt-lupa{position:absolute;z-index:5;width:230px;height:230px;border-radius:50%;pointer-events:none;opacity:0;transform:scale(.6);background-color:#fff;background-repeat:no-repeat;
+  transition:opacity .25s,transform .35s cubic-bezier(.2,.8,.2,1);
+  box-shadow:0 0 0 1px rgba(0,18,80,.12),0 0 0 6px rgba(255,255,255,.92),0 0 0 7px rgba(0,18,80,.1),0 24px 50px -10px rgba(0,8,40,.7)}
+.mt-lupa.on{opacity:1;transform:scale(1)}
+.mt-trocas{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:30px 0 0 4%}
+.mt-trocas button{font:inherit;font-size:13.5px;font-weight:600;color:rgba(255,255,255,.75);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:8px 15px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.mt-trocas button:hover{color:#fff;border-color:rgba(255,255,255,.4)}
+.mt-trocas button[aria-pressed=true]{background:#fff;border-color:#fff;color:#001250}
+.mt-trocas button:focus-visible,.mt-fl:focus-visible{outline:3px solid #C4FF00;outline-offset:3px}
+.mt-dica{flex-basis:100%;display:flex;align-items:center;gap:7px;margin:6px 0 0;font-size:13px;color:rgba(255,255,255,.5)}
+@media (hover:none){.mt-lupa,.mt-dica{display:none}.mt-fl{cursor:pointer}}
 /* o que cai */
 .mt-mapa{padding:104px 0 0}
 .mt-mapa-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
@@ -355,9 +340,9 @@ html{scroll-behavior:smooth}
 .mt-mais a:hover{background:#001250;color:#fff}
 .mt-wrap{padding-bottom:72px}
 @media (max-width:1100px){.mt-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.mt-aut-g{grid-template-columns:1fr}}
-@media (max-width:1000px){.mt-hero-g{grid-template-columns:1fr;gap:64px;padding-top:64px}.mt-demo{justify-self:start}.mt-mapa-g{grid-template-columns:1fr;gap:36px}.mt-av-c{grid-template-columns:1fr;gap:28px;padding:40px 32px}}
-@media (max-width:640px){.mt-in{padding:0 20px}.mt-hero-g{padding-top:44px;padding-bottom:64px}.mt-pg{padding:20px 16px 18px}.mt-pg-g{grid-template-columns:minmax(0,1fr) 108px;column-gap:12px}.mt-art{font-size:13.5px}.mt-nota{font-size:10.5px}.mt-inc em{margin-left:0}.mt-mapa{padding-top:72px}.mt-mapa-c{padding:20px 18px 16px}.mt-tot b{font-size:32px}.mt-bars li{grid-template-columns:70px minmax(0,1fr) 24px;font-size:13.5px;gap:10px}.mt-leg li{font-size:0;gap:0}.mt-leg li.agora{font-size:11px;gap:8px}.mt-tilt::before{inset:12px -6px -10px 12px}.mt-cam{padding-top:72px}.mt-cards{grid-template-columns:1fr}.mt-aut{padding-top:64px}.mt-aut-g{padding:32px 22px}.mt-aut ul{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}.mt-av{padding-top:64px}.mt-av-c{padding:32px 22px}.mt-row{flex-direction:column}.mt-row input{flex:none;width:100%}.mt-row button{width:100%}.mt-b1,.mt-b2{flex:1 1 auto}}
-@media (prefers-reduced-motion:reduce){.mt-h .w,.mt-lede,.mt-ctas,.mt-tilt{animation:none}.mt-h .w3::before{animation:none;transform:none}.mt-h .tx{animation:none !important;background-size:100% 100%,auto !important}.mt-bar i{transition:none}.mt-k i{animation:none}.mt-tilt{transition:none}.mt-pg *{transition:none !important}}
+@media (max-width:1000px){.mt-hero-g{grid-template-columns:1fr;gap:64px;padding-top:64px}.mt-pags{justify-self:start}.mt-mapa-g{grid-template-columns:1fr;gap:36px}.mt-av-c{grid-template-columns:1fr;gap:28px;padding:40px 32px}}
+@media (max-width:640px){.mt-in{padding:0 20px}.mt-hero-g{padding-top:44px;padding-bottom:64px}.mt-monte{width:70%;margin-top:52px}.mt-alvo span{font-size:12px;padding:5px 10px}.mt-mapa{padding-top:72px}.mt-mapa-c{padding:20px 18px 16px}.mt-tot b{font-size:32px}.mt-bars li{grid-template-columns:70px minmax(0,1fr) 24px;font-size:13.5px;gap:10px}.mt-cam{padding-top:72px}.mt-cards{grid-template-columns:1fr}.mt-aut{padding-top:64px}.mt-aut-g{padding:32px 22px}.mt-aut ul{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}.mt-av{padding-top:64px}.mt-av-c{padding:32px 22px}.mt-row{flex-direction:column}.mt-row input{flex:none;width:100%}.mt-row button{width:100%}.mt-b1,.mt-b2{flex:1 1 auto}}
+@media (prefers-reduced-motion:reduce){.mt-h .w,.mt-lede,.mt-ctas,.mt-pags{animation:none}.mt-h .w3::before{animation:none;transform:none}.mt-h .tx{animation:none !important;background-size:100% 100%,auto !important}.mt-bar i{transition:none}.mt-k i{animation:none}.mt-fl,.mt-lupa{transition:none}.mt-alvo.on{animation:none}}
 </style>
 </head>
 <body>
@@ -410,24 +395,18 @@ html{scroll-behavior:smooth}
 <p class="mt-lede">A lei na íntegra, do jeito que se estuda e se consulta. Cada artigo com notas, jurisprudência e esquemas, e com as provas em que ele já caiu e quantas vezes.</p>
 <div class="mt-ctas"><a class="mt-b1" href="#avise">Quero ser avisado do lançamento</a><a class="mt-b2" href="#camadas">Ver como funciona</a></div>
 </div>
-<div class="mt-demo">
-<div class="mt-tilt" id="mt-tilt">
-<div class="mt-pg s1 s2 s3 s4 s5 s6 s7" id="mt-pg" role="img" aria-label="Exemplo de página: art. 49 da Lei de Recuperação e Falência com nota Cai em prova (11 questões em 11 provas), notas Atenção, Na prática e Remissão e tese do STJ.">
-<div class="mt-pg-h" aria-hidden="true"><span>Lei Seca Esquematizada</span><b>Recuperação judicial e falência</b></div>
-<div class="mt-inc" aria-hidden="true"><span class="k">Cai em prova</span><span>Art. 49: <b id="mt-q">11</b> questões em <b id="mt-p">11</b> provas</span><em>2.º mais cobrado da lei</em></div>
-<div class="mt-pg-g" aria-hidden="true">
-<p class="mt-art"><strong>Art. 49.</strong> Estão sujeitos à recuperação judicial todos os créditos <mark>existentes na data do pedido, ainda que não vencidos</mark>.</p>
-<div class="mt-m r2"><div class="mt-nota kp"><b>Cai em prova</b>PGE-PA (2022) e ENAM, 2.º Exame (2024): Tema 1.051 do STJ. Cartórios do TJ-MT (2026): débitos condominiais são extraconcursais, ainda que anteriores ao pedido (Tema 1.391).</div><div class="mt-nota ka"><b>Atenção</b>A regra: sujeita-se o crédito existente na data do pedido, vencido ou não. As exceções estão nos §§ 3.º, 4.º e 7.º a 9.º.</div></div>
-<div class="mt-jur"><b>STJ</b>Para o fim de submissão aos efeitos da recuperação judicial, considera-se que a existência do crédito é determinada pela data em que ocorreu o seu fato gerador.<small>Tema Repetitivo 1.051</small></div>
-<p class="mt-art"><strong>§ 1º</strong> Os credores do devedor em recuperação judicial conservam seus direitos e privilégios contra os coobrigados, fiadores e obrigados de regresso.</p>
-<div class="mt-m"><div class="mt-nota kn"><b>Na prática</b>Para o credor: a recuperação do devedor principal não trava a cobrança contra avalistas e fiadores.</div></div>
-<p class="mt-art salto">(…)</p><div></div>
-<p class="mt-art"><strong>§ 4º</strong> Não se sujeitará aos efeitos da recuperação judicial a importância a que se refere o inciso II do art. 86 desta Lei.</p>
-<div class="mt-m"><div class="mt-nota kr"><b>Remissão</b>Art. 86, II: adiantamento a contrato de câmbio para exportação.</div></div>
+<div class="mt-pags" id="mt-pags">
+<div class="mt-monte" id="mt-monte">
+<figure class="mt-fl frente" data-i="0" tabindex="0"><img src="/assets/img/materiais/lrf-vol2-p42-900.webp" data-zoom="/assets/img/materiais/lrf-vol2-p42-1800.webp" width="900" height="1274" alt="Página 42 da Lei Seca Esquematizada, vol. 2: o art. 49 da Lei de Recuperação e Falência com marca-texto, julgados do STJ e as notas Cai em prova (provas em que o artigo caiu), Atenção e Na prática."></figure>
+<figure class="mt-fl tras" data-i="1" tabindex="0"><img src="/assets/img/materiais/lrf-vol2-p65-900.webp" data-zoom="/assets/img/materiais/lrf-vol2-p65-1800.webp" width="900" height="1274" loading="lazy" alt="Página 65 da Lei Seca Esquematizada, vol. 2: esquema-resumo do financiamento do devedor em recuperação, entre os artigos da lei."></figure>
+<div class="mt-alvo" id="mt-alvo" aria-hidden="true"><span>Onde caiu e quantas vezes</span></div>
+<div class="mt-lupa" id="mt-lupa" aria-hidden="true"></div>
 </div>
+<div class="mt-trocas" role="group" aria-label="Escolher a página de exemplo">
+<button type="button" data-i="0" aria-pressed="true">Artigo com notas e julgados</button>
+<button type="button" data-i="1" aria-pressed="false">Esquema-resumo</button>
+<p class="mt-dica"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-5-5"></path></svg>Passe o cursor na página para ler de perto</p>
 </div>
-</div>
-<ul class="mt-leg" id="mt-leg" aria-hidden="true"><li data-l="1"><i></i>Texto oficial</li><li data-l="3"><i></i>Cai em prova</li><li data-l="4"><i></i>Atenção</li><li data-l="5"><i></i>Jurisprudência</li><li data-l="6"><i></i>Na prática</li><li data-l="7"><i></i>Remissão</li></ul>
 </div>
 </div>
 </div>
@@ -502,47 +481,38 @@ html{scroll-behavior:smooth}
 </script>
 <script>
 (function(){
-  var pg=document.getElementById('mt-pg'), tilt=document.getElementById('mt-tilt'), leg=[].slice.call(document.querySelectorAll('#mt-leg li'));
   var mapa=document.getElementById('mt-mapa');
   var reduz=window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(mapa){
     if(reduz || !('IntersectionObserver' in window)) mapa.classList.add('vis');
     else new IntersectionObserver(function(es,o){ if(es[0].isIntersecting){ mapa.classList.add('vis'); o.disconnect(); } },{threshold:.3}).observe(mapa);
   }
-  if(!pg) return;
-  var q=document.getElementById('mt-q'), pv=document.getElementById('mt-p');
-  var marca=function(st){
-    for(var n=1;n<=7;n++) pg.classList.toggle('s'+n, n<=st);
-    var ag=0; leg.forEach(function(l){ var n=+l.getAttribute('data-l'); if(n<=st) ag=n; });
-    leg.forEach(function(l){ var n=+l.getAttribute('data-l'); l.classList.toggle('on', n<=st); l.classList.toggle('agora', n===ag && st>0); });
-  };
-  if(reduz){ marca(7); return; }
-  var conta=function(){ var t0=null; var f=function(t){ if(!t0) t0=t; var k=Math.min(1,(t-t0)/900), v=Math.round(11*(1-Math.pow(1-k,3))); q.textContent=v; pv.textContent=v; if(k<1) requestAnimationFrame(f); }; requestAnimationFrame(f); };
-  marca(0);
-  var timers=[], rodando=false, visivel=true;
-  var passo=function(ms,f){ timers.push(setTimeout(f,ms)); };
-  var ciclo=function(){
-    timers.forEach(clearTimeout); timers=[]; rodando=true;
-    pg.classList.add('fora');
-    passo(450,function(){ marca(0); q.textContent='0'; pv.textContent='0'; pg.classList.remove('fora'); });
-    passo(800,function(){ marca(1); });
-    passo(1800,function(){ marca(2); });
-    passo(2900,function(){ marca(3); conta(); });
-    passo(4300,function(){ marca(4); });
-    passo(5400,function(){ marca(5); });
-    passo(6500,function(){ marca(6); });
-    passo(7500,function(){ marca(7); });
-    passo(14500,function(){ if(visivel && !document.hidden) ciclo(); else rodando=false; });
-  };
-  if('IntersectionObserver' in window){
-    new IntersectionObserver(function(es){ visivel=es[0].isIntersecting; if(visivel && !rodando && !document.hidden) ciclo(); },{threshold:.2}).observe(pg);
-  } else ciclo();
-  document.addEventListener('visibilitychange',function(){ if(!document.hidden && visivel && !rodando) ciclo(); });
-  var hero=document.querySelector('.mt-hero');
-  if(hero && tilt && matchMedia('(hover:hover) and (pointer:fine)').matches){
-    hero.addEventListener('pointermove',function(e){ var r=hero.getBoundingClientRect(), x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5; tilt.style.setProperty('--ry',(-7+x*12).toFixed(2)+'deg'); tilt.style.setProperty('--rx',(4-y*10).toFixed(2)+'deg'); });
-    hero.addEventListener('pointerleave',function(){ tilt.style.removeProperty('--ry'); tilt.style.removeProperty('--rx'); });
-  }
+  var monte=document.getElementById('mt-monte'); if(!monte) return;
+  var fl=[].slice.call(monte.querySelectorAll('.mt-fl')), bt=[].slice.call(document.querySelectorAll('.mt-trocas button'));
+  var lupa=document.getElementById('mt-lupa'), alvo=document.getElementById('mt-alvo'), frente=0, mexeu=false, Z=2.6, zoom={};
+  function carrega(i){ var u=fl[i].querySelector('img').getAttribute('data-zoom'); if(zoom[i]||!u) return; zoom[i]=u; var im=new Image(); im.src=u; }
+  function mostra(i){ frente=i; lupa.classList.remove('on');
+    fl.forEach(function(f,j){ f.classList.toggle('frente',j===i); f.classList.toggle('tras',j!==i); f.classList.remove('espia');
+      f.setAttribute('aria-label',j===i?'':'Mostrar esta página na frente'); });
+    bt.forEach(function(b,j){ b.setAttribute('aria-pressed',j===i?'true':'false'); });
+    alvo.classList.toggle('on',i===0); }
+  fl.forEach(function(f,j){
+    f.addEventListener('click',function(){ if(j!==frente){ mexeu=true; mostra(j); } });
+    f.addEventListener('keydown',function(e){ if((e.key==='Enter'||e.key===' ')&&j!==frente){ e.preventDefault(); mexeu=true; mostra(j); } });
+    f.addEventListener('pointerenter',function(){ if(j===frente) carrega(j); });
+    f.addEventListener('pointermove',function(e){
+      if(j!==frente||e.pointerType!=='mouse') return;
+      var r=monte.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top, L=230;
+      lupa.style.left=(x-L/2)+'px'; lupa.style.top=(y-L/2)+'px';
+      lupa.style.backgroundImage='url('+(zoom[j]||f.querySelector('img').currentSrc)+')';
+      lupa.style.backgroundSize=(r.width*Z)+'px '+(r.height*Z)+'px';
+      lupa.style.backgroundPosition=(L/2-x*Z)+'px '+(L/2-y*Z)+'px';
+      lupa.classList.add('on'); alvo.classList.remove('on'); });
+    f.addEventListener('pointerleave',function(){ lupa.classList.remove('on'); });
+  });
+  bt.forEach(function(b,j){ b.addEventListener('click',function(){ mexeu=true; mostra(j); }); });
+  mostra(0);
+  if(!reduz) setTimeout(function(){ if(mexeu) return; fl[1].classList.add('espia'); setTimeout(function(){ fl[1].classList.remove('espia'); },1100); },2600);
 })();
 </script>
 <script>
