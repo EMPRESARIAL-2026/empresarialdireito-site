@@ -235,8 +235,8 @@ html{scroll-behavior:smooth}
 .mt-fl.p0{z-index:3;transform:rotate(-1.5deg)}
 .mt-fl.p1{z-index:2;transform:translate(19%,-3.5%) rotate(3deg) scale(.95);filter:brightness(.94);cursor:pointer}
 .mt-fl.p2{z-index:1;transform:translate(36%,-7%) rotate(7deg) scale(.9);filter:brightness(.86);cursor:pointer}
-.mt-fl.p1:hover,.mt-fl.p1.espia{transform:translate(24%,-5.5%) rotate(4.5deg) scale(.955);filter:brightness(1)}
-.mt-fl.p2:hover,.mt-fl.p2.espia{transform:translate(42%,-9%) rotate(8.5deg) scale(.91);filter:brightness(1)}
+.mt-fl.p1:hover{transform:translate(24%,-5.5%) rotate(4.5deg) scale(.955);filter:brightness(1)}
+.mt-fl.p2:hover{transform:translate(42%,-9%) rotate(8.5deg) scale(.91);filter:brightness(1)}
 .mt-lupa{position:absolute;z-index:5;width:230px;height:230px;border-radius:50%;pointer-events:none;opacity:0;transform:scale(.6);background-color:#fff;background-repeat:no-repeat;
   transition:opacity .25s,transform .35s cubic-bezier(.2,.8,.2,1);
   box-shadow:0 0 0 1px rgba(0,18,80,.12),0 0 0 6px rgba(255,255,255,.92),0 0 0 7px rgba(0,18,80,.1),0 24px 50px -10px rgba(0,8,40,.7)}
@@ -486,16 +486,16 @@ html{scroll-behavior:smooth}
   }
   var monte=document.getElementById('mt-monte'); if(!monte) return;
   var fl=[].slice.call(monte.querySelectorAll('.mt-fl')), bt=[].slice.call(document.querySelectorAll('.mt-trocas button'));
-  var lupa=document.getElementById('mt-lupa'), frente=0, mexeu=false, Z=2.6, zoom={};
+  var lupa=document.getElementById('mt-lupa'), frente=0, Z=2.6, zoom={};
   function carrega(i){ var u=fl[i].querySelector('img').getAttribute('data-zoom'); if(zoom[i]||!u) return; zoom[i]=u; var im=new Image(); im.src=u; }
   function mostra(i){ frente=i; lupa.classList.remove('on');
     var ordem=[i].concat([0,1,2].filter(function(k){ return k!==i; }));
-    fl.forEach(function(f,j){ var pos=ordem.indexOf(j); f.classList.remove('p0','p1','p2','espia'); f.classList.add('p'+pos);
+    fl.forEach(function(f,j){ var pos=ordem.indexOf(j); f.classList.remove('p0','p1','p2'); f.classList.add('p'+pos);
       if(j===i) f.removeAttribute('aria-label'); else f.setAttribute('aria-label','Mostrar esta página na frente'); });
     bt.forEach(function(b,j){ b.setAttribute('aria-pressed',j===i?'true':'false'); }); }
   fl.forEach(function(f,j){
-    f.addEventListener('click',function(){ if(j!==frente){ mexeu=true; mostra(j); } });
-    f.addEventListener('keydown',function(e){ if((e.key==='Enter'||e.key===' ')&&j!==frente){ e.preventDefault(); mexeu=true; mostra(j); } });
+    f.addEventListener('click',function(){ if(j!==frente){ mostra(j); segue(); } });
+    f.addEventListener('keydown',function(e){ if((e.key==='Enter'||e.key===' ')&&j!==frente){ e.preventDefault(); mostra(j); } });
     f.addEventListener('pointerenter',function(){ if(j===frente) carrega(j); });
     f.addEventListener('pointermove',function(e){
       if(j!==frente||e.pointerType!=='mouse') return;
@@ -507,9 +507,19 @@ html{scroll-behavior:smooth}
       lupa.classList.add('on'); });
     f.addEventListener('pointerleave',function(){ lupa.classList.remove('on'); });
   });
-  bt.forEach(function(b,j){ b.addEventListener('click',function(){ mexeu=true; mostra(j); }); });
+  bt.forEach(function(b,j){ b.addEventListener('click',function(){ mostra(j); segue(); }); });
   mostra(0);
-  if(!reduz) setTimeout(function(){ if(mexeu) return; fl[1].classList.add('espia'); fl[2].classList.add('espia'); setTimeout(function(){ fl[1].classList.remove('espia'); fl[2].classList.remove('espia'); },1100); },2600);
+  // troca sozinha a cada 2,5 s; para enquanto o cursor (ou o foco do teclado) está nas páginas
+  var tempo=null, sobre=false, focado=false, visivel=true;
+  function para(){ clearInterval(tempo); tempo=null; }
+  function segue(){ para(); if(reduz||sobre||focado||!visivel||document.hidden) return; tempo=setInterval(function(){ mostra((frente+1)%fl.length); },2500); }
+  monte.addEventListener('pointerenter',function(e){ if(e.pointerType==='mouse'){ sobre=true; para(); } });
+  monte.addEventListener('pointerleave',function(e){ if(e.pointerType==='mouse'){ sobre=false; segue(); } });
+  monte.addEventListener('focusin',function(){ focado=true; para(); });
+  monte.addEventListener('focusout',function(){ focado=false; segue(); });
+  document.addEventListener('visibilitychange',segue);
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es){ visivel=es[0].isIntersecting; segue(); },{threshold:.2}).observe(monte);
+  segue();
 })();
 </script>
 <script>
