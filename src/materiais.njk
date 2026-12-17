@@ -137,7 +137,7 @@ a:focus-visible{outline:2px solid #C4FF00;outline-offset:3px}
 .ed-hdr a{color:#001250}.ed-hdr a:hover{color:#017A70}
 .ed-hdr,.ed-hdr *{box-sizing:border-box !important}
 .ed-hdr a[aria-current="page"]{border-bottom-color:#029B8E !important}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 .nav-burger{display:none}
 @media (max-width:1180px){.nav-main{display:none !important}.nav-burger{display:inline-flex}.aa-txt{display:none}}
 @media (min-width:1181px){.hdr-in{flex-wrap:nowrap !important}}
@@ -448,6 +448,9 @@ html{scroll-behavior:smooth}
 <script>
 (function(){
   var reduz=window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hdr=document.querySelector('.ed-hdr');
+  function folga(){ if(hdr) document.documentElement.style.setProperty('--hdr',(hdr.offsetHeight+8)+'px'); }
+  folga(); addEventListener('resize',folga);
   var monte=document.getElementById('mt-monte'); if(!monte) return;
   var fl=[].slice.call(monte.querySelectorAll('.mt-fl')), bt=[].slice.call(document.querySelectorAll('.mt-trocas button'));
   var lupa=document.getElementById('mt-lupa'), frente=0, Z=2.6, zoom={};
