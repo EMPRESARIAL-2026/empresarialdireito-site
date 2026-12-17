@@ -58,12 +58,18 @@
         "lca",
         "impostoderenda"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 22527,
         "autor": "PixelAnarchy",
         "pagina": "https://pixabay.com/photos/architecture-building-windows-22527/",
         "url": "https://pixabay.com/get/g872b156d20f2f38d2a72b70b6060edf469468bd5a0458c4f3078299c2a0bc9aad20e7d80c80f17aa2ca7b4346dd3f4ae_1280.jpg",
+        "busca": "apartment building facade"
+      },
+      "foto": {
+        "id": 22527,
+        "autor": "PixelAnarchy",
+        "pagina": "https://pixabay.com/photos/architecture-building-windows-22527/",
         "busca": "apartment building facade"
       }
     },
