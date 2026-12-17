@@ -94,7 +94,7 @@
         "recuperacaojudicial",
         "lei11101"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 5770315,
         "autor": "RobbieWi",
@@ -107,7 +107,10 @@
         "autor": "RobbieWi",
         "pagina": "https://pixabay.com/photos/warehouse-hall-parcel-center-5770315/",
         "busca": "warehouse shelves"
-      }
+      },
+      "media_id": "18142178941635824",
+      "permalink": "https://www.instagram.com/p/DhEMVXijxBm/",
+      "publicado_em": "2026-12-17 18:55"
     }
   ]
 }
