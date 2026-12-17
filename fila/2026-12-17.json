@@ -36,9 +36,9 @@
       "manchete": "LCI e LCA emitidas a partir de 2027 terão <em>IR de 5%</em>, prevê lei sancionada",
       "tema": "Tributário",
       "fotos": [
-        "house keys table",
+        "apartment building facade",
         "modern residential towers",
-        "soybean field"
+        "savings coins jar"
       ],
       "estilo": "A",
       "legenda": "LCI e LCA vão deixar de ser isentas de imposto de renda?\n\nPara pessoas físicas, os papéis novos, sim. A Lei n.º 15.588/2026, sancionada sem vetos e publicada na quarta-feira (16), prevê IR de 5% sobre os rendimentos de alguns títulos hoje isentos, entre eles LCI e LCA. A mesma lei cria a Cide-Digital, de 5% sobre a receita bruta mensal de grandes empresas de tecnologia no Brasil, e eleva a CSLL dos bancos de 20% para 25%, ambas a partir de abril de 2027.\n\nNa prática: LCI e LCA emitidas e integralizadas até 31 de dezembro de 2026 continuam isentas, mesmo que sejam negociadas depois.\n\nFonte: ConJur.",
@@ -49,7 +49,14 @@
         "lca",
         "impostoderenda"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 22527,
+        "autor": "PixelAnarchy",
+        "pagina": "https://pixabay.com/photos/architecture-building-windows-22527/",
+        "url": "https://pixabay.com/get/g872b156d20f2f38d2a72b70b6060edf469468bd5a0458c4f3078299c2a0bc9aad20e7d80c80f17aa2ca7b4346dd3f4ae_1280.jpg",
+        "busca": "apartment building facade"
+      }
     },
     {
       "slot": 3,
@@ -69,7 +76,14 @@
         "recuperacaojudicial",
         "lei11101"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 5770315,
+        "autor": "RobbieWi",
+        "pagina": "https://pixabay.com/photos/warehouse-hall-parcel-center-5770315/",
+        "url": "https://pixabay.com/get/g8ca14767b9d4ccdf1bfd386aba9d45b26a0834f778d416251680db87087f68e2004d9e05ce4068fc96a4d173b8d7db69d72545299e42305550a1c23f6cb27ea3_1280.jpg",
+        "busca": "warehouse shelves"
+      }
     }
   ]
 }
