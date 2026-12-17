@@ -1,0 +1,68 @@
+{
+  "data": "2026-12-17",
+  "criado_em": "2026-12-17 06:43",
+  "posts": [
+    {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-16-senado-aprova-mercados-digitais-cade-sancao.md",
+      "manchete": "Senado aprova projeto que permite ao Cade regular <em>big techs</em>; texto vai à sanção",
+      "tema": "Concorrência",
+      "fotos": [
+        "data center servers",
+        "laptop keyboard dark desk",
+        "smartphone on table"
+      ],
+      "estilo": "A",
+      "legenda": "Quais plataformas digitais poderão ter regras próprias impostas pelo Cade?\n\nO Senado aprovou na quarta-feira (16), por 39 votos a 34, o PL n.º 4.675/2025, que altera a Lei de Defesa da Concorrência e cria no Cade uma superintendência para os mercados digitais. Podem ser enquadradas empresas com faturamento bruto anual acima de R$ 50 bilhões no mundo ou de R$ 5 bilhões no Brasil, desde que o Cade comprove em processo administrativo as características de mercado previstas no texto.\n\nNa prática: o Tribunal do Cade poderá impor às empresas designadas, caso a caso, obrigações como oferecer ferramentas gratuitas de portabilidade de dados. O projeto depende de sanção presidencial e, se virar lei, entra em vigor 60 dias após a publicação.\n\nFonte: Agência Senado.",
+      "hashtags": [
+        "direitoempresarial",
+        "cade",
+        "concorrencia",
+        "bigtechs",
+        "mercadosdigitais"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-16-lei-cide-digital-csll-bancos-sancionada.md",
+      "manchete": "LCI e LCA emitidas a partir de 2027 terão <em>IR de 5%</em>, prevê lei sancionada",
+      "tema": "Tributário",
+      "fotos": [
+        "brazilian real banknote",
+        "apartment building facade",
+        "savings coins jar"
+      ],
+      "estilo": "A",
+      "legenda": "LCI e LCA vão deixar de ser isentas de imposto de renda?\n\nPara pessoas físicas, os papéis novos, sim. A Lei n.º 15.588/2026, sancionada sem vetos e publicada na quarta-feira (16), prevê IR de 5% sobre os rendimentos de alguns títulos hoje isentos, entre eles LCI e LCA. A mesma lei cria a Cide-Digital, de 5% sobre a receita bruta mensal de grandes empresas de tecnologia no Brasil, e eleva a CSLL dos bancos de 20% para 25%, ambas a partir de abril de 2027.\n\nNa prática: LCI e LCA emitidas e integralizadas até 31 de dezembro de 2026 continuam isentas, mesmo que sejam negociadas depois.\n\nFonte: ConJur.",
+      "hashtags": [
+        "direitoempresarial",
+        "direitotributario",
+        "lci",
+        "lca",
+        "impostoderenda"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-16-ccj-venda-bens-recuperacao-extrajudicial-sucessao.md",
+      "manchete": "CCJ aprova projeto que livra comprador de filial <em>das dívidas</em> na recuperação extrajudicial",
+      "tema": "Recuperação judicial e falência",
+      "fotos": [
+        "factory interior",
+        "industrial warehouse empty",
+        "factory building windows"
+      ],
+      "estilo": "B",
+      "legenda": "Quem compra uma filial de empresa em recuperação extrajudicial deve assumir as dívidas dela?\n\nPara a Comissão de Constituição e Justiça da Câmara, não. O colegiado aprovou o PL n.º 3.497/2021, que impede a transferência das dívidas da empresa em recuperação extrajudicial a quem comprar suas filiais ou unidades produtivas. Segundo a justificativa do projeto, a lei já traz essa proteção de forma expressa para a venda de certos ativos na recuperação judicial, mas não para a extrajudicial. O texto ainda não é lei: poderá seguir para o Senado, salvo recurso para votação no Plenário da Câmara.\n\nE você, acha que a regra deve ser a mesma nas duas recuperações? Conta aqui nos comentários.\n\nFonte: Agência Câmara.",
+      "hashtags": [
+        "direitoempresarial",
+        "recuperacaoextrajudicial",
+        "recuperacaojudicial",
+        "lei11101"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
