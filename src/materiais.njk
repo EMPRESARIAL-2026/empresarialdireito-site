@@ -227,7 +227,7 @@ html{scroll-behavior:smooth}
 .mt-b1:focus-visible,.mt-b2:focus-visible{outline:3px solid #C4FF00;outline-offset:3px}
 /* páginas reais do material */
 .mt-pags{width:100%;max-width:520px;justify-self:end;animation:mtUp 1s .25s cubic-bezier(.2,.7,.2,1) both}
-.mt-monte{position:relative;aspect-ratio:900/1274;width:min(76%,400px);margin:56px 0 0 4%}
+.mt-monte{position:relative;aspect-ratio:900/1274;width:min(76%,400px);margin:24px 0 0 4%}
 .mt-fl{position:absolute;inset:0;margin:0;border-radius:6px;overflow:hidden;background:#fff;cursor:zoom-in;transform-origin:50% 100%;
   box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 2px 6px rgba(0,8,40,.25),0 40px 80px -24px rgba(0,6,30,.85);
   transition:transform .8s cubic-bezier(.2,.75,.15,1),filter .6s}
@@ -235,12 +235,6 @@ html{scroll-behavior:smooth}
 .mt-fl.frente{z-index:2;transform:rotate(-1.5deg)}
 .mt-fl.tras{z-index:1;transform:translate(31%,-5%) rotate(5deg) scale(.94);filter:brightness(.92);cursor:pointer}
 .mt-fl.tras:hover,.mt-fl.tras.espia{transform:translate(38%,-8%) rotate(7deg) scale(.95);filter:brightness(1)}
-.mt-alvo{position:absolute;z-index:3;left:68.6%;top:8.8%;width:24.4%;height:11.6%;border-radius:6px;pointer-events:none;
-  box-shadow:0 0 0 2px #C4FF00,0 0 0 7px rgba(196,255,0,.22);opacity:0;transform:rotate(-1.5deg);transform-origin:-180% 760%;transition:opacity .5s}
-.mt-alvo.on{opacity:1;animation:mtAlvo 2.2s 2 ease-in-out}
-@keyframes mtAlvo{50%{box-shadow:0 0 0 2px #C4FF00,0 0 0 12px rgba(196,255,0,.08)}}
-.mt-alvo span{position:absolute;right:-4px;bottom:calc(100% + 14px);white-space:nowrap;font-size:13px;font-weight:700;color:#001250;background:#C4FF00;border-radius:999px;padding:6px 12px;box-shadow:0 10px 24px -8px rgba(0,8,40,.6)}
-.mt-alvo span::after{content:"";position:absolute;right:22px;top:100%;width:2px;height:14px;background:#C4FF00}
 .mt-lupa{position:absolute;z-index:5;width:230px;height:230px;border-radius:50%;pointer-events:none;opacity:0;transform:scale(.6);background-color:#fff;background-repeat:no-repeat;
   transition:opacity .25s,transform .35s cubic-bezier(.2,.8,.2,1);
   box-shadow:0 0 0 1px rgba(0,18,80,.12),0 0 0 6px rgba(255,255,255,.92),0 0 0 7px rgba(0,18,80,.1),0 24px 50px -10px rgba(0,8,40,.7)}
@@ -341,8 +335,8 @@ html{scroll-behavior:smooth}
 .mt-wrap{padding-bottom:72px}
 @media (max-width:1100px){.mt-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.mt-aut-g{grid-template-columns:1fr}}
 @media (max-width:1000px){.mt-hero-g{grid-template-columns:1fr;gap:64px;padding-top:64px}.mt-pags{justify-self:start}.mt-mapa-g{grid-template-columns:1fr;gap:36px}.mt-av-c{grid-template-columns:1fr;gap:28px;padding:40px 32px}}
-@media (max-width:640px){.mt-in{padding:0 20px}.mt-hero-g{padding-top:44px;padding-bottom:64px}.mt-monte{width:70%;margin-top:52px}.mt-alvo span{font-size:12px;padding:5px 10px}.mt-mapa{padding-top:72px}.mt-mapa-c{padding:20px 18px 16px}.mt-tot b{font-size:32px}.mt-bars li{grid-template-columns:70px minmax(0,1fr) 24px;font-size:13.5px;gap:10px}.mt-cam{padding-top:72px}.mt-cards{grid-template-columns:1fr}.mt-aut{padding-top:64px}.mt-aut-g{padding:32px 22px}.mt-aut ul{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}.mt-av{padding-top:64px}.mt-av-c{padding:32px 22px}.mt-row{flex-direction:column}.mt-row input{flex:none;width:100%}.mt-row button{width:100%}.mt-b1,.mt-b2{flex:1 1 auto}}
-@media (prefers-reduced-motion:reduce){.mt-h .w,.mt-lede,.mt-ctas,.mt-pags{animation:none}.mt-h .w3::before{animation:none;transform:none}.mt-h .tx{animation:none !important;background-size:100% 100%,auto !important}.mt-bar i{transition:none}.mt-k i{animation:none}.mt-fl,.mt-lupa{transition:none}.mt-alvo.on{animation:none}}
+@media (max-width:640px){.mt-in{padding:0 20px}.mt-hero-g{padding-top:44px;padding-bottom:64px}.mt-monte{width:70%;margin-top:40px}.mt-mapa{padding-top:72px}.mt-mapa-c{padding:20px 18px 16px}.mt-tot b{font-size:32px}.mt-bars li{grid-template-columns:70px minmax(0,1fr) 24px;font-size:13.5px;gap:10px}.mt-cam{padding-top:72px}.mt-cards{grid-template-columns:1fr}.mt-aut{padding-top:64px}.mt-aut-g{padding:32px 22px}.mt-aut ul{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}.mt-av{padding-top:64px}.mt-av-c{padding:32px 22px}.mt-row{flex-direction:column}.mt-row input{flex:none;width:100%}.mt-row button{width:100%}.mt-b1,.mt-b2{flex:1 1 auto}}
+@media (prefers-reduced-motion:reduce){.mt-h .w,.mt-lede,.mt-ctas,.mt-pags{animation:none}.mt-h .w3::before{animation:none;transform:none}.mt-h .tx{animation:none !important;background-size:100% 100%,auto !important}.mt-bar i{transition:none}.mt-k i{animation:none}.mt-fl,.mt-lupa{transition:none}}
 </style>
 </head>
 <body>
@@ -397,9 +391,8 @@ html{scroll-behavior:smooth}
 </div>
 <div class="mt-pags" id="mt-pags">
 <div class="mt-monte" id="mt-monte">
-<figure class="mt-fl frente" data-i="0" tabindex="0"><img src="/assets/img/materiais/lrf-vol2-p42-900.webp" data-zoom="/assets/img/materiais/lrf-vol2-p42-1800.webp" width="900" height="1274" alt="Página 42 da Lei Seca Esquematizada, vol. 2: o art. 49 da Lei de Recuperação e Falência com marca-texto, julgados do STJ e as notas Cai em prova (provas em que o artigo caiu), Atenção e Na prática."></figure>
-<figure class="mt-fl tras" data-i="1" tabindex="0"><img src="/assets/img/materiais/lrf-vol2-p65-900.webp" data-zoom="/assets/img/materiais/lrf-vol2-p65-1800.webp" width="900" height="1274" loading="lazy" alt="Página 65 da Lei Seca Esquematizada, vol. 2: esquema-resumo do financiamento do devedor em recuperação, entre os artigos da lei."></figure>
-<div class="mt-alvo" id="mt-alvo" aria-hidden="true"><span>Onde caiu e quantas vezes</span></div>
+<figure class="mt-fl frente" data-i="0" tabindex="0"><img src="/assets/img/materiais/lrf-vol2-p42-900.webp" data-zoom="/assets/img/materiais/lrf-vol2-p42-1800.webp" width="900" height="1274" alt="Página 42 da Lei Seca Esquematizada, vol. 2: o art. 49 da Lei de Recuperação e Falência com marca-texto, julgados do STJ e as notas Cai em prova, Atenção e Na prática."></figure>
+<figure class="mt-fl tras" data-i="1" tabindex="0"><img src="/assets/img/materiais/lrf-vol2-p63-900.webp" data-zoom="/assets/img/materiais/lrf-vol2-p63-1800.webp" width="900" height="1274" loading="lazy" alt="Página 63 da Lei Seca Esquematizada, vol. 2: esquema-resumo da recuperação judicial, do pedido ao encerramento, com linha do tempo dos prazos, quadro do que entra e do que não entra e os três caminhos para a concessão."></figure>
 <div class="mt-lupa" id="mt-lupa" aria-hidden="true"></div>
 </div>
 <div class="mt-trocas" role="group" aria-label="Escolher a página de exemplo">
@@ -489,13 +482,12 @@ html{scroll-behavior:smooth}
   }
   var monte=document.getElementById('mt-monte'); if(!monte) return;
   var fl=[].slice.call(monte.querySelectorAll('.mt-fl')), bt=[].slice.call(document.querySelectorAll('.mt-trocas button'));
-  var lupa=document.getElementById('mt-lupa'), alvo=document.getElementById('mt-alvo'), frente=0, mexeu=false, Z=2.6, zoom={};
+  var lupa=document.getElementById('mt-lupa'), frente=0, mexeu=false, Z=2.6, zoom={};
   function carrega(i){ var u=fl[i].querySelector('img').getAttribute('data-zoom'); if(zoom[i]||!u) return; zoom[i]=u; var im=new Image(); im.src=u; }
   function mostra(i){ frente=i; lupa.classList.remove('on');
     fl.forEach(function(f,j){ f.classList.toggle('frente',j===i); f.classList.toggle('tras',j!==i); f.classList.remove('espia');
       f.setAttribute('aria-label',j===i?'':'Mostrar esta página na frente'); });
-    bt.forEach(function(b,j){ b.setAttribute('aria-pressed',j===i?'true':'false'); });
-    alvo.classList.toggle('on',i===0); }
+    bt.forEach(function(b,j){ b.setAttribute('aria-pressed',j===i?'true':'false'); }); }
   fl.forEach(function(f,j){
     f.addEventListener('click',function(){ if(j!==frente){ mexeu=true; mostra(j); } });
     f.addEventListener('keydown',function(e){ if((e.key==='Enter'||e.key===' ')&&j!==frente){ e.preventDefault(); mexeu=true; mostra(j); } });
@@ -507,7 +499,7 @@ html{scroll-behavior:smooth}
       lupa.style.backgroundImage='url('+(zoom[j]||f.querySelector('img').currentSrc)+')';
       lupa.style.backgroundSize=(r.width*Z)+'px '+(r.height*Z)+'px';
       lupa.style.backgroundPosition=(L/2-x*Z)+'px '+(L/2-y*Z)+'px';
-      lupa.classList.add('on'); alvo.classList.remove('on'); });
+      lupa.classList.add('on'); });
     f.addEventListener('pointerleave',function(){ lupa.classList.remove('on'); });
   });
   bt.forEach(function(b,j){ b.addEventListener('click',function(){ mexeu=true; mostra(j); }); });
