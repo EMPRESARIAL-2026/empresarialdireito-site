@@ -58,12 +58,18 @@
         "precatorios",
         "cmn"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 4190945,
         "autor": "Tumisu",
         "pagina": "https://pixabay.com/photos/audit-accounting-ledger-figures-4190945/",
         "url": "https://pixabay.com/get/g2b9ef6ace5ec6eb2647a748bfdff92286dceaf60d43fe98e0820e650a66b0078de728a565ee243b8727269a94bae0dd7fc77fd7442fcc764764ec9d680b658d8_1280.jpg",
+        "busca": "magnifying glass financial documents"
+      },
+      "foto": {
+        "id": 4190945,
+        "autor": "Tumisu",
+        "pagina": "https://pixabay.com/photos/audit-accounting-ledger-figures-4190945/",
         "busca": "magnifying glass financial documents"
       }
     },
