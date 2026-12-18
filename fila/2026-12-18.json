@@ -21,7 +21,7 @@
         "energia",
         "acordo"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 3112436,
         "autor": "jplenio",
@@ -34,7 +34,10 @@
         "autor": "jplenio",
         "pagina": "https://pixabay.com/photos/industry-power-pole-power-line-3112436/",
         "busca": "electricity transmission tower"
-      }
+      },
+      "media_id": "17902612473611496",
+      "permalink": "https://www.instagram.com/p/DhFo9EsJLEP/",
+      "publicado_em": "2026-12-18 08:25"
     },
     {
       "slot": 2,
