@@ -1,0 +1,69 @@
+{
+  "data": "2026-12-18",
+  "criado_em": "2026-12-18 06:44",
+  "posts": [
+    {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-17-cemig-acordo-mediacao-governo-minas.md",
+      "manchete": "Cemig fecha mediação e pagará <em>R$ 329,5 milhões</em> ao governo de Minas",
+      "tema": "Contratos e arbitragem",
+      "fotos": [
+        "power lines sunset",
+        "electricity transmission tower",
+        "electrical substation"
+      ],
+      "estilo": "A",
+      "legenda": "Cemig e governo de Minas encerram duas disputas com um acordo de mediação.\n\nO termo foi assinado na quarta-feira (16) no Compor, centro de autocomposição do Ministério Público de Minas Gerais. Ele resolve a correção de aportes feitos pelo Estado em 1995, 1996 e 1998 como adiantamento para futuro aumento de capital, que não foram convertidos em ações, e créditos da Cemig ligados a obras de distribuição de energia.\n\nNa prática: a Cemig pagará R$ 329,5 milhões ao Estado, com data-base de 30 de setembro e atualização pela Selic, em pagamento previsto até esta sexta-feira (18). O efeito financeiro será reconhecido no balanço do 4º trimestre de 2026.\n\nFonte: InvestNews.",
+      "hashtags": [
+        "direitoempresarial",
+        "mediacao",
+        "cemig",
+        "energia",
+        "acordo"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-17-fidc-creditos-judiciais-auditoria-cmn.md",
+      "manchete": "Fundos de créditos judiciais terão auditoria e dados mensais a partir de <em>4 de janeiro</em>",
+      "tema": "Mercado de capitais",
+      "fotos": [
+        "magnifying glass financial documents",
+        "archive shelves boxes",
+        "financial charts paper"
+      ],
+      "estilo": "A",
+      "legenda": "Os FIDCs que compram direitos discutidos na Justiça entram em 2027 com regras mais rígidas.\n\nDesde outubro, a Resolução CMN n.º 5.343 proíbe esses fundos de comprar créditos judiciais sem trânsito em julgado, mas não os obriga a vender os que já têm. Segundo a Uqbar, eram 361 FIDCs de ações judiciais e precatórios em outubro, com R$ 46,6 bilhões de patrimônio.\n\nNa prática: a partir de 4 de janeiro, esses fundos terão de definir critérios de precificação, submeter a avaliação da carteira a auditoria independente e divulgar dados ao menos uma vez por mês.\n\nFonte: InfoMoney.",
+      "hashtags": [
+        "direitoempresarial",
+        "fidc",
+        "mercadodecapitais",
+        "precatorios",
+        "cmn"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-17-tjsp-mantem-proibicao-carreta-furacao-fofao.md",
+      "manchete": "TJ-SP mantém proibição de concorrente da Carreta Furacão usar o <em>Fofão</em>",
+      "tema": "Propriedade intelectual",
+      "fotos": [
+        "fairground ride lights night",
+        "amusement park lights",
+        "carnival lights bokeh"
+      ],
+      "estilo": "B",
+      "legenda": "Quem tem licença exclusiva de um personagem pode barrar concorrentes?\n\nPara a 1ª Câmara de Direito Empresarial do TJ-SP, sim. O colegiado manteve a proibição de a Tio Beto Produções usar o Fofão enquanto vigorar a licença exclusiva do grupo da Carreta Furacão, até agosto de 2029, e confirmou a condenação por danos morais e materiais. Para o relator, desembargador Rui Cascaldi, a licença não transfere a titularidade dos direitos autorais, mas não impede a licenciada de defender a exclusividade que contratou.\n\nE você, acha que o licenciado deve poder agir sozinho contra quem usa o personagem? Conta aqui nos comentários.\n\nFonte: ConJur.",
+      "hashtags": [
+        "direitoempresarial",
+        "propriedadeintelectual",
+        "direitoautoral",
+        "licenciamento",
+        "tjsp"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
