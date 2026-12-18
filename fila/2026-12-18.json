@@ -95,12 +95,18 @@
         "licenciamento",
         "tjsp"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 7439636,
         "autor": "Leonhard_Niederwimmer",
         "pagina": "https://pixabay.com/photos/ferris-wheel-amusement-park-fair-7439636/",
         "url": "https://pixabay.com/get/g9f3c49755820454808c18fbbcac77e7741cdc060ee4f70ecff72d20ec49f1ed56a049ee2766ee19d5faf731a035518fe6078ae8e96b87e2fd025ce384b9d90f0_1280.jpg",
+        "busca": "fairground ride lights night"
+      },
+      "foto": {
+        "id": 7439636,
+        "autor": "Leonhard_Niederwimmer",
+        "pagina": "https://pixabay.com/photos/ferris-wheel-amusement-park-fair-7439636/",
         "busca": "fairground ride lights night"
       }
     }
