@@ -21,12 +21,18 @@
         "energia",
         "acordo"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 3112436,
         "autor": "jplenio",
         "pagina": "https://pixabay.com/photos/industry-power-pole-power-line-3112436/",
         "url": "https://pixabay.com/get/g0bc850c9b4ecbd1a98bd201e5e31c5de3adf80f41c1d2222aa497a6b61a4ea638715d9aac552a8dc80c4c9d988d6f6f06ba1d1d6089e59c3ced184b9a8d9f252_1280.jpg",
+        "busca": "electricity transmission tower"
+      },
+      "foto": {
+        "id": 3112436,
+        "autor": "jplenio",
+        "pagina": "https://pixabay.com/photos/industry-power-pole-power-line-3112436/",
         "busca": "electricity transmission tower"
       }
     },
