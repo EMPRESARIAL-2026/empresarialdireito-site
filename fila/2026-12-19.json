@@ -60,7 +60,7 @@
         "reformatributaria",
         "cade"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 2572110,
         "autor": "justynaandryszek",
@@ -73,7 +73,10 @@
         "autor": "justynaandryszek",
         "pagina": "https://pixabay.com/photos/books-magazines-newspapers-book-2572110/",
         "busca": "newsprint texture"
-      }
+      },
+      "media_id": "18141803062572052",
+      "permalink": "https://www.instagram.com/p/DhIaMzbjcfY/",
+      "publicado_em": "2026-12-19 10:13"
     }
   ]
 }
