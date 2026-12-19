@@ -1,0 +1,66 @@
+{
+  "data": "2026-12-19",
+  "criado_em": "2026-12-19 07:47",
+  "posts": [
+    {
+      "slot": 1,
+      "tipo": "resumo",
+      "periodo": "14/12 a 18/12",
+      "itens": [
+        {
+          "noticia": "src/noticias/2026-12-15-stf-maioria-manter-reducao-jornada-escala-6x1.md",
+          "tema": "Trabalhista",
+          "manchete": "STF mantém a transição do fim da escala 6x1, com <em>42 horas</em> semanais desde 16/12",
+          "resumo": "O Plenário rejeitou adiar a EC 141/2026, como pediam CNC, CNI e CACB. O limite de 40 horas semanais vem em dezembro de 2027.",
+          "fonte": "ConJur",
+          "foto_id": 3738903
+        },
+        {
+          "noticia": "src/noticias/2026-12-18-stf-plenario-referenda-cbs-ibs-janeiro-2027.md",
+          "tema": "Tribunais",
+          "manchete": "STF mantém para janeiro de 2027 o início da cobrança de <em>CBS e IBS</em>",
+          "resumo": "Por 7 a 3, o Plenário referendou a decisão de Toffoli que negou os pedidos de adiamento de CNA, CNC, CNT e CNS, em análise cautelar.",
+          "fonte": "ConJur"
+        },
+        {
+          "noticia": "src/noticias/2026-12-16-senado-aprova-mercados-digitais-cade-sancao.md",
+          "tema": "Concorrência",
+          "manchete": "Senado aprova projeto que permite ao Cade regular <em>big techs</em>; texto vai à sanção",
+          "resumo": "Aprovado por 39 a 34, o PL n.º 4.675/2025 pode alcançar grupos com faturamento acima de R$ 50 bilhões no mundo ou R$ 5 bilhões no Brasil.",
+          "fonte": "Agência Senado",
+          "foto_id": 8118380
+        },
+        {
+          "noticia": "src/noticias/2026-12-15-americanas-acordo-receita-divida-tributaria.md",
+          "tema": "Tributário",
+          "manchete": "Americanas fecha acordo com a Receita sobre dívida de <em>R$ 7,5 bilhões</em>",
+          "resumo": "Cerca de R$ 3,5 bilhões são descontos e R$ 2,8 bilhões saem em créditos fiscais. O R$ 1,2 bilhão restante será pago em até dez anos.",
+          "fonte": "Money Times",
+          "foto_id": 1275480
+        },
+        {
+          "noticia": "src/noticias/2026-12-14-raizen-detalha-novas-dividas-recuperacao-extrajudicial.md",
+          "tema": "Recuperação judicial e falência",
+          "manchete": "Raízen detalha juros e prazos das novas dívidas da <em>recuperação extrajudicial</em>",
+          "resumo": "Os juros variam conforme a empresa do grupo, sem garantias cruzadas, e os vencimentos ficam entre 2032 e 2035.",
+          "fonte": "InfoMoney",
+          "foto_id": 439880
+        }
+      ],
+      "fotos": [
+        "newspapers pile",
+        "newsprint texture",
+        "fountain pen documents"
+      ],
+      "legenda": "Resumo da semana: as notícias que marcaram o Direito Empresarial de 14/12 a 18/12.\n\n1. STF mantém a transição do fim da escala 6x1, com 42 horas semanais desde 16/12\n2. STF mantém para janeiro de 2027 o início da cobrança de CBS e IBS\n3. Senado aprova projeto que permite ao Cade regular big techs; texto vai à sanção\n4. Americanas fecha acordo com a Receita sobre dívida de R$ 7,5 bilhões\n5. Raízen detalha juros e prazos das novas dívidas da recuperação extrajudicial\n\nQual delas mais impacta o seu trabalho? Conta aqui nos comentários.\n\nFontes: ConJur, Agência Senado, Money Times, InfoMoney.",
+      "hashtags": [
+        "direitoempresarial",
+        "resumodasemana",
+        "escala6x1",
+        "reformatributaria",
+        "cade"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
