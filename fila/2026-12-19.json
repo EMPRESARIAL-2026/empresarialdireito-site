@@ -77,6 +77,63 @@
       "media_id": "18141803062572052",
       "permalink": "https://www.instagram.com/p/DhIaMzbjcfY/",
       "publicado_em": "2026-12-19 10:13"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-15-stj-buser-fretamento-circuito-aberto-irregular.md",
+      "manchete": "Buser não pode oferecer fretamento <em>só de ida</em>, decide 2ª Turma do STJ",
+      "tema": "Tribunais",
+      "fotos": [
+        "bus interior seats",
+        "coach bus road",
+        "highway dusk"
+      ],
+      "estilo": "A",
+      "legenda": "Uma plataforma pode vender trechos avulsos em ônibus de fretamento?\n\nPara a 2ª Turma do STJ, não. Por unanimidade, o colegiado deu parcial provimento a recursos da ANTT e de um sindicato e restabeleceu a sentença que impede a Buser de oferecer viagens em circuito aberto, modalidade que dispensa o retorno do mesmo grupo. O TRF da 2ª Região havia considerado a atividade lícita.\n\nNa prática: continua válida a exigência do circuito fechado, em que o mesmo grupo faz a ida e a volta. A turma ressalvou que a ANTT pode regulamentar novos modelos no futuro.\n\nFonte: Migalhas.",
+      "hashtags": [
+        "direitoempresarial",
+        "stj",
+        "buser",
+        "antt",
+        "transporte"
+      ],
+      "foto_fixa": {
+        "id": 349817,
+        "autor": "PublicDomainArchive",
+        "pagina": "https://pixabay.com/photos/seat-public-transport-bus-vehicle-349817/",
+        "url": "https://pixabay.com/get/g599968ef97ced303633008fe55cb5d1919f03a2145ba3dc424175742cfeae86d340eac7a09f3d6e93960cee119b4317ba160ecfb8ca7f39afba39f6bbaa08933_1280.jpg",
+        "busca": "bus interior seats"
+      },
+      "status": "pendente",
+      "republicacao_de": "2026-12-16 horário 2 (erro: Download da foto falhou: HTTP 429)"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-15-jbs-wesley-batista-preside-conselho-filho-ceo.md",
+      "manchete": "Acionistas da JBS elegem Wesley Batista presidente do conselho e confirmam o <em>filho como CEO global</em>",
+      "tema": "Societário",
+      "fotos": [
+        "amsterdam office buildings",
+        "cattle herd field",
+        "leather office chair"
+      ],
+      "estilo": "B",
+      "legenda": "Pai na presidência do conselho e filho no cargo de CEO: funciona?\n\nNa JBS, será assim a partir de 1º de janeiro de 2027. Em assembleia na terça-feira (15), em Amsterdã, os acionistas elegeram Wesley Batista para presidir o conselho de administração e confirmaram Wesley Batista Filho como CEO global. Fundos de pensão, entre eles o americano CalPERS, foram contra a escolha do pai; a família Batista reúne cerca de 86% dos direitos de voto.\n\nE você, o que acha de pai e filho nessas duas posições em uma companhia aberta? Conta aqui nos comentários.\n\nFonte: Times Brasil.",
+      "hashtags": [
+        "direitoempresarial",
+        "societario",
+        "jbs",
+        "governancacorporativa"
+      ],
+      "foto_fixa": {
+        "id": 4142561,
+        "autor": "lettinck",
+        "pagina": "https://pixabay.com/photos/architecture-business-amsterdam-4142561/",
+        "url": "https://pixabay.com/get/g54d5f65803f50e29603be6998397543611fbd456c03afb81f335bdd39d8889fa85e0758968beebbc440876625cfbd25e7441a9dde7fb2d4ea866401ad2dcc006_1280.jpg",
+        "busca": "amsterdam office buildings"
+      },
+      "status": "pendente",
+      "republicacao_de": "2026-12-16 horário 3 (erro: Meta POST /17841434571266645/media_publish: Media ID is not available (code 9007)"
     }
   ]
 }
