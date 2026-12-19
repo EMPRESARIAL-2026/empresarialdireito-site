@@ -422,7 +422,7 @@ async function montarCarrossel(igId, urls, legenda) {
 
 // Procura, entre os últimos posts da conta, o que tem esta legenda (para não publicar duas vezes).
 async function acharPublicado(igId, legenda) {
-  const r = await graph('GET', `/${igId}/media`, { fields: 'id,caption,permalink,timestamp', limit: '10' }).catch(() => ({ data: [] }));
+  const r = await graph('GET', `/${igId}/media`, { fields: 'id,caption,permalink,timestamp', limit: '25' }).catch(() => ({ data: [] }));
   const norm = (s) => String(s || '').replace(/\s+/g, ' ').trim().slice(0, 300);
   const achado = (r.data || []).find((m) => norm(m.caption) === norm(legenda));
   return achado ? achado.id : null;
@@ -471,6 +471,15 @@ async function publicar(slot) {
   const usadas = lerJSON(arqUsadas, []);
   try {
     const igId = await idDaConta();
+    // Trava contra post repetido (republicação de post que deu erro, execução repetida): se um post com a mesma
+    // legenda já está entre os últimos da conta, só registra o link e não publica de novo (19/12/2026).
+    const jaPublicado = await acharPublicado(igId, legendaFinal(post));
+    if (jaPublicado) {
+      const info = await graph('GET', `/${jaPublicado}`, { fields: 'permalink' }).catch(() => ({}));
+      Object.assign(post, { status: 'publicado', media_id: jaPublicado, permalink: info.permalink || null, observacao: 'Já estava publicado; nada foi publicado de novo.', erro: undefined });
+      log(`Este post já está na conta (${info.permalink || jaPublicado}); nada foi publicado de novo.`);
+      return;
+    }
     const foto = post.foto_fixa
       ? { ...post.foto_fixa }
       : await escolherFoto(post.fotos, usadas, post.permitir_pessoas === true);
