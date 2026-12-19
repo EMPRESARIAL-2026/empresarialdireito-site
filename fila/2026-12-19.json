@@ -60,7 +60,14 @@
         "reformatributaria",
         "cade"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 2572110,
+        "autor": "justynaandryszek",
+        "pagina": "https://pixabay.com/photos/books-magazines-newspapers-book-2572110/",
+        "url": "https://pixabay.com/get/g0fa1c19caedcba6515af1282c3475e77d842e961b2ba6467b8bea499394adc03489e29eac5a07f0f4068f599082cd9a5b43addb8574fe10e235ea9d0a8916531_1280.jpg",
+        "busca": "newsprint texture"
+      }
     }
   ]
 }
