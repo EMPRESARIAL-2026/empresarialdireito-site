@@ -54,9 +54,33 @@ async function graph(metodo, caminho, params = {}) {
   const json = await resp.json().catch(() => ({}));
   if (!resp.ok || json.error) {
     const e = json.error || {};
-    throw new Error(`Meta ${metodo} ${caminho}: ${e.message || resp.status} (code ${e.code ?? '-'}, subcode ${e.error_subcode ?? '-'})`);
+    const erro = new Error(`Meta ${metodo} ${caminho}: ${e.message || resp.status} (code ${e.code ?? '-'}, subcode ${e.error_subcode ?? '-'})`);
+    Object.assign(erro, { code: e.code, subcode: e.error_subcode, transitorio: e.is_transient === true, http: resp.status });
+    throw erro;
   }
   return json;
+}
+
+// Erros passageiros (lição de 16/12/2026): tenta de novo, com espera crescente, em vez de desistir na primeira falha.
+const statusPassageiro = (s) => s === 429 || s >= 500;
+async function fetchComRetentativa(url, opcoes = {}, rotulo = 'Requisição', tentativas = 6) {
+  let espera = 5000;
+  for (let i = 1; ; i++) {
+    let r;
+    try { r = await fetch(url, opcoes); }
+    catch (e) {
+      if (i >= tentativas) throw e;
+      log(`${rotulo}: ${e.message}; nova tentativa em ${espera / 1000}s (${i}/${tentativas}).`);
+      await esperar(espera); espera = Math.min(espera * 2, 60000);
+      continue;
+    }
+    if (!statusPassageiro(r.status) || i >= tentativas) return r;
+    const ra = Number(r.headers.get('retry-after'));
+    const t = Number.isFinite(ra) && ra > 0 ? Math.min(ra * 1000, 90000) : espera;
+    log(`${rotulo}: HTTP ${r.status}; nova tentativa em ${Math.round(t / 1000)}s (${i}/${tentativas}).`);
+    await r.body?.cancel().catch(() => {});
+    await esperar(t); espera = Math.min(espera * 2, 60000);
+  }
 }
 
 // ---------- conta do Instagram ----------
@@ -103,7 +127,7 @@ function tagsDe(h) {
 async function pixabay(params) {
   const url = new URL('https://pixabay.com/api/');
   url.search = new URLSearchParams({ key: PIXABAY, image_type: 'photo', safesearch: 'true', lang: 'en', ...params }).toString();
-  const r = await fetch(url);
+  const r = await fetchComRetentativa(url, {}, 'Pixabay (busca)');
   if (!r.ok) { log(`Pixabay ${JSON.stringify(params)}: HTTP ${r.status}`); return []; }
   return (await r.json()).hits || [];
 }
@@ -161,7 +185,7 @@ async function fotoPorId(id) {
 }
 
 async function baixar(url, destino) {
-  const r = await fetch(url);
+  const r = await fetchComRetentativa(url, {}, 'Download da foto');
   if (!r.ok) throw new Error(`Download da foto falhou: HTTP ${r.status}`);
   fs.writeFileSync(destino, Buffer.from(await r.arrayBuffer()));
 }
@@ -396,6 +420,44 @@ async function montarCarrossel(igId, urls, legenda) {
   return c.id;
 }
 
+// Procura, entre os últimos posts da conta, o que tem esta legenda (para não publicar duas vezes).
+async function acharPublicado(igId, legenda) {
+  const r = await graph('GET', `/${igId}/media`, { fields: 'id,caption,permalink,timestamp', limit: '10' }).catch(() => ({ data: [] }));
+  const norm = (s) => String(s || '').replace(/\s+/g, ' ').trim().slice(0, 300);
+  const achado = (r.data || []).find((m) => norm(m.caption) === norm(legenda));
+  return achado ? achado.id : null;
+}
+
+// Publica o contêiner. Em 16/12/2026 a Meta respondeu "Media ID is not available" (code 9007, subcode 2207027)
+// com o contêiner já FINISHED: é falha passageira, e às vezes o post sai mesmo com o erro. Por isso, antes de cada
+// nova tentativa, confere se o contêiner já foi publicado (status PUBLISHED) e, se foi, não publica de novo.
+const TENTATIVAS_PUBLICACAO = 6;
+function erroPassageiroMeta(e) {
+  if (e.code === undefined) return true; // falha de rede: o pedido pode ter chegado ou não; a conferência abaixo decide
+  return e.transitorio || [1, 2, 4, 9007, -1, -2].includes(e.code) || statusPassageiro(e.http || 0);
+}
+async function publicarContainer(igId, container, legenda) {
+  await esperar(5000);
+  for (let i = 1; ; i++) {
+    try {
+      return (await graph('POST', `/${igId}/media_publish`, { creation_id: container })).id;
+    } catch (e) {
+      if (i >= TENTATIVAS_PUBLICACAO || !erroPassageiroMeta(e)) throw e;
+      const espera = Math.min(15000 * i, 60000);
+      log(`${e.message}; conferindo e tentando de novo em ${espera / 1000}s (${i}/${TENTATIVAS_PUBLICACAO}).`);
+      await esperar(espera);
+      const st = await graph('GET', `/${container}`, { fields: 'status_code' }).catch(() => ({}));
+      if (st.status_code === 'PUBLISHED') {
+        log('A Meta acusou erro, mas o carrossel já foi publicado; não publico de novo.');
+        return await acharPublicado(igId, legenda);
+      }
+      if (st.status_code === 'ERROR' || st.status_code === 'EXPIRED') throw new Error(`Contêiner ${container}: ${st.status_code} (depois de: ${e.message})`);
+      const ja = await acharPublicado(igId, legenda);
+      if (ja) { log('O post já aparece na conta; não publico de novo.'); return ja; }
+    }
+  }
+}
+
 async function publicar(slot) {
   const data = hojeSP();
   const arqFila = path.join(DADOS, 'fila', `${data}.json`);
@@ -424,10 +486,10 @@ async function publicar(slot) {
     for (const a of arquivos) urls.push(await urlPublica(a));
     const legenda = legendaFinal(post, foto);
     const container = await montarCarrossel(igId, urls, legenda);
-    const pub = await graph('POST', `/${igId}/media_publish`, { creation_id: container });
-    const info = await graph('GET', `/${pub.id}`, { fields: 'permalink' }).catch(() => ({}));
-    Object.assign(post, { status: 'publicado', media_id: pub.id, permalink: info.permalink || null, publicado_em: agoraSP(), erro: undefined });
-    log(`Publicado: ${info.permalink || pub.id}`);
+    const pubId = await publicarContainer(igId, container, legenda);
+    const info = pubId ? await graph('GET', `/${pubId}`, { fields: 'permalink' }).catch(() => ({})) : {};
+    Object.assign(post, { status: 'publicado', media_id: pubId || null, permalink: info.permalink || null, publicado_em: agoraSP(), erro: undefined, container_id: container });
+    log(`Publicado: ${info.permalink || pubId || '(link não encontrado; conferir no perfil)'}`);
   } catch (e) {
     post.status = 'erro';
     post.erro = String(e.message).slice(0, 500);
