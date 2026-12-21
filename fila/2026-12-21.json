@@ -59,7 +59,7 @@
         "ibs",
         "stf"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "revisado_em": "2026-12-21 11:38",
       "substituiu": "src/noticias/2026-12-19-mendonca-prorroga-suspensao-multas-nr1.md",
       "foto_fixa": {
@@ -67,6 +67,12 @@
         "autor": "stevepb",
         "pagina": "https://pixabay.com/photos/calculator-calculation-insurance-1044172/",
         "url": "https://pixabay.com/get/gee0844b402a447a415c1bb32b830ebbde628da421a1407e7d6be3c1874dc457e85533e11c7e487952dc7ef43a5081dd19fc7585946a9cf45cd706805af6ddfc8_1280.jpg",
+        "busca": "calculator invoices desk"
+      },
+      "foto": {
+        "id": 1044172,
+        "autor": "stevepb",
+        "pagina": "https://pixabay.com/photos/calculator-calculation-insurance-1044172/",
         "busca": "calculator invoices desk"
       }
     },
