@@ -99,12 +99,18 @@
         "direitosdearena",
         "sportrecife"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 10335537,
         "autor": "Begench_Begenjov",
         "pagina": "https://pixabay.com/photos/soccer-goal-ball-net-kick-10335537/",
         "url": "https://pixabay.com/get/ge19ea75910ec68c85dc0f39226c0672be96227ce130c1bf6191f24529fe24d0b4050ec319d365019b4d61c28bf1227ef0a2dc018aded32accae614413ae06b65_1280.jpg",
+        "busca": "soccer goal net close up"
+      },
+      "foto": {
+        "id": 10335537,
+        "autor": "Begench_Begenjov",
+        "pagina": "https://pixabay.com/photos/soccer-goal-ball-net-kick-10335537/",
         "busca": "soccer goal net close up"
       }
     },
