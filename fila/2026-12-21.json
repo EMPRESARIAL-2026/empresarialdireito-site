@@ -42,31 +42,26 @@
     },
     {
       "slot": 2,
-      "noticia": "src/noticias/2026-12-19-mendonca-prorroga-suspensao-multas-nr1.md",
-      "manchete": "Mendonça prorroga até março a suspensão de multas da <em>NR-1</em> sobre riscos psicossociais",
-      "tema": "Trabalhista",
+      "noticia": "src/noticias/2026-12-21-agu-stf-acordo-adiar-cbs-ibs-marco.md",
+      "manchete": "Governo pede aval do STF para adiar a cobrança de <em>CBS e IBS</em> para março",
+      "tema": "Tributário",
       "fotos": [
-        "empty office desk window",
-        "office chairs meeting room",
-        "desk lamp notebook office"
+        "calendar planner desk",
+        "calculator invoices desk",
+        "office binders shelf"
       ],
       "estilo": "A",
-      "legenda": "As empresas seguem sem multa pelas regras da NR-1 sobre riscos psicossociais no trabalho.\n\nO ministro André Mendonça, do STF, prorrogou por 90 dias, a contar de 23 de dezembro, a suspensão das penalidades baseadas em cinco dispositivos da norma. A Confenen, entidade dos estabelecimentos de ensino, pedia que a suspensão durasse até o julgamento definitivo ou até uma audiência de conciliação, e foi atendida só em parte.\n\nNa prática: a NR-1 continua em vigor, e os fiscais podem seguir atuando e expedir recomendações. O que fica suspenso até março de 2027 são as multas e outras penalidades com base nesses cinco dispositivos.\n\nFonte: Migalhas.",
+      "legenda": "A cobrança de CBS e IBS pode ficar para 1º de março de 2027?\n\nO governo pediu que sim. A AGU levou ao ministro Dias Toffoli, do STF, um acordo com entidades empresariais que adia em dois meses o início da cobrança dos novos tributos, previsto para 1º de janeiro. O pedido é de homologação em decisão individual, com efeito imediato e referendo posterior dos demais ministros.\n\nNa prática: o adiamento ainda depende do aval de Toffoli. Se o acordo for homologado, PIS, Cofins, IPI e IOF-Seguros continuam a ser cobrados em janeiro e fevereiro, e o ICMS e o ISS seguem na sistemática atual.\n\nFonte: InfoMoney.",
       "hashtags": [
         "direitoempresarial",
-        "nr1",
-        "stf",
-        "trabalhista",
-        "saudemental"
+        "reformatributaria",
+        "cbs",
+        "ibs",
+        "stf"
       ],
       "status": "pendente",
-      "foto_fixa": {
-        "id": 2548826,
-        "autor": "patricksommer",
-        "pagina": "https://pixabay.com/photos/meeting-conference-meet-teamwork-2548826/",
-        "url": "https://pixabay.com/get/g5ff2b011ba423821ae68333283f04cf974724fca5d79aad72d3266bcb3c6e973ff3ce055a9de9064acc2bda34e572caf1c7b0539ae86a1ca5b669df4dc34a275_1280.jpg",
-        "busca": "office chairs meeting room"
-      }
+      "revisado_em": "2026-12-21 11:38",
+      "substituiu": "src/noticias/2026-12-19-mendonca-prorroga-suspensao-multas-nr1.md"
     },
     {
       "slot": 3,
