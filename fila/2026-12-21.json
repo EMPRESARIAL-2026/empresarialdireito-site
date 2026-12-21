@@ -21,12 +21,18 @@
         "cnib",
         "credito"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 1407562,
         "autor": "AS_Photography",
         "pagina": "https://pixabay.com/photos/house-keys-the-door-castle-1407562/",
         "url": "https://pixabay.com/get/g3fed9b20bcda2c5b5a8d84b150170ed5a94cf2803a6c307e08be98e92074870501bfd4716218e79d59088d89e11c626b0e87d5b39e5738e858b0a79b2ab2dde8_1280.jpg",
+        "busca": "house keys door lock"
+      },
+      "foto": {
+        "id": 1407562,
+        "autor": "AS_Photography",
+        "pagina": "https://pixabay.com/photos/house-keys-the-door-castle-1407562/",
         "busca": "house keys door lock"
       }
     },
