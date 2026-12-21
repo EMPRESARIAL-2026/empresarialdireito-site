@@ -1,0 +1,39 @@
+{
+  "data": "2026-12-21",
+  "criado_em": "2026-12-21 06:46",
+  "posts": [
+    {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-20-stj-tese-cnib-medida-executiva-atipica.md",
+      "manchete": "STJ fixa tese: devedor pode ir para a central de <em>indisponibilidade de bens</em>",
+      "tema": "Tribunais",
+      "fotos": ["house keys door lock", "old keys close up", "real estate documents desk"],
+      "estilo": "A",
+      "legenda": "O juiz pode incluir o devedor na Central Nacional de Indisponibilidade de Bens (CNIB) para levar ao pagamento da dívida?\n\nA 2ª Seção do STJ respondeu que sim, em tese vinculante fixada no REsp 2.281.774, em sessão virtual encerrada em 16 de dezembro. A CNIB reúne em um sistema eletrônico as ordens de bloqueio de bens de todo o país.\n\nNa prática: a medida vale para as execuções cíveis, mas só de forma subsidiária, depois de esgotados os meios comuns de cobrança, e com os requisitos do Tema 1.137. Segundo o relator, ministro Ricardo Villas Bôas Cueva, a anotação dá publicidade à restrição, sem impedir negócios com o imóvel.\n\nFonte: ConJur.",
+      "hashtags": ["direitoempresarial", "stj", "execucao", "cnib", "credito"],
+      "status": "pendente"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-19-mendonca-prorroga-suspensao-multas-nr1.md",
+      "manchete": "Mendonça prorroga até março a suspensão de multas da <em>NR-1</em> sobre riscos psicossociais",
+      "tema": "Trabalhista",
+      "fotos": ["empty office desk window", "office chairs meeting room", "desk lamp notebook office"],
+      "estilo": "A",
+      "legenda": "As empresas seguem sem multa pelas regras da NR-1 sobre riscos psicossociais no trabalho.\n\nO ministro André Mendonça, do STF, prorrogou por 90 dias, a contar de 23 de dezembro, a suspensão das penalidades baseadas em cinco dispositivos da norma. A Confenen, entidade dos estabelecimentos de ensino, pedia que a suspensão durasse até o julgamento definitivo ou até uma audiência de conciliação, e foi atendida só em parte.\n\nNa prática: a NR-1 continua em vigor, e os fiscais podem seguir atuando e expedir recomendações. O que fica suspenso até março de 2027 são as multas e outras penalidades com base nesses cinco dispositivos.\n\nFonte: Migalhas.",
+      "hashtags": ["direitoempresarial", "nr1", "stf", "trabalhista", "saudemental"],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-18-socios-sport-cessao-direitos-arena-legitimidade.md",
+      "manchete": "Sócios do Sport não podem contestar sozinhos a cessão de <em>direitos de arena</em>, decide juiz",
+      "tema": "Societário",
+      "fotos": ["football stadium grass", "soccer goal net close up", "stadium floodlights night"],
+      "estilo": "B",
+      "legenda": "O sócio de um clube pode ir à Justiça, por conta própria, contra um contrato assinado pelo clube?\n\nPara a 31ª Vara Cível do Recife, não. O juiz extinguiu, sem analisar o mérito, a ação de três sócios do Sport que queriam anular o acordo pelo qual o clube cedeu parte de seus direitos de arena por 50 anos, em troca de antecipação de mais de R$ 100 milhões. A decisão considerou que esses direitos são do clube, e não de cada associado, e apontou como caminhos o Conselho Deliberativo ou uma assembleia geral extraordinária convocada com o apoio de ao menos 500 associados.\n\nE você, acha que o sócio deveria poder questionar sozinho esse tipo de contrato? Conta aqui nos comentários.\n\nFonte: ConJur.",
+      "hashtags": ["direitoempresarial", "societario", "futebol", "direitosdearena", "sportrecife"],
+      "status": "pendente"
+    }
+  ]
+}
