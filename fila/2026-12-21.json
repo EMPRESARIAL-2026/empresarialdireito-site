@@ -107,6 +107,28 @@
         "url": "https://pixabay.com/get/ge19ea75910ec68c85dc0f39226c0672be96227ce130c1bf6191f24529fe24d0b4050ec319d365019b4d61c28bf1227ef0a2dc018aded32accae614413ae06b65_1280.jpg",
         "busca": "soccer goal net close up"
       }
+    },
+    {
+      "slot": 4,
+      "extra": "Pedido do Patrick em 21/12/2026: publicar a decisão do STF assim que saiu",
+      "noticia": "src/noticias/2026-12-21-toffoli-homologa-adiamento-cbs-ibs-marco.md",
+      "manchete": "Toffoli, do STF, homologa acordo e adia <em>CBS e IBS</em> para 1º de março",
+      "tema": "Tributário",
+      "fotos": [
+        "calendar date pen",
+        "binders folders office",
+        "documents pen desk"
+      ],
+      "estilo": "A",
+      "legenda": "Saiu a decisão: a cobrança de CBS e IBS não começa mais em janeiro.\n\nO ministro Dias Toffoli, do STF, homologou nesta segunda-feira (21) o acordo entre o governo federal e entidades do setor produtivo. O início da CBS, das novas alíquotas do IBS e do Imposto Seletivo passa para 1º de março de 2027, sem possibilidade de nova prorrogação.\n\nNa prática: PIS/Pasep, Cofins, IPI, IOF sobre seguros, ICMS e ISS seguem nas regras atuais até 28 de fevereiro. A decisão já vale em todo o país, mas ainda será submetida ao Plenário do STF.\n\nFonte: InfoMoney.",
+      "hashtags": [
+        "direitoempresarial",
+        "reformatributaria",
+        "cbs",
+        "ibs",
+        "stf"
+      ],
+      "status": "pendente"
     }
   ]
 }
