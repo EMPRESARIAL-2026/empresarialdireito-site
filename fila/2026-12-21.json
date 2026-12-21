@@ -128,12 +128,18 @@
         "ibs",
         "stf"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 2189800,
         "autor": "uwekern",
         "pagina": "https://pixabay.com/photos/meeting-plan-office-note-time-2189800/",
         "url": "https://pixabay.com/get/gdcd8483e8ccc50b7866162c931188652bc1310ac6ff7a7a0284c52087501c93d2b0e4df71c33b68e2ca9ca56031f641d7f4c95af01f3f69d3f14d69a5307e192_1280.jpg",
+        "busca": "calendar date pen"
+      },
+      "foto": {
+        "id": 2189800,
+        "autor": "uwekern",
+        "pagina": "https://pixabay.com/photos/meeting-plan-office-note-time-2189800/",
         "busca": "calendar date pen"
       }
     }
