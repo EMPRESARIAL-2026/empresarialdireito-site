@@ -58,12 +58,18 @@
         "criptoativos",
         "direitobancario"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 1726618,
         "autor": "stevepb",
         "pagina": "https://pixabay.com/photos/coins-banknotes-money-currency-1726618/",
         "url": "https://pixabay.com/get/g4570247e1951b3b911ca22e6f7245066f1401df493b9520dba929e4cea41dd22d2c6e894fd98c1b954bd2ed0535185d1ed0b2c8b3c585f5e848ef9a89025bcb3_1280.jpg",
+        "busca": "coins stack close up"
+      },
+      "foto": {
+        "id": 1726618,
+        "autor": "stevepb",
+        "pagina": "https://pixabay.com/photos/coins-banknotes-money-currency-1726618/",
         "busca": "coins stack close up"
       }
     },
