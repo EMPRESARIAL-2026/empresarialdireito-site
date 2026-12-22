@@ -1,0 +1,39 @@
+{
+  "data": "2026-12-22",
+  "criado_em": "2026-12-22 07:00",
+  "posts": [
+    {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-21-camara-aprova-direito-reparo-obsolescencia-programada.md",
+      "manchete": "Câmara aprova direito ao reparo e envia à sanção regra de <em>peças por 5 anos</em>",
+      "tema": "Regulatório",
+      "fotos": ["electronics repair workbench", "screwdriver set close up", "spare parts drawer"],
+      "estilo": "A",
+      "legenda": "Encurtar de propósito a vida útil de um produto vai virar prática abusiva?\n\nA Câmara aprovou o PL 805/2024, do Senado, que inclui no Código de Defesa do Consumidor a obsolescência programada e a recusa de acesso a peças, ferramentas, informações e manuais de reparo entre as práticas abusivas. O texto cria um capítulo sobre direito ao reparo e exige que o fabricante garanta ao consumidor a possibilidade de fazer o conserto também com peças usadas ou do mercado secundário.\n\nNa prática: se o projeto for sancionado, fabricantes, produtores e importadores terão de oferecer ferramentas e peças por pelo menos cinco anos a partir da chegada do produto ao mercado, com acesso também para serviços de reparo não credenciados, e manter uma plataforma digital com informações sobre reparo. A multa por descumprimento vai de R$ 10 mil a R$ 50 mil. O texto segue para sanção presidencial.\n\nFonte: Agência Câmara.",
+      "hashtags": ["direitoempresarial", "direitodoconsumidor", "direitoaoreparo", "obsolescenciaprogramada"],
+      "status": "pendente"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-21-bc-capital-a-vista-pagamento-consorcios-exchanges.md",
+      "manchete": "BC vai exigir capital pago <em>à vista</em> de instituições de pagamento, consórcios e exchanges",
+      "tema": "Bancário e crédito",
+      "fotos": ["bank vault door", "coins stack close up", "payment terminal"],
+      "estilo": "A",
+      "legenda": "O que muda para quem quer abrir uma fintech ou uma exchange de cripto?\n\nResoluções do CMN e do Banco Central publicadas no Diário Oficial de 21 de dezembro determinam que, em instituições de pagamento, administradoras de consórcio e exchanges de criptoativos, o capital subscrito em moeda corrente seja pago de forma integral e imediata. O pacote também veda, para instituições financeiras e administradoras de consórcio, o uso de escritório virtual ou espaço compartilhado como sede, e prevê o cancelamento da autorização em casos como o descumprimento contumaz e relevante de requisitos de capital mínimo e sede física.\n\nNa prática: as regras entram em vigor em 15 de fevereiro de 2027. A autorização caduca se a instituição não começar a funcionar em 12 meses, prazo que o BC pode prorrogar uma única vez por mais 12 meses, se o pedido for feito antes do fim do primeiro ano.\n\nFonte: InfoMoney.",
+      "hashtags": ["direitoempresarial", "bancocentral", "fintechs", "criptoativos", "direitobancario"],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-21-escala-5x2-natal-ano-novo-folga-supermercados.md",
+      "manchete": "Liminar impede rede de supermercados de contar Natal e Ano Novo como <em>folga semanal</em>",
+      "tema": "Trabalhista",
+      "fotos": ["supermarket aisle shelves", "december calendar", "grocery store checkout"],
+      "estilo": "B",
+      "legenda": "Natal e Ano Novo podem valer como uma das duas folgas semanais da escala 5x2?\n\nEm ação do sindicato dos empregados em supermercados de Salvador (Sintrasuper), a 32ª Vara do Trabalho de Salvador concedeu tutela de urgência para que uma rede não use os feriados de forma automática como repouso semanal remunerado nem os lance como débito no banco de horas. Para o juiz, a coincidência entre feriado e repouso não é proibida quando resulta de escalas regulares, mas a escala não pode ser montada de propósito para que as datas coincidam; a multa é de R$ 1,5 mil por empregado prejudicado e por semana, limitada a R$ 300 mil.\n\nE você, acha que o feriado pode contar como folga da semana? Conta aqui nos comentários.\n\nFonte: Migalhas.",
+      "hashtags": ["direitoempresarial", "direitotrabalhista", "escala5x2", "varejo"],
+      "status": "pendente"
+    }
+  ]
+}
