@@ -95,7 +95,7 @@
         "escala5x2",
         "varejo"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 10608230,
         "autor": "erwinbosman",
@@ -108,7 +108,11 @@
         "autor": "erwinbosman",
         "pagina": "https://pixabay.com/photos/christmas-25-december-10608230/",
         "busca": "december calendar"
-      }
+      },
+      "media_id": "17973285720218392",
+      "permalink": "https://www.instagram.com/p/DhREdetjR9l/",
+      "publicado_em": "2026-12-22 18:57",
+      "container_id": "18120133424152376"
     }
   ]
 }
