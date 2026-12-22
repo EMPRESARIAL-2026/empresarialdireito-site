@@ -58,7 +58,7 @@
         "criptoativos",
         "direitobancario"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 1726618,
         "autor": "stevepb",
@@ -71,7 +71,11 @@
         "autor": "stevepb",
         "pagina": "https://pixabay.com/photos/coins-banknotes-money-currency-1726618/",
         "busca": "coins stack close up"
-      }
+      },
+      "media_id": "18121054019158478",
+      "permalink": "https://www.instagram.com/p/DhQcaLwFK9R/",
+      "publicado_em": "2026-12-22 13:07",
+      "container_id": "18120116417152376"
     },
     {
       "slot": 3,
