@@ -95,12 +95,18 @@
         "escala5x2",
         "varejo"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 10608230,
         "autor": "erwinbosman",
         "pagina": "https://pixabay.com/photos/christmas-25-december-10608230/",
         "url": "https://pixabay.com/get/g5261e734f0fb4b50393d6e695986281f875a52d63efe193affdc99d76f036455042e9dda8196551f071f3feb842cabf3e7de5073f162e0b283b4e2c042d44369_1280.jpg",
+        "busca": "december calendar"
+      },
+      "foto": {
+        "id": 10608230,
+        "autor": "erwinbosman",
+        "pagina": "https://pixabay.com/photos/christmas-25-december-10608230/",
         "busca": "december calendar"
       }
     }
