@@ -20,12 +20,18 @@
         "direitoaoreparo",
         "obsolescenciaprogramada"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 1038522,
         "autor": "Bru-nO",
         "pagina": "https://pixabay.com/photos/soldering-soldering-station-tin-1038522/",
         "url": "https://pixabay.com/get/g103c31f909d1a5742d778454d9ab9461d1dc4b8b0ba008c96d3630cd648303c7d0823a0e9848e9e40c6a814339024112b9c8c0aa1cee4c55929261b6004f5722_1280.jpg",
+        "busca": "electronics repair workbench"
+      },
+      "foto": {
+        "id": 1038522,
+        "autor": "Bru-nO",
+        "pagina": "https://pixabay.com/photos/soldering-soldering-station-tin-1038522/",
         "busca": "electronics repair workbench"
       }
     },
