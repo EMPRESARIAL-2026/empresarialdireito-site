@@ -234,9 +234,8 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 .mt-vols{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .mt-vol article{box-sizing:border-box;height:100%;display:flex;flex-direction:column;border:1.5px solid #E4E4E4;border-radius:10px;padding:16px 18px 18px;background:#fff;transition:border-color .25s,box-shadow .25s}
 .mt-vol article:hover{border-color:#001250;box-shadow:0 18px 40px -24px rgba(0,18,80,.45)}
-.mt-vol-capa{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:4/3.3;border-radius:7px;background:#F1F2F5;margin-bottom:16px;overflow:hidden}
+.mt-vol-capa{position:relative;display:flex;align-items:center;justify-content:center;border-radius:7px;background:#F1F2F5;overflow:hidden}
 .mt-vol-capa img{display:block;height:84%;width:auto;border-radius:3px;box-shadow:0 2px 4px rgba(0,8,40,.18),0 16px 26px -12px rgba(0,8,40,.55);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
-.mt-vol article:hover .mt-vol-capa img{transform:translateY(-4px) rotate(-1deg)}
 .mt-vol-n{margin:0;font-size:13px;font-weight:700;color:#029B8E}
 .mt-vol h3{margin:4px 0 0;font-size:19px;line-height:1.2;font-weight:800;letter-spacing:-0.01em;color:#001250;text-wrap:balance}
 .mt-vol-s{margin:6px 0 0;font-size:13.5px;line-height:1.4;color:#6B7390}
@@ -256,7 +255,7 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 .mt-vol-col article:hover{border-color:#001250;box-shadow:0 18px 40px -20px rgba(0,18,80,.7)}
 .mt-vol-col .mt-vol-capa{background:linear-gradient(160deg,#F4F5F8 0%,#E6E9F0 100%)}
 .mt-leque img{position:absolute;height:58%;width:auto;left:calc(7% + var(--i) * 9.4%);top:calc(9% + var(--i) * 3.6%);border-radius:3px;box-shadow:0 1px 2px rgba(0,8,40,.25),0 14px 22px -10px rgba(0,8,40,.6);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-.mt-vol-col article:hover .mt-leque img{transform:translate(calc((var(--i) - 3) * 3px),calc((var(--i) - 3) * -2px))}
+.mt-vol-col article:hover .mt-leque.x img{transform:translate(calc((var(--i) - 3) * 3px),calc((var(--i) - 3) * -2px))}
 .mt-vol-col .mt-vol-n{color:#C4FF00}
 .mt-vol-col h3{color:#fff}
 .mt-vol-col .mt-vol-d{color:rgba(255,255,255,.78)}
@@ -268,8 +267,21 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 .mt-vol-col .mt-vol-b:hover{background:#D6FF4D}
 @media (max-width:1100px){.mt-vols{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:820px){.mt-vols{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
-@media (max-width:540px){.mt-vols{grid-template-columns:minmax(0,1fr)}.mt-vit{padding-top:48px}.mt-vol-capa{aspect-ratio:16/10}}
+@media (max-width:540px){.mt-vols{grid-template-columns:minmax(0,1fr)}.mt-vit{padding-top:48px}.mt-gira-in{aspect-ratio:16/10}}
 @media (prefers-reduced-motion:reduce){.mt-vol-capa img,.mt-leque img{transition:none}}
+/* giro da capa: frente com a capa, verso com a sinopse */
+.mt-gira{perspective:1200px;margin-bottom:16px;border-radius:7px;outline:none;cursor:pointer}
+.mt-gira:focus-visible{box-shadow:0 0 0 3px #C4FF00}
+.mt-gira-in{position:relative;aspect-ratio:4/3.3;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.75,.2,1)}
+.mt-gira .mt-fr,.mt-bk{position:absolute;inset:0;margin:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:7px}
+.mt-bk{transform:rotateY(180deg);background:#001250;color:#fff;padding:18px 18px;display:flex;flex-direction:column;justify-content:center;gap:8px;overflow:hidden}
+.mt-bk::before{content:"§";position:absolute;right:-6px;bottom:-34px;font-family:"Source Serif 4",Georgia,serif;font-size:150px;line-height:1;color:rgba(255,255,255,.05)}
+.mt-bk span{font-size:12px;font-weight:700;color:#C4FF00}
+.mt-bk p{position:relative;margin:0;font-size:14px;line-height:1.55;color:rgba(255,255,255,.9)}
+.mt-vol-col .mt-bk{background:#fff}.mt-vol-col .mt-bk p{color:#1D2547}.mt-vol-col .mt-bk::before{color:rgba(0,18,80,.05)}
+@media (hover:hover){.mt-vol article:hover .mt-gira-in{transform:rotateY(180deg)}}
+.mt-gira.vira .mt-gira-in,.mt-gira:focus-visible .mt-gira-in{transform:rotateY(180deg)}
+@media (prefers-reduced-motion:reduce){.mt-gira-in{transition:none}}
 /* páginas reais do material */
 .mt-pags{width:100%;max-width:520px;justify-self:end;animation:mtUp 1s .25s cubic-bezier(.2,.7,.2,1) both}
 .mt-monte{position:relative;aspect-ratio:900/1274;width:min(62%,320px);margin:20px 0 0 4%}
@@ -467,19 +479,17 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 <div class="mt-sec-h"><h2 id="mt-o">A coleção</h2><p>Sete volumes, um para cada área do Direito Empresarial.</p></div>
 <ul class="mt-vols">{% endraw %}{% for v in site.volumes %}{% if v.colecao %}
 <li class="mt-vol mt-vol-col"><article>
-<div class="mt-vol-capa mt-leque" aria-hidden="true">{% for c in site.volumes %}{% if not c.colecao and c.cover %}<img src="{{ c.cover }}" alt="" width="480" height="679" loading="lazy" style="--i:{{ loop.index0 }}">{% endif %}{% endfor %}</div>
+<div class="mt-gira" tabindex="0" aria-label="Ver a sinopse da coleção completa"><div class="mt-gira-in"><div class="mt-vol-capa mt-leque mt-fr" aria-hidden="true">{% for c in site.volumes %}{% if not c.colecao and c.cover %}<img src="{{ c.cover }}" alt="" width="480" height="679" loading="lazy" style="--i:{{ loop.index0 }}">{% endif %}{% endfor %}</div><div class="mt-bk"><p>{{ v.desc }}</p></div></div></div>
 <p class="mt-vol-n">{{ v.sub }}</p>
 <h3>{{ v.title }}</h3>
-<p class="mt-vol-d">{{ v.desc }}</p>
 {% if v.pages %}<p class="mt-vol-m">{{ v.pages | string | replace("1521","1.521") }} páginas no total</p>{% endif %}
 <div class="mt-vol-f"><span class="mt-vol-p{% if not v.price %} em-breve{% endif %}">{{ v.price or "Preço em breve" }}</span><a class="mt-vol-b" href="{{ v.link or '#avise' }}"{% if v.link %} target="_blank" rel="noopener"{% endif %} aria-label="Comprar a coleção completa">Comprar</a></div>
 </article></li>{% else %}
 <li class="mt-vol"><article>
-<div class="mt-vol-capa">{% if v.cover %}<img src="{{ v.cover }}" alt="Capa do Vol. {{ v.num }}: {{ v.title }}" width="480" height="679" loading="lazy">{% endif %}</div>
+<div class="mt-gira" tabindex="0" aria-label="Ver a sinopse do Vol. {{ v.num }}"><div class="mt-gira-in"><div class="mt-vol-capa mt-fr">{% if v.cover %}<img src="{{ v.cover }}" alt="Capa do Vol. {{ v.num }}: {{ v.title }}" width="480" height="679" loading="lazy">{% endif %}</div><div class="mt-bk"><span>Vol. {{ v.num }}</span><p>{{ v.desc }}</p></div></div></div>
 <p class="mt-vol-n">Vol. {{ v.num }}</p>
 <h3>{{ v.title }}</h3>
 <p class="mt-vol-s">{{ v.sub }}</p>
-<p class="mt-vol-d">{{ v.desc }}</p>
 {% if v.exams %}<p class="mt-vol-x"><b>Cai em prova</b>{{ v.exams }}</p>{% endif %}{% if v.pages %}<p class="mt-vol-m">{{ v.pages }} páginas</p>{% endif %}
 <div class="mt-vol-f"><span class="mt-vol-p{% if not v.price %} em-breve{% endif %}">{{ v.price or "Preço em breve" }}</span><a class="mt-vol-b" href="{{ v.link or '#avise' }}"{% if v.link %} target="_blank" rel="noopener"{% endif %} aria-label="Comprar o Vol. {{ v.num }}: {{ v.title }}">Comprar</a></div>
 </article></li>{% endif %}{% endfor %}{% raw %}
@@ -538,6 +548,10 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
   var hdr=document.querySelector('.ed-hdr');
   function folga(){ if(hdr) document.documentElement.style.setProperty('--hdr',(hdr.offsetHeight+8)+'px'); }
   folga(); addEventListener('resize',folga);
+  [].forEach.call(document.querySelectorAll('.mt-gira'),function(g){
+    g.addEventListener('click',function(){ if(!matchMedia('(hover:hover)').matches) g.classList.toggle('vira'); });
+    g.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); g.classList.toggle('vira'); } });
+  });
   var monte=document.getElementById('mt-monte'); if(!monte) return;
   var fl=[].slice.call(monte.querySelectorAll('.mt-fl')), bt=[].slice.call(document.querySelectorAll('.mt-trocas button'));
   var lupa=document.getElementById('mt-lupa'), frente=0, Z=2.6, zoom={};
