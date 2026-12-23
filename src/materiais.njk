@@ -259,8 +259,10 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 .mt-vol-col .mt-vol-n{color:#C4FF00}
 .mt-vol-col h3{color:#fff}
 .mt-vol-col .mt-vol-s{color:rgba(255,255,255,.72)}
+.mt-vol-col .mt-vol-x{color:#fff}
+.mt-vol-col .mt-vol-x+.mt-vol-m{margin-top:6px}
 .mt-vol-col .mt-vol-d{color:rgba(255,255,255,.78)}
-.mt-vol-col .mt-vol-m{margin-top:auto;color:rgba(255,255,255,.6)}
+.mt-vol-col .mt-vol-m{color:rgba(255,255,255,.6)}
 .mt-vol-col .mt-vol-f{border-top-color:rgba(255,255,255,.14)}
 .mt-vol-col .mt-vol-p{color:#fff}
 .mt-vol-col .mt-vol-p.em-breve{color:rgba(255,255,255,.7)}
@@ -484,7 +486,7 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 <p class="mt-vol-n">{{ v.sub }}</p>
 <h3>{{ v.title }}</h3>
 <p class="mt-vol-s">Lei Seca Esquematizada</p>
-{% if v.pages %}<p class="mt-vol-m">{{ v.pages | string | replace("1521","1.521") }} páginas no total</p>{% endif %}
+{% if v.exams %}<p class="mt-vol-x"><b>Cai em prova</b>{{ v.exams }}</p>{% endif %}{% if v.pages %}<p class="mt-vol-m">{{ v.pages | string | replace("1521","1.521") }} páginas no total</p>{% endif %}
 <div class="mt-vol-f"><span class="mt-vol-p{% if not v.price %} em-breve{% endif %}">{{ v.price or "Preço em breve" }}</span><a class="mt-vol-b" href="{{ v.link or '#avise' }}"{% if v.link %} target="_blank" rel="noopener"{% endif %} aria-label="Comprar a coleção completa">Comprar</a></div>
 </article></li>{% else %}
 <li class="mt-vol"><article>
