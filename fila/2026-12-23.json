@@ -20,7 +20,14 @@
         "casasbahia",
         "credores"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 3341001,
+        "autor": "HarryJBurgess",
+        "pagina": "https://pixabay.com/photos/hallway-corridor-building-lobby-3341001/",
+        "url": "https://pixabay.com/get/ga50666a20046b2916d74f0d874043dedffeab0fbbcc676b973db44cc20064a6b8656083fc987d153c92dae6eb9115bcf3f13d484ef773f527351374193611772_1280.jpg",
+        "busca": "shopping mall corridor"
+      }
     },
     {
       "slot": 2,
