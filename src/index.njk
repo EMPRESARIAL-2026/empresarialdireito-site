@@ -59,6 +59,10 @@ section[id]{scroll-margin-top:91px}@media (max-width:640px){section[id]{scroll-m
 @media (max-width:640px){.hdr-in{padding:12px 20px !important;gap:12px 16px !important;flex-wrap:nowrap !important}.hdr-logo{height:44px !important}.mnav{padding:4px 20px 16px !important}[data-slide-inner]{padding:48px 20px 104px !important;min-height:0 !important}.car-nav{padding:0 20px 16px !important;gap:14px !important}.car-lbl{font-size:13px !important}}
 .hs-0,.hs-1,.hs-2,.hs-3{background-color:#001250;background-size:cover;background-position:center 40%}
 .hs-1{background-image:linear-gradient(90deg,rgba(0,18,80,0.95) 0%,rgba(0,18,80,0.88) 50%,rgba(0,18,80,0.70) 100%),url(/assets/img/hero-towers.jpg)}
+.hs-ls{background-image:radial-gradient(60% 85% at 78% 50%,#1F3FA6 0%,#0C2672 45%,rgba(0,18,80,0) 75%),linear-gradient(90deg,#001250 0%,#001250 40%,#03175E 100%)}
+.ls-vis{flex:1;display:flex;justify-content:flex-end;align-items:center;min-width:0}
+.ls-vis img{display:block;width:100%;max-width:520px;height:auto;filter:drop-shadow(0 30px 40px rgba(0,6,30,.55))}
+@media (max-width:1000px){.ls-vis{display:none}}
 .hs-0{background-image:linear-gradient(90deg,rgba(0,18,80,0.94) 0%,rgba(0,18,80,0.80) 42%,rgba(0,18,80,0.42) 100%),url(/assets/img/hero-proposito-2.jpg)}
 .hs-2{background-image:linear-gradient(90deg,rgba(0,18,80,0.94) 0%,rgba(0,18,80,0.80) 42%,rgba(0,18,80,0.42) 100%),url(/assets/img/hero-cursos.jpg)}
 .hs-3{background-image:linear-gradient(90deg,rgba(0,18,80,0.94) 0%,rgba(0,18,80,0.80) 42%,rgba(0,18,80,0.42) 100%),url(/assets/img/hero-reuniao-blur.jpg)}
@@ -162,7 +166,7 @@ input::placeholder{color:#8A91A8}
   <!-- HERO: carrossel -->
   <section id="inicio" aria-roledescription="carousel" aria-label="Destaques" style="position: relative; color: #ffffff; background: #001250">
     <div style="display: grid">
-      <div data-slide="0" class="hs-0" aria-roledescription="slide" aria-label="1 de 3" style="grid-area: 1 / 1; opacity: 1; visibility: visible; transition: opacity 0.9s">
+      <div data-slide="0" class="hs-0" aria-roledescription="slide" aria-label="1 de 4" style="grid-area: 1 / 1; opacity: 1; visibility: visible; transition: opacity 0.9s">
         <div data-slide-inner="0" style="max-width: 1280px; height: 100%; margin: 0 auto; padding: 72px 32px 128px; min-height: 520px; display: flex; align-items: center; transform: translateY(0); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1)">
           <div class="car-left" style="width: 100%; max-width: 760px; display: flex; flex-direction: column; gap: 18px">
             <span style="display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; color: #029B8E">Nosso propósito</span>
@@ -175,8 +179,22 @@ input::placeholder{color:#8A91A8}
           </div>
         </div>
       </div>
-      <div data-slide="1" class="hs-2" aria-roledescription="slide" aria-label="2 de 3" style="grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.9s, visibility 0s 0.9s">
-        <div data-slide-inner="1" style="max-width: 1280px; height: 100%; margin: 0 auto; padding: 72px 32px 128px; min-height: 520px; display: flex; align-items: center; transform: translateY(16px); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1)">
+      <div data-slide="1" class="hs-ls" data-sem-logo aria-roledescription="slide" aria-label="2 de 4" style="grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.9s, visibility 0s 0.9s">
+        <div data-slide-inner="1" style="max-width: 1280px; height: 100%; margin: 0 auto; padding: 72px 32px 128px; min-height: 520px; display: flex; align-items: center; gap: 40px; transform: translateY(16px); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1)">
+          <div class="car-left" style="width: 100%; max-width: 640px; display: flex; flex-direction: column; gap: 18px">
+            <span style="display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; color: #029B8E">Lei Seca Esquematizada<span aria-hidden="true" style="width: 4px; height: 4px; border-radius: 50%; background: rgba(255,255,255,0.5); display: inline-block"></span><span style="color: #001250; background: #C4FF00; font-size: 12px; padding: 4px 9px; border-radius: 3px">Em breve</span></span>
+            <h2 style="margin: 0; font-weight: 800; font-size: clamp(38px, 4.4vw, 62px); line-height: 1.02; letter-spacing: -0.035em; color: #ffffff; text-wrap: balance">A lei inteira, <span style="color: #C4FF00">marcada e anotada</span>.</h2>
+            <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #D9DFEE; max-width: 600px">Sete volumes com as principais leis do Direito Empresarial e, ao lado<br class="hide-sm"> de cada artigo, as provas em que ele caiu e quantas vezes.</p>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-top: 10px">
+              <a href="/materiais.html#colecao" style="display: inline-flex; align-items: center; height: 52px; padding: 0 26px; border-radius: 4px; background: #029B8E; color: #001250; text-decoration: none; font-size: 16px; font-weight: 700">Conhecer a coleção</a>
+              <a href="/materiais.html#avise" style="display: inline-flex; align-items: center; gap: 8px; color: #ffffff; text-decoration: none; font-size: 16px; font-weight: 600; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.4)">Quero ser avisado do lançamento<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+            </div>
+          </div>
+          <div class="ls-vis" aria-hidden="true"><img src="/assets/img/materiais/livros/colecao.webp" alt="" loading="lazy"></div>
+        </div>
+      </div>
+      <div data-slide="2" class="hs-2" aria-roledescription="slide" aria-label="3 de 4" style="grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.9s, visibility 0s 0.9s">
+        <div data-slide-inner="2" style="max-width: 1280px; height: 100%; margin: 0 auto; padding: 72px 32px 128px; min-height: 520px; display: flex; align-items: center; transform: translateY(16px); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1)">
           <div class="car-left" style="width: 100%; max-width: 760px; display: flex; flex-direction: column; gap: 18px">
             <span style="display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; color: #029B8E">Cursos<span aria-hidden="true" style="width: 4px; height: 4px; border-radius: 50%; background: rgba(255,255,255,0.5); display: inline-block"></span><span style="color: #ffffff; background: #C31D40; font-size: 12px; padding: 4px 9px; border-radius: 3px">Inscrições em breve</span></span>
             <h2 style="margin: 0; font-weight: 800; font-size: clamp(38px, 4.4vw, 62px); line-height: 1.02; letter-spacing: -0.035em; color: #ffffff; text-wrap: balance">Do caso real à <span style="color: #C4FF00">sala de aula</span>.</h2>
@@ -188,8 +206,8 @@ input::placeholder{color:#8A91A8}
           </div>
         </div>
       </div>
-      <div data-slide="2" class="hs-3" aria-roledescription="slide" aria-label="3 de 3" style="grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.9s, visibility 0s 0.9s">
-        <div data-slide-inner="2" style="max-width: 1280px; height: 100%; margin: 0 auto; padding: 72px 32px 128px; min-height: 520px; display: flex; align-items: center; transform: translateY(16px); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1)">
+      <div data-slide="3" class="hs-3" aria-roledescription="slide" aria-label="4 de 4" style="grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.9s, visibility 0s 0.9s">
+        <div data-slide-inner="3" style="max-width: 1280px; height: 100%; margin: 0 auto; padding: 72px 32px 128px; min-height: 520px; display: flex; align-items: center; transform: translateY(16px); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1)">
           <div class="car-left" style="width: 100%; max-width: 760px; display: flex; flex-direction: column; gap: 18px">
             <span style="display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; color: #029B8E">Treinamentos</span>
             <h2 style="margin: 0; font-weight: 800; font-size: clamp(38px, 4.4vw, 62px); line-height: 1.02; letter-spacing: -0.035em; color: #ffffff; text-wrap: balance"><span style="color: #C4FF00">Abertos ou sob medida</span> para a sua equipe.</h2>
@@ -208,23 +226,30 @@ input::placeholder{color:#8A91A8}
       </div>
     </div>
     <div class="car-nav-wrap" style="position: absolute; left: 0; right: 0; bottom: 0">
-      <div class="car-nav" role="group" aria-label="Escolher destaque" style="max-width: 1280px; margin: 0 auto; padding: 0 32px 22px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">
+      <div class="car-nav" role="group" aria-label="Escolher destaque" style="max-width: 1280px; margin: 0 auto; padding: 0 32px 22px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px">
         
-          <button type="button" data-dot="0" aria-label="Propósito, destaque 1 de 3" aria-current="true" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
+          <button type="button" data-dot="0" aria-label="Propósito, destaque 1 de 4" aria-current="true" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
             <span style="display: block; height: 2px; background: rgba(255,255,255,0.22); position: relative; overflow: hidden">
               <span class="car-fill" style="position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: #029B8E; animation: carfill 7s linear forwards"></span>
             </span>
             <span class="car-lbl" style="font-size: 14px; font-weight: 700; color: #ffffff; transition: color 0.4s">Propósito</span>
           </button>
         
-          <button type="button" data-dot="1" aria-label="Cursos, destaque 2 de 3" aria-current="false" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
+          <button type="button" data-dot="1" aria-label="Lei Seca Esquematizada, destaque 2 de 4" aria-current="false" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
+            <span style="display: block; height: 2px; background: rgba(255,255,255,0.22); position: relative; overflow: hidden">
+              <span class="car-fill" style="position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: #029B8E; animation: none"></span>
+            </span>
+            <span class="car-lbl" style="font-size: 14px; font-weight: 700; color: rgba(255,255,255,0.6); transition: color 0.4s">Lei Seca</span>
+          </button>
+        
+          <button type="button" data-dot="2" aria-label="Cursos, destaque 3 de 4" aria-current="false" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
             <span style="display: block; height: 2px; background: rgba(255,255,255,0.22); position: relative; overflow: hidden">
               <span class="car-fill" style="position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: #029B8E; animation: none"></span>
             </span>
             <span class="car-lbl" style="font-size: 14px; font-weight: 700; color: rgba(255,255,255,0.6); transition: color 0.4s">Cursos</span>
           </button>
         
-          <button type="button" data-dot="2" aria-label="Treinamentos, destaque 3 de 3" aria-current="false" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
+          <button type="button" data-dot="3" aria-label="Treinamentos, destaque 4 de 4" aria-current="false" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
             <span style="display: block; height: 2px; background: rgba(255,255,255,0.22); position: relative; overflow: hidden">
               <span class="car-fill" style="position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: #029B8E; animation: none"></span>
             </span>
@@ -627,6 +652,7 @@ input::placeholder{color:#8A91A8}
       el.style.transition = on ? 'opacity 0.9s' : 'opacity 0.9s, visibility 0s 0.9s';
     });
     inners.forEach(function(el, i){ el.style.transform = i === n ? 'translateY(0)' : 'translateY(16px)'; });
+    var lg = document.querySelector('.car-logo'); if (lg) { lg.style.transition = 'opacity 0.6s'; lg.style.opacity = slides[n].hasAttribute('data-sem-logo') ? 0 : 1; }
     dots.forEach(function(d, i){
       var on = i === n, fill = d.querySelector('.car-fill');
       d.setAttribute('aria-current', on ? 'true' : 'false');
