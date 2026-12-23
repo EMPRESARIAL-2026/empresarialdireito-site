@@ -20,12 +20,13 @@ def livro(capa, saida, paginas, W=760, H=640, ang=-32, ss=2):
     F=[P(x0,y0,zf),P(x1,y0,zf),P(x1,y1,zf),P(x0,y1,zf)]
     R=[P(x1,y0+0.01,zf),P(x1,y0+0.01,zb),P(x1,y1-0.01,zb),P(x1,y1-0.01,zf)]
     img=Image.new('RGBA',(Wc,Hc),(0,0,0,0))
-    # sombra no chão
-    sh=Image.new('L',(Wc,Hc),0); d=ImageDraw.Draw(sh)
-    cx=(F[3][0]+R[2][0])/2; by=max(F[3][1],R[2][1])
-    d.polygon([(F[3][0]+0.02*Wc,by-0.012*Hc),(R[2][0]+0.02*Wc,by-0.02*Hc),(R[2][0]+0.09*Wc,by+0.01*Hc),(F[3][0]-0.01*Wc,by+0.025*Hc)], fill=170)
-    sh=sh.filter(ImageFilter.GaussianBlur(9*S))
-    img.paste((0,8,40,255),(0,0),sh.point(lambda v:int(v*0.55)))
+    # sombra no chão: uma difusa e larga e outra curta, de contato, junto da base
+    by=max(F[3][1],R[2][1]); xl=F[3][0]; xr=max(R[2][0],F[2][0])
+    for (pad,hh,blur,alpha) in ((0.10,0.05,16,0.30),(0.02,0.016,5,0.42)):
+        sh=Image.new('L',(Wc,Hc),0); d=ImageDraw.Draw(sh)
+        d.ellipse([xl-pad*Wc, by-hh*Hc*0.6, xr+pad*Wc*1.4, by+hh*Hc], fill=255)
+        sh=sh.filter(ImageFilter.GaussianBlur(blur*S)).point(lambda v,al=alpha:int(v*al))
+        img.paste((0,8,40,255),(0,0),sh)
     # bloco de páginas (lado direito)
     side_w=int(abs(R[1][0]-R[0][0]))+2
     if side_w>2:
