@@ -1,0 +1,87 @@
+{% raw %}<!-- Assistente da Empresarial Direito: o mesmo em todas as páginas -->
+<style>@media (max-width:640px){.ed-fab{right:14px !important;bottom:14px !important}#ed-chat-btn{width:52px !important;height:52px !important}}@media print{.ed-fab{display:none !important}}</style>
+  <div class="ed-fab" style="position: fixed; right: 24px; bottom: 24px; z-index: 80; display: flex; flex-direction: column; align-items: flex-end; gap: 14px">
+      <section id="ed-chat" hidden role="dialog" aria-label="Assistente da Empresarial Direito" style="width: min(380px, calc(100vw - 32px)); height: min(580px, calc(100vh - 120px)); background: #ffffff; border-radius: 14px; border: 1px solid #E4E4E4; box-shadow: 0 24px 60px rgba(0,18,80,0.28); display: flex; flex-direction: column; overflow: hidden">
+        <div style="background: #001250; color: #ffffff; padding: 16px 18px; display: flex; align-items: center; gap: 12px">
+          <span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #029B8E; color: #001250; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 15px; flex: 0 0 auto">ED</span>
+          <div style="display: flex; flex-direction: column; gap: 2px; flex: 1 1 auto; min-width: 0">
+            <span style="font-size: 15px; font-weight: 700">Assistente da Empresarial Direito</span>
+            <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: #B5C1E0"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #029B8E; display: inline-block"></span>Assistente automático</span>
+          </div>
+          <button type="button" id="ed-chat-close" aria-label="Fechar assistente" style="width: 40px; height: 40px; border: none; border-radius: 50%; background: rgba(255,255,255,0.1); color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+          </button>
+        </div>
+        <div id="ed-chat-log" aria-live="polite" style="flex: 1 1 auto; overflow-y: auto; padding: 18px; background: #F6F7FA; display: flex; flex-direction: column; gap: 10px">
+          </div>
+        <form id="ed-chat-form" style="display: flex; gap: 8px; padding: 12px; border-top: 1px solid #E4E4E4; background: #ffffff">
+          <label for="chat-input" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Escreva sua dúvida</label>
+          <input id="chat-input" type="text" placeholder="Escreva sua dúvida…" autocomplete="off" style="flex: 1 1 auto; min-width: 0; height: 46px; border: 1px solid #C9CDD8; border-radius: 999px; padding: 0 16px; font-size: 15px; color: #001250; background: #ffffff">
+          <button type="submit" aria-label="Enviar" style="width: 46px; height: 46px; flex: 0 0 auto; border: none; border-radius: 50%; background: #029B8E; color: #001250; display: flex; align-items: center; justify-content: center; cursor: pointer">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </button>
+        </form>
+        <span style="font-size: 11px; color: #6B7390; text-align: center; padding: 0 12px 10px; background: #ffffff">Informações sobre a Empresarial Direito. Para orientação jurídica, procure um advogado.</span>
+      </section>
+    <button type="button" id="ed-chat-btn" aria-label="Abrir assistente de dúvidas" aria-expanded="false" style="width: 62px; height: 62px; border: none; border-radius: 50%; background: #029B8E; color: #001250; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 12px 30px rgba(0,18,80,0.35); position: relative">
+      <span id="ed-ico-open"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path></svg><span aria-hidden="true" style="position: absolute; top: 4px; right: 4px; width: 14px; height: 14px; border-radius: 50%; background: #C4FF00; border: 2px solid #001250"></span></span>
+      <span id="ed-ico-close" hidden><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></span>
+    </button>
+  </div>
+<script>
+(function(){
+  var KB = {"greeting": "Olá! Sou o assistente da Empresarial Direito. Escolha um dos temas abaixo ou escreva sua dúvida.", "quick": ["Materiais", "Cursos", "Treinamentos", "Notícias", "Conteúdos", "Quem ensina", "Falar com a equipe"], "quickText": {"Materiais": "O que é a Lei Seca Esquematizada?", "Cursos": "Quais cursos vocês têm?", "Treinamentos": "Vocês fazem treinamentos para escritórios e empresas?", "Notícias": "Onde vejo as notícias?", "Conteúdos": "Onde vejo os conteúdos?", "Quem ensina": "Quem são os professores?", "Falar com a equipe": "Quero falar com a equipe"}, "rules": [{"k": ["processo", "meu caso", "minha empresa foi", "consulta juridica", "parecer", "me processar", "fui processad", "acao contra", "advogado para", "preciso de um advogado", "contratar advogado"], "a": "Este canal orienta sobre os cursos e conteúdos da Empresarial Direito. Para orientação sobre um caso concreto, procure um advogado de sua confiança.", "quick": true}, {"k": ["material", "materiais", "lei seca", "esquematizada", "livro", "ebook", "e-book", "apostila", "pdf", "volume", "colecao", "vade", "cai em prova", "hotmart"], "a": "A Lei Seca Esquematizada chega em breve, em e-book: sete volumes, um para cada uma das principais leis do Direito Empresarial (Código Civil – Direito de Empresa, Lei das Sociedades Anônimas, Propriedade Industrial, Títulos de Crédito, Contratos Empresariais, Ordem Econômica e Sistema Financeiro, e Recuperação e Falência). A lei vem na íntegra e, ao lado de cada artigo, as provas em que ele caiu e quantas vezes, a jurisprudência que o interpreta, notas e esquemas para revisar. Os volumes poderão ser comprados separadamente ou na coleção completa; os preços saem no lançamento. Deixe seu e-mail na página Materiais para ser avisado.", "href": "/materiais.html", "label": "Ver a coleção"}, {"k": ["noticia", "novidade", "atualiza", "manchete"], "a": "A página Notícias reúne as principais notícias sobre Direito Empresarial e o mundo corporativo, atualizadas de manhã, à tarde e à noite. Cada notícia traz um resumo e o link para a fonte original.", "href": "/noticias.html", "label": "Ver as notícias"}, {"k": ["lista", "espera", "avis", "cadastr", "inscrev", "inscricao", "inscricoes"], "a": "Deixe seu e-mail para ser avisado quando abrirem as inscrições dos primeiros cursos, previstos para 2027.", "href": "/avisos.html", "label": "Quero ser avisado"}, {"k": ["sob medida", "empresa", "escritorio", "equipe juridica", "time", "treinamento", "in company", "incompany", "corporativ", "departamento", "aberto", "evento", "palestra", "reforma tributaria"], "a": "Temos dois formatos. Os treinamentos abertos têm data marcada e qualquer pessoa pode participar; a agenda fica na página Treinamentos. Os treinamentos sob medida são montados com empresários, gestores e suas equipes, em temas como governança, planejamento tributário, contratos e proteção do patrimônio, com encontros presenciais ou on-line.", "href": "/treinamentos.html", "label": "Ver treinamentos"}, {"k": ["curso", "aula", "turma", "preco", "valor", "quanto custa", "quando", "comeca", "data", "certificado", "carga horaria", "marca", "societ", "m&a", "capitais", "contrato", "recuperacao", "autora"], "a": "Os três primeiros cursos chegam em 2027: Registro de Marcas: do zero à concessão, Atuação do Credor na Recuperação Judicial e na Falência e Prática na Estruturação e Organização de Sociedades Empresárias. Todos têm 10 horas e emitem certificado de conclusão. Deixe seu e-mail para ser avisado quando as inscrições abrirem.", "href": "/cursos.html", "label": "Ver os cursos"}, {"k": ["conteudo", "post", "instagram", "artigo", "gratis", "gratuito", "ler", "revista"], "a": "A página Conteúdos reúne os artigos da equipe, publicados aqui no site e em outros veículos, como o ConJur. No Instagram @empresarial.direito, você encontra mais de 180 conteúdos gratuitos.", "href": "/conteudos.html", "label": "Ver os conteúdos"}, {"k": ["professor", "quem da", "quem ensina", "fundador", "patrick", "flavio", "gabriel", "carolina", "quem sao"], "a": "Quem ensina são os idealizadores da Empresarial Direito, Patrick Battaiola, Flávio Juanes, Gabriel Comegno e Carolina Bonfim, advogados que atuam com sociedades, contratos, marcas, recuperação judicial e planejamento tributário. Em breve, professores convidados também vão integrar a equipe.", "href": "/professores.html", "label": "Conhecer quem ensina"}, {"k": ["contato", "falar", "whats", "telefone", "atendente", "humano", "pessoa", "equipe", "ligar", "email", "e-mail"], "a": "Fale com a equipe pelo formulário de contato, pelo e-mail empresarialdireitoblog@gmail.com ou pelo Instagram @empresarial.direito, sobre cursos, treinamentos ou parcerias.", "href": "/contato.html", "label": "Enviar mensagem"}, {"k": ["privacidade", "dados pessoais", "lgpd", "meus dados"], "a": "Usamos seus dados só para enviar a newsletter, avisar sobre as inscrições dos cursos e responder às mensagens de contato. Os detalhes estão na Política de privacidade.", "href": "/politica-de-privacidade.html", "label": "Ler a política"}, {"k": ["oi", "ola", "bom dia", "boa tarde", "boa noite", "tudo bem"], "a": "Olá! Escolha um dos temas abaixo ou escreva a sua dúvida.", "quick": true}, {"k": ["obrigad", "valeu", "agradec"], "a": "Por nada! Se tiver outra dúvida sobre a Empresarial Direito, é só escrever."}], "fallback": {"a": "Posso ajudar com informações sobre a Empresarial Direito. Escolha um dos temas abaixo para continuar.", "quick": true}};
+  var btn = document.getElementById('ed-chat-btn'), dlg = document.getElementById('ed-chat'), log = document.getElementById('ed-chat-log');
+  var form = document.getElementById('ed-chat-form'), input = document.getElementById('chat-input');
+  var icoO = document.getElementById('ed-ico-open'), icoC = document.getElementById('ed-ico-close');
+  var busy = false, started = false;
+  function setOpen(open){
+    dlg.hidden = !open; icoO.hidden = open; icoC.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Fechar assistente' : 'Abrir assistente de dúvidas');
+    if (open && !started) { started = true; bot({ a: KB.greeting, quick: true }); }
+    if (open) setTimeout(function(){ input.focus(); }, 50);
+  }
+  function el(tag, style, text){ var e = document.createElement(tag); e.setAttribute('style', style); if (text) e.textContent = text; return e; }
+  function scroll(){ log.scrollTop = log.scrollHeight; }
+  function clearQuick(){ var q = log.querySelector('.ed-quick'); if (q) q.remove(); }
+  function bot(r){
+    var b = el('div', 'align-self: flex-start; max-width: 86%; display: flex; flex-direction: column; gap: 8px; background: #ffffff; border: 1px solid #E4E4E4; color: #1B2547; font-size: 15px; line-height: 1.5; padding: 12px 14px; border-radius: 4px 14px 14px 14px');
+    b.appendChild(el('span', '', r.a));
+    if (r.href) { var a = el('a', 'align-self: flex-start; font-size: 14px; font-weight: 700; color: #017A70; text-underline-offset: 4px', r.label); a.href = r.href; a.addEventListener('click', function(){ if (window.innerWidth < 640) setOpen(false); }); b.appendChild(a); }
+    log.appendChild(b);
+    if (r.quick) {
+      var w = el('div', 'display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px'); w.className = 'ed-quick';
+      KB.quick.forEach(function(q){
+        var c = el('button', 'min-height: 36px; padding: 6px 13px; border: 1px solid #029B8E; border-radius: 999px; background: #ffffff; color: #01695F; font-size: 13px; font-weight: 700; cursor: pointer', q);
+        c.type = 'button'; c.addEventListener('click', function(){ send(KB.quickText[q] || q); }); w.appendChild(c);
+      });
+      log.appendChild(w);
+    }
+    scroll();
+  }
+  function reply(text){
+    var t = text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    t = t.replace(/empresaria(l|is)/g, 'direito-emp');
+    var words = t.split(/[^a-z0-9&]+/);
+    for (var i = 0; i < KB.rules.length; i++) {
+      var r = KB.rules[i];
+      if (r.k.some(function(k){ return (k.length <= 3 && k.indexOf(' ') < 0) ? words.indexOf(k) >= 0 : t.indexOf(k) >= 0; })) return r;
+    }
+    return KB.fallback;
+  }
+  function send(text){
+    text = (text || '').trim(); if (!text || busy) return;
+    clearQuick(); busy = true;
+    log.appendChild(el('div', 'align-self: flex-end; max-width: 86%; background: #001250; color: #ffffff; font-size: 15px; line-height: 1.5; padding: 12px 14px; border-radius: 14px 4px 14px 14px', text));
+    var typing = el('div', 'align-self: flex-start; background: #ffffff; border: 1px solid #E4E4E4; color: #5B6380; font-size: 14px; padding: 10px 14px; border-radius: 4px 14px 14px 14px', 'digitando…');
+    log.appendChild(typing); scroll();
+    setTimeout(function(){ typing.remove(); bot(reply(text)); busy = false; }, 650);
+  }
+  btn.addEventListener('click', function(){ setOpen(dlg.hidden); });
+  document.getElementById('ed-chat-close').addEventListener('click', function(){ setOpen(false); btn.focus(); });
+  form.addEventListener('submit', function(e){ e.preventDefault(); var v = input.value; input.value = ''; send(v); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !dlg.hidden) { setOpen(false); btn.focus(); } });
+})();
+</script>
+{% endraw %}
