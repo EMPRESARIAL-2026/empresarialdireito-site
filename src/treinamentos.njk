@@ -91,6 +91,14 @@ a:focus-visible{outline:2px solid #C4FF00;outline-offset:3px}
 .tr-ag-cta:focus-visible{outline:2px solid #029B8E;outline-offset:3px}
 .tr-ag-empty{margin:20px 0 0;padding:22px 26px;background:#F1F2F5;border-radius:6px;font-size:16px;color:#4B5575}
 .tr-ag-empty a{color:#001250;font-weight:700}
+.tr-ag-past-h{margin:44px 0 0;font-weight:800;font-size:21px;line-height:1.2;color:#001250}
+.tr-ag-past{margin-top:16px}
+.tr-ag-past>li{border-left-color:#C9CDD8;background:#FAFAFB}
+.tr-ag-past .tr-ag-date{background:#E6E9F0;color:#5B6380}.tr-ag-past .tr-ag-date span{color:#5B6380}
+.tr-ag-past .tr-ag-k{color:#6B7390}.tr-ag-past h3{color:#3E4868}
+.tr-ag-done{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:4px;border:1px solid #D9DCE4;font-weight:700;font-size:14px;color:#5B6380;white-space:nowrap}
+.tr-ag-done::before{content:"";width:12px;height:7px;border-left:2px solid #017A70;border-bottom:2px solid #017A70;transform:rotate(-45deg) translateY(-2px)}
+@media (max-width:900px){.tr-ag-done{grid-column:1 / -1;justify-self:start}}
 .tr-sep{margin:80px 0 0;padding-top:32px;border-top:1px solid #E4E4E4;font-family:"Hanken Grotesk",system-ui,sans-serif}
 .tr-sep+.tr-intro{margin-top:28px}
 @media (max-width:900px){.tr-ag-list>li{grid-template-columns:72px minmax(0,1fr);padding:22px 20px}.tr-ag-date{width:72px;height:72px}.tr-ag-date b{font-size:30px}.tr-ag-cta,.tr-ag-conv{grid-column:1 / -1;justify-self:start}}
@@ -249,6 +257,21 @@ html{scroll-behavior:smooth}
 </div>
 {% if t.esgotado %}<span class="tr-ag-conv">Vagas esgotadas</span>{% else %}<a class="tr-ag-cta" href="{{ t.link or '/contato.html?assunto=treinamento' }}"{% if t.link %} target="_blank" rel="noopener"{% endif %}>{{ 'Inscrever-se' if t.link else 'Quero participar' }}{% if t.link %}<span class="vh"> (abre em nova aba)</span>{% endif %}</a>{% endif %}
 </li>{% endfor %}</ul>{% else %}<p class="tr-ag-empty">Nenhum treinamento aberto com data marcada no momento. Os próximos são anunciados aqui e no <a href="https://www.instagram.com/empresarial.direito/" target="_blank" rel="noopener">Instagram</a>.</p>{% endif %}
+{% if site.treinamentosRealizados.length %}<h3 class="tr-ag-past-h" id="tr-t0b">Já realizados</h3>
+<ul class="tr-ag-list tr-ag-past" aria-labelledby="tr-t0b">{% for t in site.treinamentosRealizados %}<li>
+<time class="tr-ag-date" datetime="{{ t.iso }}"><b>{{ t.dia }}</b><span>{{ t.mes }}</span></time>
+<div class="tr-ag-info">
+<span class="tr-ag-k">{% if t.tema %}{{ t.tema }} · {% endif %}{{ t.formato }}</span>
+<h3>{{ t.title }}</h3>
+{% if t.desc %}<p class="tr-ag-desc">{{ t.desc }}</p>{% endif %}
+<ul class="tr-ag-meta">
+<li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M16 3v4M8 3v4M3 10h18"></path></svg><span><span class="vh">Data: </span>{{ t.semana }}, {{ t.dateLong }}</span></li>
+<li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><span><span class="vh">Local: </span>{% if t.local %}{{ t.local }}{% if t.cidade %}, {{ t.cidade }}{% endif %}{% elif t.cidade %}{{ t.cidade }}{% endif %}</span></li>
+{% if t.profs %}<li>Com {{ t.profs }}</li>{% endif %}
+</ul>
+</div>
+<span class="tr-ag-done">Realizado</span>
+</li>{% endfor %}</ul>{% endif %}
 </section>
 <h2 class="tr-sep"><span class="grifo">Sob medida</span> para sua equipe</h2>{% raw %}
 <section class="tr-intro" aria-labelledby="tr-t1">

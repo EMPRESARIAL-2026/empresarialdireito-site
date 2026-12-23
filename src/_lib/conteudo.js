@@ -177,14 +177,10 @@ export default function carregar() {
   fatiar("todas", noticias);
   temasNoticiasLista.forEach((t) => fatiar(t.slug, noticias.filter((n) => n.temaSlug === t.slug)));
 
-  // Treinamentos abertos: aparecem enquanto a data não passou (data de Brasília no momento da publicação do site).
+  // Treinamentos abertos: ficam em "Próximos" enquanto a data não passou; depois, vão para "Já realizados" (data de Brasília no momento da publicação do site).
   const hojeSP = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date());
   const DIAS = ["Domingo", "Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado"];
-  const treinamentos = ler("treinamentos").filter((t) => !t.rascunho && t.data)
-    .map((t) => ({ ...t, iso: isoDe(t.data).slice(0, 10) }))
-    .filter((t) => t.iso >= hojeSP)
-    .sort((a, b) => a.iso.localeCompare(b.iso))
-    .map((t) => {
+  const treinoCard = (t) => {
       const [y, m, d] = t.iso.split("-").map(Number);
       const prof = (t.professores || []).map((s) => (pessoa(s) || {}).assinatura || (pessoa(s) || {}).name).filter(Boolean);
       return {
@@ -194,7 +190,12 @@ export default function carregar() {
         hora: t.horario || "", cidade: t.cidade || "", local: t.local || "", formato: t.formato || "Presencial",
         valor: t.valor || "", profs: prof.join(", "), link: t.link_inscricao || "", esgotado: !!t.esgotado,
       };
-    });
+    };
+  const todosTreinos = ler("treinamentos").filter((t) => !t.rascunho && t.data)
+    .map((t) => ({ ...t, iso: isoDe(t.data).slice(0, 10) }));
+  // próximos: da data mais perto para a mais longe; realizados: do mais recente para o mais antigo
+  const treinamentos = todosTreinos.filter((t) => t.iso >= hojeSP).sort((a, b) => a.iso.localeCompare(b.iso)).map(treinoCard);
+  const treinamentosRealizados = todosTreinos.filter((t) => t.iso < hojeSP).sort((a, b) => b.iso.localeCompare(a.iso)).map(treinoCard);
 
-  return { equipe, cursos, areasCursos, artigos: conteudos, artigosHome: conteudos, artigosInternos: artigos.filter((a) => a.int), jurisprudencia, temasConteudos, temasAdmin, noticias, temasNoticias, temasNoticiasLista, noticiasLotes, treinamentos, volumes };
+  return { equipe, cursos, areasCursos, artigos: conteudos, artigosHome: conteudos, artigosInternos: artigos.filter((a) => a.int), jurisprudencia, temasConteudos, temasAdmin, noticias, temasNoticias, temasNoticiasLista, noticiasLotes, treinamentos, treinamentosRealizados, volumes };
 }
