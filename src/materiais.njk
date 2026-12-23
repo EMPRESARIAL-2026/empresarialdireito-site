@@ -258,6 +258,7 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 .mt-vol-col article:hover .mt-leque.x img{transform:translate(calc((var(--i) - 3) * 3px),calc((var(--i) - 3) * -2px))}
 .mt-vol-col .mt-vol-n{color:#C4FF00}
 .mt-vol-col h3{color:#fff}
+.mt-vol-col .mt-vol-s{color:rgba(255,255,255,.72)}
 .mt-vol-col .mt-vol-d{color:rgba(255,255,255,.78)}
 .mt-vol-col .mt-vol-m{margin-top:auto;color:rgba(255,255,255,.6)}
 .mt-vol-col .mt-vol-f{border-top-color:rgba(255,255,255,.14)}
@@ -482,6 +483,7 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 <div class="mt-gira" tabindex="0" aria-label="Ver a sinopse da coleção completa"><div class="mt-gira-in"><div class="mt-vol-capa mt-leque mt-fr" aria-hidden="true">{% for c in site.volumes %}{% if not c.colecao and c.cover %}<img src="{{ c.cover }}" alt="" width="480" height="679" loading="lazy" style="--i:{{ loop.index0 }}">{% endif %}{% endfor %}</div><div class="mt-bk"><p>{{ v.desc }}</p></div></div></div>
 <p class="mt-vol-n">{{ v.sub }}</p>
 <h3>{{ v.title }}</h3>
+<p class="mt-vol-s">Lei Seca Esquematizada</p>
 {% if v.pages %}<p class="mt-vol-m">{{ v.pages | string | replace("1521","1.521") }} páginas no total</p>{% endif %}
 <div class="mt-vol-f"><span class="mt-vol-p{% if not v.price %} em-breve{% endif %}">{{ v.price or "Preço em breve" }}</span><a class="mt-vol-b" href="{{ v.link or '#avise' }}"{% if v.link %} target="_blank" rel="noopener"{% endif %} aria-label="Comprar a coleção completa">Comprar</a></div>
 </article></li>{% else %}
