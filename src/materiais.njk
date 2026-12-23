@@ -305,13 +305,14 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 .mt-viz .ls i{height:7px;border-radius:4px;background:#D5D9E4}
 .mt-viz .ls i:nth-child(2){width:92%}.mt-viz .ls i:nth-child(3){width:84%}.mt-viz .ls i:nth-child(4){width:70%}
 .mt-viz .ls i.g{background:#C4FF00}
-.mt-viz .nt{width:34%;border-left:2.5px solid #017A70;display:flex;flex-direction:column;gap:6px;padding-left:8px}
+.mt-viz .nt{width:38%;border-left:2.5px solid #017A70;display:flex;flex-direction:column;gap:5px;padding-left:8px}
 .mt-viz .nt i{height:6px;border-radius:3px;background:#9FD8D2}
 .mt-viz .nt i:nth-child(2){width:80%}
-.mt-viz .nt b{align-self:flex-start;font-size:9.5px;line-height:1;font-weight:700;color:#001250;background:#C4FF00;border-radius:3px;padding:4px 6px 3px;margin-bottom:1px;white-space:nowrap}
-.mt-viz .nt i.p{background:#C4FF00;opacity:.75}
-.mt-viz .nt i.p+i.p{width:70%}
-.mt-viz .nt i.p+i.p+i{margin-top:4px}
+.mt-viz .nt b{align-self:flex-start;font-size:9px;line-height:1;font-weight:700;color:#001250;background:#C4FF00;border-radius:3px;padding:4px 6px 3px;white-space:nowrap}
+.mt-viz .nt i.p{background:#C4FF00;opacity:.75;width:85%;margin-bottom:2px}
+.mt-viz .nt b.at{background:#001250;color:#fff}
+.mt-viz .nt b.np{background:#029B8E;color:#fff}
+.mt-viz .nt b.rm{background:#fff;color:#029B8E;box-shadow:inset 0 0 0 1px #029B8E}
 .mt-viz .jr{position:relative;flex:1;display:flex;flex-direction:column;gap:8px}
 .mt-viz .jr div{margin-top:4px;background:#fff;border-radius:5px;padding:9px;display:flex;flex-direction:column;gap:6px;box-shadow:0 0 0 1px #E4E4E4}
 .mt-viz .jr div b{font-size:9px;color:#fff;background:#001250;border-radius:3px;padding:1px 5px;align-self:flex-start}
@@ -435,7 +436,7 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 <div class="mt-sec-h"><h2 id="mt-c">Tudo ao lado do artigo</h2><p>O que você procuraria em vários lugares, organizado na mesma página da lei.</p></div>
 <div class="mt-cards">
 <article class="mt-card"><div class="mt-viz" aria-hidden="true"><div class="ls"><i></i><i class="g"></i><i></i><i></i></div></div><h3>Texto oficial</h3><p>A lei na íntegra, conferida com a fonte oficial, sem cortes e com os dispositivos que mais importam destacados.</p></article>
-<article class="mt-card"><div class="mt-viz" aria-hidden="true"><div class="ls"><i></i><i></i><i></i><i></i></div><div class="nt"><b>Cai em prova</b><i class="p"></i><i class="p"></i><i></i><i></i></div></div><h3>Notas na margem</h3><p>Cai em prova mostra em que provas o artigo caiu e quantas vezes. Atenção, Na prática e Remissão completam a leitura.</p></article>
+<article class="mt-card"><div class="mt-viz" aria-hidden="true"><div class="ls"><i></i><i></i><i></i><i></i></div><div class="nt"><b>Cai em prova</b><i class="p"></i><b class="at">Atenção</b><b class="np">Na prática</b><b class="rm">Remissão</b></div></div><h3>Notas na margem</h3><p>Cai em prova mostra em que provas o artigo caiu e quantas vezes. Atenção, Na prática e Remissão completam a leitura.</p></article>
 <article class="mt-card"><div class="mt-viz" aria-hidden="true"><div class="jr"><div class="ls"><i></i><i></i></div><div><b>STJ</b><i></i><i style="width:70%"></i></div></div></div><h3>Jurisprudência</h3><p>Os entendimentos do STJ e do STF junto do artigo que interpretam, com a referência para conferir.</p></article>
 <article class="mt-card"><div class="mt-viz" aria-hidden="true"><div class="es"><div><span class="f"></span><em></em><span></span><em></em><span></span></div></div></div><h3>Esquemas-resumo</h3><p>Os blocos da lei em quadros para revisar antes da prova ou consultar no dia a dia.</p></article>
 </div>
