@@ -96,7 +96,7 @@
         "arbitragem",
         "mercadodecapitais"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 1851201,
         "autor": "Pexels",
@@ -109,7 +109,11 @@
         "autor": "Pexels",
         "pagina": "https://pixabay.com/photos/apartment-living-room-couch-1851201/",
         "busca": "modern living room sofa"
-      }
+      },
+      "media_id": "17979929160170543",
+      "permalink": "https://www.instagram.com/p/DhTpQupI2lL/",
+      "publicado_em": "2026-12-23 18:57",
+      "container_id": "18120211658152376"
     }
   ]
 }
