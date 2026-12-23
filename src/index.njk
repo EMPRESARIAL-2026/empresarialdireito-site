@@ -59,6 +59,33 @@ section[id]{scroll-margin-top:91px}@media (max-width:640px){section[id]{scroll-m
 @media (max-width:640px){.hdr-in{padding:12px 20px !important;gap:12px 16px !important;flex-wrap:nowrap !important}.hdr-logo{height:44px !important}.mnav{padding:4px 20px 16px !important}[data-slide-inner]{padding:48px 20px 104px !important;min-height:0 !important}.car-nav{padding:0 20px 16px !important;gap:14px !important}.car-lbl{font-size:13px !important}}
 .hs-0,.hs-1,.hs-2,.hs-3{background-color:#001250;background-size:cover;background-position:center 40%}
 .hs-1{background-image:linear-gradient(90deg,rgba(0,18,80,0.95) 0%,rgba(0,18,80,0.88) 50%,rgba(0,18,80,0.70) 100%),url(/assets/img/hero-towers.jpg)}
+.hs-ls{background-color:#001250;background-size:cover;background-position:center 62%;background-image:linear-gradient(90deg,rgba(0,18,80,0.92) 0%,rgba(0,18,80,0.64) 45%,rgba(0,18,80,0.36) 100%),url(/assets/img/hero-lei-seca.jpg)}
+.hs-ls .car-left{max-width:600px !important}
+.ls-vis{position:relative;flex:1;align-self:stretch;min-height:380px;min-width:0}
+.ls-pgs{position:absolute;right:78px;top:-6px;width:290px;aspect-ratio:900/1274}
+.ls-pg{position:absolute;inset:0;margin:0;border-radius:5px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -18px rgba(0,0,0,.75);transition:transform .8s cubic-bezier(.2,.75,.15,1),filter .6s,opacity .5s}
+.ls-pg img{display:block;width:100%;height:100%}
+.ls-pg.q0{transform:rotate(-2deg);z-index:3}
+.ls-pg.q1{transform:translate(28%,-4%) rotate(4deg) scale(.94);z-index:2;filter:brightness(.9)}
+.ls-pg.q2{transform:translate(52%,-8%) rotate(9deg) scale(.88);z-index:1;filter:brightness(.78)}
+.ls-pg.q3{transform:translate(64%,-11%) rotate(12deg) scale(.84);z-index:0;opacity:0;filter:brightness(.7)}
+.ls-lupa{position:absolute;z-index:6;width:180px;height:180px;border-radius:50%;background-color:#fff;background-repeat:no-repeat;opacity:0;transform:scale(.55);transition:opacity .3s,transform .5s cubic-bezier(.2,.8,.2,1);box-shadow:0 0 0 6px #fff,0 0 0 7px rgba(0,0,0,.1),0 24px 50px -10px rgba(0,0,0,.7)}
+.ls-lupa.on{opacity:1;transform:scale(1)}
+.ls-ix{position:absolute;left:0;top:50%;transform:translateY(-50%);width:208px}
+.ls-ix>p{margin:0 0 12px;font-size:13px;font-weight:700;color:rgba(255,255,255,.55)}
+.ls-ix ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:3px}
+.ls-ix li{position:relative;display:flex;align-items:center;gap:10px;padding:7px 10px 8px 7px;border-radius:7px;font-size:14px;font-weight:600;line-height:1.25;color:rgba(255,255,255,.5);white-space:nowrap;transition:color .4s,background .4s}
+.ls-ix li i{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:5px;font-style:normal;font-size:12.5px;font-weight:800;color:rgba(255,255,255,.6);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);transition:background .4s,color .4s,box-shadow .4s}
+.ls-ix li::after{content:"";position:absolute;left:7px;right:10px;bottom:2px;height:2px;border-radius:1px;background:#C4FF00;transform:scaleX(0);transform-origin:0 50%;opacity:0}
+.ls-ix li.on{color:#fff;background:rgba(255,255,255,.08)}
+.ls-ix li.on i{background:#C4FF00;color:#001250;box-shadow:none}
+.ls-ix li.on::after{opacity:.85;animation:lsBar 2.3s linear forwards}
+@keyframes lsBar{to{transform:scaleX(1)}}
+#inicio:has(:focus-visible) .ls-ix li.on::after{animation-play-state:paused}
+@media (max-width:1259px){.ls-ix{display:none}.ls-pgs{right:40px}}
+@media (max-width:1180px){.ls-pgs{width:250px;right:30px;top:10px}}
+@media (max-width:1000px){.ls-vis{display:none}}
+@media (prefers-reduced-motion:reduce){.ls-pg,.ls-lupa,.ls-ix li,.ls-ix li i{transition:none}.ls-ix li.on::after{animation:none;transform:scaleX(1)}}
 .hs-0{background-image:linear-gradient(90deg,rgba(0,18,80,0.94) 0%,rgba(0,18,80,0.80) 42%,rgba(0,18,80,0.42) 100%),url(/assets/img/hero-proposito-2.jpg)}
 .hs-2{background-image:linear-gradient(90deg,rgba(0,18,80,0.94) 0%,rgba(0,18,80,0.80) 42%,rgba(0,18,80,0.42) 100%),url(/assets/img/hero-cursos.jpg)}
 .hs-3{background-image:linear-gradient(90deg,rgba(0,18,80,0.94) 0%,rgba(0,18,80,0.80) 42%,rgba(0,18,80,0.42) 100%),url(/assets/img/hero-reuniao-blur.jpg)}
@@ -162,7 +189,7 @@ input::placeholder{color:#8A91A8}
   <!-- HERO: carrossel -->
   <section id="inicio" aria-roledescription="carousel" aria-label="Destaques" style="position: relative; color: #ffffff; background: #001250">
     <div style="display: grid">
-      <div data-slide="0" class="hs-0" aria-roledescription="slide" aria-label="1 de 3" style="grid-area: 1 / 1; opacity: 1; visibility: visible; transition: opacity 0.9s">
+      <div data-slide="0" class="hs-0" aria-roledescription="slide" aria-label="1 de 4" style="grid-area: 1 / 1; opacity: 1; visibility: visible; transition: opacity 0.9s">
         <div data-slide-inner="0" style="max-width: 1280px; height: 100%; margin: 0 auto; padding: 72px 32px 128px; min-height: 520px; display: flex; align-items: center; transform: translateY(0); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1)">
           <div class="car-left" style="width: 100%; max-width: 760px; display: flex; flex-direction: column; gap: 18px">
             <span style="display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; color: #029B8E">Nosso propósito</span>
@@ -175,8 +202,22 @@ input::placeholder{color:#8A91A8}
           </div>
         </div>
       </div>
-      <div data-slide="1" class="hs-2" aria-roledescription="slide" aria-label="2 de 3" style="grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.9s, visibility 0s 0.9s">
-        <div data-slide-inner="1" style="max-width: 1280px; height: 100%; margin: 0 auto; padding: 72px 32px 128px; min-height: 520px; display: flex; align-items: center; transform: translateY(16px); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1)">
+      <div data-slide="1" class="hs-ls" data-sem-logo data-dur="16.1" aria-roledescription="slide" aria-label="2 de 4" style="grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.9s, visibility 0s 0.9s">
+        <div data-slide-inner="1" style="max-width: 1280px; height: 100%; margin: 0 auto; padding: 72px 32px 128px; min-height: 520px; display: flex; align-items: center; gap: 40px; transform: translateY(16px); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1)">
+          <div class="car-left" style="width: 100%; max-width: 640px; display: flex; flex-direction: column; gap: 18px">
+            <span style="display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; color: #029B8E">Lei Seca Esquematizada<span aria-hidden="true" style="width: 4px; height: 4px; border-radius: 50%; background: rgba(255,255,255,0.5); display: inline-block"></span><span style="color: #001250; background: #C4FF00; font-size: 12px; padding: 4px 9px; border-radius: 3px">Em breve</span></span>
+            <h2 style="margin: 0; font-weight: 800; font-size: clamp(38px, 4.4vw, 62px); line-height: 1.02; letter-spacing: -0.035em; color: #ffffff; text-wrap: balance">A lei inteira,<br> <span style="color: #C4FF00">marcada e anotada</span>.</h2>
+            <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #D9DFEE; max-width: 600px">Sete volumes com as principais leis do Direito Empresarial e, ao lado<br class="hide-sm"> de cada artigo, as provas em que ele caiu e quantas vezes.</p>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-top: 10px">
+              <a href="/materiais.html#colecao" style="display: inline-flex; align-items: center; height: 52px; padding: 0 26px; border-radius: 4px; background: #029B8E; color: #001250; text-decoration: none; font-size: 16px; font-weight: 700">Conhecer a coleção</a>
+              <a href="/materiais.html#avise" style="display: inline-flex; align-items: center; gap: 8px; color: #ffffff; text-decoration: none; font-size: 16px; font-weight: 600; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.4)">Quero ser avisado do lançamento<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+            </div>
+          </div>
+          <div class="ls-vis" aria-hidden="true"><div class="ls-ix"><p>Os 7 volumes</p><ol><li><i>1</i>Código Civil</li><li><i>2</i>Sociedades Anônimas</li><li><i>3</i>Propriedade Industrial</li><li><i>4</i>Títulos de Crédito</li><li><i>5</i>Contratos Empresariais</li><li><i>6</i>Ordem Econômica</li><li><i>7</i>Recuperação e Falência</li></ol></div><div class="ls-pgs"><figure class="ls-pg q0" data-x="187" data-y="511" data-z="2.9" data-zoom="/assets/img/materiais/cc-vol1-p76-1800.webp"><img data-src="/assets/img/materiais/cc-vol1-p76-900.webp" width="900" height="1274" alt=""></figure><figure class="ls-pg q1" data-x="712" data-y="362" data-z="2.9" data-zoom="/assets/img/materiais/lsa-vol2-p12-1800.webp"><img data-src="/assets/img/materiais/lsa-vol2-p12-900.webp" width="900" height="1274" alt=""></figure><figure class="ls-pg q2" data-x="245" data-y="250" data-z="1.75" data-zoom="/assets/img/materiais/pi-vol3-p52-1800.webp"><img data-src="/assets/img/materiais/pi-vol3-p52-900.webp" width="900" height="1274" alt=""></figure><figure class="ls-pg q3" data-x="205" data-y="345" data-z="2.4" data-zoom="/assets/img/materiais/tc-vol4-p56-1800.webp"><img data-src="/assets/img/materiais/tc-vol4-p56-900.webp" width="900" height="1274" alt=""></figure><figure class="ls-pg q3" data-x="712" data-y="648" data-z="2.9" data-zoom="/assets/img/materiais/ce-vol5-p17-1800.webp"><img data-src="/assets/img/materiais/ce-vol5-p17-900.webp" width="900" height="1274" alt=""></figure><figure class="ls-pg q3" data-x="212" data-y="272" data-z="2.1" data-zoom="/assets/img/materiais/oe-vol6-p66-1800.webp"><img data-src="/assets/img/materiais/oe-vol6-p66-900.webp" width="900" height="1274" alt=""></figure><figure class="ls-pg q3" data-x="707" data-y="263" data-z="2.9" data-zoom="/assets/img/materiais/lrf-vol7-p13-1800.webp"><img data-src="/assets/img/materiais/lrf-vol7-p13-900.webp" width="900" height="1274" alt=""></figure><div class="ls-lupa"></div></div></div>
+        </div>
+      </div>
+      <div data-slide="2" class="hs-2" aria-roledescription="slide" aria-label="3 de 4" style="grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.9s, visibility 0s 0.9s">
+        <div data-slide-inner="2" style="max-width: 1280px; height: 100%; margin: 0 auto; padding: 72px 32px 128px; min-height: 520px; display: flex; align-items: center; transform: translateY(16px); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1)">
           <div class="car-left" style="width: 100%; max-width: 760px; display: flex; flex-direction: column; gap: 18px">
             <span style="display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; color: #029B8E">Cursos<span aria-hidden="true" style="width: 4px; height: 4px; border-radius: 50%; background: rgba(255,255,255,0.5); display: inline-block"></span><span style="color: #ffffff; background: #C31D40; font-size: 12px; padding: 4px 9px; border-radius: 3px">Inscrições em breve</span></span>
             <h2 style="margin: 0; font-weight: 800; font-size: clamp(38px, 4.4vw, 62px); line-height: 1.02; letter-spacing: -0.035em; color: #ffffff; text-wrap: balance">Do caso real à <span style="color: #C4FF00">sala de aula</span>.</h2>
@@ -188,8 +229,8 @@ input::placeholder{color:#8A91A8}
           </div>
         </div>
       </div>
-      <div data-slide="2" class="hs-3" aria-roledescription="slide" aria-label="3 de 3" style="grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.9s, visibility 0s 0.9s">
-        <div data-slide-inner="2" style="max-width: 1280px; height: 100%; margin: 0 auto; padding: 72px 32px 128px; min-height: 520px; display: flex; align-items: center; transform: translateY(16px); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1)">
+      <div data-slide="3" class="hs-3" aria-roledescription="slide" aria-label="4 de 4" style="grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.9s, visibility 0s 0.9s">
+        <div data-slide-inner="3" style="max-width: 1280px; height: 100%; margin: 0 auto; padding: 72px 32px 128px; min-height: 520px; display: flex; align-items: center; transform: translateY(16px); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1)">
           <div class="car-left" style="width: 100%; max-width: 760px; display: flex; flex-direction: column; gap: 18px">
             <span style="display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; color: #029B8E">Treinamentos</span>
             <h2 style="margin: 0; font-weight: 800; font-size: clamp(38px, 4.4vw, 62px); line-height: 1.02; letter-spacing: -0.035em; color: #ffffff; text-wrap: balance"><span style="color: #C4FF00">Abertos ou sob medida</span> para a sua equipe.</h2>
@@ -208,23 +249,30 @@ input::placeholder{color:#8A91A8}
       </div>
     </div>
     <div class="car-nav-wrap" style="position: absolute; left: 0; right: 0; bottom: 0">
-      <div class="car-nav" role="group" aria-label="Escolher destaque" style="max-width: 1280px; margin: 0 auto; padding: 0 32px 22px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">
+      <div class="car-nav" role="group" aria-label="Escolher destaque" style="max-width: 1280px; margin: 0 auto; padding: 0 32px 22px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px">
         
-          <button type="button" data-dot="0" aria-label="Propósito, destaque 1 de 3" aria-current="true" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
+          <button type="button" data-dot="0" aria-label="Propósito, destaque 1 de 4" aria-current="true" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
             <span style="display: block; height: 2px; background: rgba(255,255,255,0.22); position: relative; overflow: hidden">
               <span class="car-fill" style="position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: #029B8E; animation: carfill 7s linear forwards"></span>
             </span>
             <span class="car-lbl" style="font-size: 14px; font-weight: 700; color: #ffffff; transition: color 0.4s">Propósito</span>
           </button>
         
-          <button type="button" data-dot="1" aria-label="Cursos, destaque 2 de 3" aria-current="false" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
+          <button type="button" data-dot="1" aria-label="Lei Seca Esquematizada, destaque 2 de 4" aria-current="false" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
+            <span style="display: block; height: 2px; background: rgba(255,255,255,0.22); position: relative; overflow: hidden">
+              <span class="car-fill" style="position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: #029B8E; animation: none"></span>
+            </span>
+            <span class="car-lbl" style="font-size: 14px; font-weight: 700; color: rgba(255,255,255,0.6); transition: color 0.4s">Lei Seca</span>
+          </button>
+        
+          <button type="button" data-dot="2" aria-label="Cursos, destaque 3 de 4" aria-current="false" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
             <span style="display: block; height: 2px; background: rgba(255,255,255,0.22); position: relative; overflow: hidden">
               <span class="car-fill" style="position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: #029B8E; animation: none"></span>
             </span>
             <span class="car-lbl" style="font-size: 14px; font-weight: 700; color: rgba(255,255,255,0.6); transition: color 0.4s">Cursos</span>
           </button>
         
-          <button type="button" data-dot="2" aria-label="Treinamentos, destaque 3 de 3" aria-current="false" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
+          <button type="button" data-dot="3" aria-label="Treinamentos, destaque 4 de 4" aria-current="false" style="display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 0 6px; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: inherit">
             <span style="display: block; height: 2px; background: rgba(255,255,255,0.22); position: relative; overflow: hidden">
               <span class="car-fill" style="position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: #029B8E; animation: none"></span>
             </span>
@@ -618,6 +666,45 @@ input::placeholder{color:#8A91A8}
   var dots = document.querySelectorAll('[data-dot]');
   var cur = 0;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // slide da Lei Seca: uma página de cada volume, em ordem, no ritmo da barra do carrossel (2,3 s por página)
+  var lsVis = document.querySelector('.ls-vis'), lsPg = [], lsLi = [], lsLupa = null, lsI = -1, lsRaf = 0, lsT0 = 0, lsZoom = false;
+  if (lsVis) { lsPg = [].slice.call(lsVis.querySelectorAll('.ls-pg')); lsLi = [].slice.call(lsVis.querySelectorAll('.ls-ix li')); lsLupa = lsVis.querySelector('.ls-lupa'); }
+  var lsTimer = 0;
+  function lsLente(i){
+    var g = lsPg[i], P = g.parentNode, w = P.offsetWidth, h = P.offsetHeight, k = w / 900, x = g.getAttribute('data-x') * k, y = g.getAttribute('data-y') * k, z = +g.getAttribute('data-z'), D = 180;
+    if (!w) return;
+    var cx = Math.max(110, Math.min(w + 30 - D / 2, x)), cy = Math.max(D / 2 - 20, Math.min(h - D / 2 + 20, y));
+    lsLupa.style.left = (cx - D / 2) + 'px'; lsLupa.style.top = (cy - D / 2) + 'px';
+    lsLupa.style.backgroundImage = 'url(' + g.getAttribute('data-zoom') + ')';
+    lsLupa.style.backgroundSize = (w * z) + 'px auto';
+    lsLupa.style.backgroundPosition = (D / 2 - x * z) + 'px ' + (D / 2 - y * z) + 'px';
+    lsLupa.classList.add('on');
+  }
+  function lsMostra(i){
+    if (i === lsI) return; lsI = i;
+    lsLupa.classList.remove('on');
+    lsPg.forEach(function(g, j){ g.classList.remove('q0', 'q1', 'q2', 'q3'); g.classList.add('q' + Math.min(3, (j - i + 7) % 7)); });
+    lsLi.forEach(function(li){ li.classList.remove('on'); }); void lsVis.offsetWidth;
+    lsLi[i].classList.add('on');
+    clearTimeout(lsTimer); lsTimer = setTimeout(function(){ lsLente(i); }, reduce ? 0 : 750);
+  }
+  function lsCarrega(){ lsPg.forEach(function(g){ var im = g.querySelector('img'); if (!im.src) im.src = im.getAttribute('data-src'); }); }
+  function lsAtivo(on){
+    if (!lsVis) return;
+    cancelAnimationFrame(lsRaf);
+    if (!on) return;
+    lsCarrega();
+    if (!lsZoom) { lsZoom = true; lsPg.forEach(function(g){ var im = new Image(); im.src = g.getAttribute('data-zoom'); }); }
+    lsI = -1; lsMostra(0); lsT0 = performance.now();
+    if (reduce) return;
+    var fill = dots[1].querySelector('.car-fill');
+    (function passo(now){
+      var a = fill.getAnimations ? fill.getAnimations()[0] : null, t = a && a.currentTime != null ? a.currentTime : now - lsT0;
+      lsMostra(Math.min(6, Math.floor(t / 2300)));
+      lsRaf = requestAnimationFrame(passo);
+    })(performance.now());
+  }
+  if (lsVis) { if (document.readyState === 'complete') setTimeout(lsCarrega, 1500); else window.addEventListener('load', function(){ setTimeout(lsCarrega, 1500); }); }
   function show(n){
     cur = n;
     slides.forEach(function(el, i){
@@ -627,13 +714,15 @@ input::placeholder{color:#8A91A8}
       el.style.transition = on ? 'opacity 0.9s' : 'opacity 0.9s, visibility 0s 0.9s';
     });
     inners.forEach(function(el, i){ el.style.transform = i === n ? 'translateY(0)' : 'translateY(16px)'; });
+    var lg = document.querySelector('.car-logo'); if (lg) { lg.style.transition = 'opacity 0.6s'; lg.style.opacity = slides[n].hasAttribute('data-sem-logo') ? 0 : 1; }
     dots.forEach(function(d, i){
       var on = i === n, fill = d.querySelector('.car-fill');
       d.setAttribute('aria-current', on ? 'true' : 'false');
       d.querySelector('.car-lbl').style.color = on ? '#ffffff' : 'rgba(255,255,255,0.6)';
       fill.style.animation = 'none'; void fill.offsetWidth;
-      fill.style.animation = on ? 'carfill 7s linear forwards' : 'none';
+      fill.style.animation = on ? 'carfill ' + (slides[n].getAttribute('data-dur') || 7) + 's linear forwards' : 'none';
     });
+    lsAtivo(n === 1);
   }
   // the progress bar drives the rotation, so hover/focus pause (CSS) pauses both
   dots.forEach(function(d, i){
