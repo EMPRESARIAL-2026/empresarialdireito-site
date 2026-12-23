@@ -4,7 +4,7 @@ volume: 6
 subtitulo: "16 normas"
 descricao: "Ordem econômica da Constituição, concorrência, Sistema Financeiro, Banco Central, câmbio e pagamentos."
 paginas: 269
-provas: ""
+provas: "18 questões em 6 provas"
 capa: "/assets/img/materiais/capas/vol-6.webp"
 preco: ""
 link_compra: ""
