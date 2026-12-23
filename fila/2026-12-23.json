@@ -58,12 +58,18 @@
         "recursoespecial",
         "advocacia"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 3324244,
         "autor": "ThorstenF",
         "pagina": "https://pixabay.com/photos/literature-library-wisdom-law-3324244/",
         "url": "https://pixabay.com/get/g5bd3fb57fe062bb9b30fdd0caa26c9784bb3704fef92e5eafcab9c9f11da00d3a5344b9cf03822b2661c7c0964f42e841880540bf41ef330a70fcca8c7e36032_1280.jpg",
+        "busca": "law books library"
+      },
+      "foto": {
+        "id": 3324244,
+        "autor": "ThorstenF",
+        "pagina": "https://pixabay.com/photos/literature-library-wisdom-law-3324244/",
         "busca": "law books library"
       }
     },
