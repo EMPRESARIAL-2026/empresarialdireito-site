@@ -272,6 +272,12 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 @media (max-width:820px){.mt-vols{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
 @media (max-width:540px){.mt-vols{grid-template-columns:minmax(0,1fr)}.mt-vit{padding-top:48px}.mt-gira-in{aspect-ratio:16/10}}
 @media (prefers-reduced-motion:reduce){.mt-vol-capa img,.mt-leque img{transition:none}}
+/* mockup de livro (imagem pronta com perspectiva, páginas e sombra) */
+.mt-vol-capa.mt-livro{background:radial-gradient(120% 95% at 50% 15%,#FFFFFF 0%,#EFF1F6 58%,#E2E6EE 100%)}
+.mt-vol-capa.mt-livro img{height:88%;width:auto;border-radius:0;box-shadow:none;transform:translateY(2%)}
+.mt-vol-capa.mt-livros img{height:auto;width:90%;max-height:86%;object-fit:contain;transform:translateY(4%)}
+.mt-ebook{position:absolute;top:10px;left:10px;z-index:1;font-size:11.5px;line-height:1;font-weight:700;color:#fff;background:#001250;border-radius:999px;padding:5px 10px 4px}
+.mt-vol-col .mt-ebook{background:#001250}
 /* giro da capa: frente com a capa, verso com a sinopse */
 .mt-gira{perspective:1200px;margin-bottom:16px;border-radius:7px;outline:none;cursor:pointer}
 .mt-gira:focus-visible{box-shadow:0 0 0 3px #C4FF00}
@@ -482,7 +488,7 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 <div class="mt-sec-h"><h2 id="mt-o">A coleção</h2><p>Sete volumes, um para cada área do Direito Empresarial.</p></div>
 <ul class="mt-vols">{% endraw %}{% for v in site.volumes %}{% if v.colecao %}
 <li class="mt-vol mt-vol-col"><article>
-<div class="mt-gira" tabindex="0" aria-label="Ver a sinopse da coleção completa"><div class="mt-gira-in"><div class="mt-vol-capa mt-leque mt-fr" aria-hidden="true">{% for c in site.volumes %}{% if not c.colecao and c.cover %}<img src="{{ c.cover }}" alt="" width="480" height="679" loading="lazy" style="--i:{{ loop.index0 }}">{% endif %}{% endfor %}</div><div class="mt-bk"><p>{{ v.desc }}</p></div></div></div>
+<div class="mt-gira" tabindex="0" aria-label="Ver a sinopse da coleção completa"><div class="mt-gira-in"><div class="mt-vol-capa mt-fr mt-livro mt-livros">{% if v.mock %}<span class="mt-ebook">E-book</span><img src="{{ v.mock }}" alt="Os sete volumes da Lei Seca Esquematizada" loading="lazy">{% else %}{% for c in site.volumes %}{% if not c.colecao and c.cover %}<img src="{{ c.cover }}" alt="" width="480" height="679" loading="lazy" style="--i:{{ loop.index0 }}">{% endif %}{% endfor %}{% endif %}</div><div class="mt-bk"><p>{{ v.desc }}</p></div></div></div>
 <p class="mt-vol-n">{{ v.sub }}</p>
 <h3>{{ v.title }}</h3>
 <p class="mt-vol-s">Lei Seca Esquematizada</p>
@@ -490,7 +496,7 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 <div class="mt-vol-f"><span class="mt-vol-p{% if not v.price %} em-breve{% endif %}">{{ v.price or "Preço em breve" }}</span><a class="mt-vol-b" href="{{ v.link or '#avise' }}"{% if v.link %} target="_blank" rel="noopener"{% endif %} aria-label="Comprar a coleção completa">Comprar</a></div>
 </article></li>{% else %}
 <li class="mt-vol"><article>
-<div class="mt-gira" tabindex="0" aria-label="Ver a sinopse do Vol. {{ v.num }}"><div class="mt-gira-in"><div class="mt-vol-capa mt-fr">{% if v.cover %}<img src="{{ v.cover }}" alt="Capa do Vol. {{ v.num }}: {{ v.title }}" width="480" height="679" loading="lazy">{% endif %}</div><div class="mt-bk"><span>Vol. {{ v.num }}</span><p>{{ v.desc }}</p></div></div></div>
+<div class="mt-gira" tabindex="0" aria-label="Ver a sinopse do Vol. {{ v.num }}"><div class="mt-gira-in"><div class="mt-vol-capa mt-fr{% if v.mock %} mt-livro{% endif %}">{% if v.mock %}<span class="mt-ebook">E-book</span><img src="{{ v.mock }}" alt="Vol. {{ v.num }}: {{ v.title }}, e-book" loading="lazy">{% elif v.cover %}<img src="{{ v.cover }}" alt="Capa do Vol. {{ v.num }}: {{ v.title }}" width="480" height="679" loading="lazy">{% endif %}</div><div class="mt-bk"><span>Vol. {{ v.num }}</span><p>{{ v.desc }}</p></div></div></div>
 <p class="mt-vol-n">Vol. {{ v.num }}</p>
 <h3>{{ v.title }}</h3>
 <p class="mt-vol-s">{{ v.sub }}</p>
