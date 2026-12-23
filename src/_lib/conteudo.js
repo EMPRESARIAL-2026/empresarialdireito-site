@@ -89,6 +89,12 @@ export default function carregar() {
   }));
   const areasCursos = [...new Set(cursos.map((c) => c.area))];
 
+  // Vitrine da coleção Lei Seca Esquematizada (página Materiais). Preço e link de compra ficam no /admin.
+  const volumes = ler("volumes").filter((v) => !v.oculto).sort((a, b) => (a.ordem || 99) - (b.ordem || 99)).map((v) => ({
+    slug: v.slug, title: v.titulo, num: v.volume || 0, sub: v.subtitulo || "", desc: v.descricao || "",
+    pages: v.paginas || "", cover: v.capa || "", price: String(v.preco || "").trim(), link: String(v.link_compra || "").trim(), colecao: !!v.colecao,
+  }));
+
   const artigos = ler("artigos").filter((a) => !a.rascunho)
     .sort((a, b) => isoDe(b.data).localeCompare(isoDe(a.data)))
     .map((a) => {
@@ -190,5 +196,5 @@ export default function carregar() {
       };
     });
 
-  return { equipe, cursos, areasCursos, artigos: conteudos, artigosHome: conteudos, artigosInternos: artigos.filter((a) => a.int), jurisprudencia, temasConteudos, temasAdmin, noticias, temasNoticias, temasNoticiasLista, noticiasLotes, treinamentos };
+  return { equipe, cursos, areasCursos, artigos: conteudos, artigosHome: conteudos, artigosInternos: artigos.filter((a) => a.int), jurisprudencia, temasConteudos, temasAdmin, noticias, temasNoticias, temasNoticiasLista, noticiasLotes, treinamentos, volumes };
 }

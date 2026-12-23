@@ -161,6 +161,32 @@ collections:
       - { label: Link de inscrição, name: link_inscricao, widget: string, required: false, hint: "Link da página de vendas (Hotmart). Em branco, o curso aparece como \"Em breve\" com o botão \"Quero ser avisado\"." }
       - { label: Ocultar, name: oculto, widget: boolean, default: false, required: false }
 
+  - name: volumes
+    label: Materiais
+    label_singular: Volume
+    description: Vitrine da coleção Lei Seca Esquematizada na página Materiais, na ordem do campo Ordem. Preço e link de compra entram aqui quando os produtos estiverem na Hotmart.
+    folder: src/volumes
+    extension: md
+    format: frontmatter
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    identifier_field: titulo
+    summary: "{{ordem}} · {{titulo}}"
+    sortable_fields: [ordem, titulo]
+    fields:
+      - { label: Título, name: titulo, widget: string }
+      - { label: Número do volume, name: volume, widget: number, value_type: int, hint: "Use 0 para a coleção completa." }
+      - { label: Linha abaixo do título, name: subtitulo, widget: string, hint: "Ex.: Lei n.º 11.101/2005" }
+      - { label: Descrição, name: descricao, widget: text }
+      - { label: Páginas, name: paginas, widget: number, value_type: int, required: false }
+      - { label: Capa, name: capa, widget: image, required: false, hint: "Em branco na coleção completa: o card mostra as capas dos volumes." }
+      - { label: Preço, name: preco, widget: string, required: false, hint: "Ex.: R$ 49,90. Em branco, aparece \"Preço em breve\"." }
+      - { label: Link de compra (Hotmart), name: link_compra, widget: string, required: false, hint: "Link do checkout da Hotmart. Em branco, o botão Comprar leva ao aviso de lançamento." }
+      - { label: Ordem, name: ordem, widget: number, value_type: int, default: 9 }
+      - { label: Coleção completa, name: colecao, widget: boolean, default: false, required: false }
+      - { label: Ocultar, name: oculto, widget: boolean, default: false, required: false }
+
   - name: equipe
     label: Quem ensina
     label_singular: Professor
