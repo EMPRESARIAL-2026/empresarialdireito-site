@@ -20,11 +20,13 @@ def livro(capa, saida, paginas, W=760, H=640, ang=-32, ss=2):
     F=[P(x0,y0,zf),P(x1,y0,zf),P(x1,y1,zf),P(x0,y1,zf)]
     R=[P(x1,y0+0.01,zf),P(x1,y0+0.01,zb),P(x1,y1-0.01,zb),P(x1,y1-0.01,zf)]
     img=Image.new('RGBA',(Wc,Hc),(0,0,0,0))
-    # sombra no chão: uma difusa e larga e outra curta, de contato, junto da base
-    by=max(F[3][1],R[2][1]); xl=F[3][0]; xr=max(R[2][0],F[2][0])
-    for (pad,hh,blur,alpha) in ((0.10,0.05,16,0.30),(0.02,0.016,5,0.42)):
-        sh=Image.new('L',(Wc,Hc),0); d=ImageDraw.Draw(sh)
-        d.ellipse([xl-pad*Wc, by-hh*Hc*0.6, xr+pad*Wc*1.4, by+hh*Hc], fill=255)
+    # sombra no chão a partir da base do livro: luz vindo da frente e do alto, à esquerda
+    def quad(zfr,zbk,xa=0.0,xb=0.0):
+        return [P(x0+xa,y1,zfr),P(x1+xb,y1,zfr),P(x1+xb,y1,zbk),P(x0+xa,y1,zbk)]
+    camadas=((quad(zf+0.01,zb+0.55,0.06,0.10),14,0.32),   # sombra projetada, para trás e para a direita
+             (quad(zf,zb+0.06,0.0,0.02),4,0.55))            # sombra de contato, junto da base
+    for q,blur,alpha in camadas:
+        sh=Image.new('L',(Wc,Hc),0); ImageDraw.Draw(sh).polygon(q,fill=255)
         sh=sh.filter(ImageFilter.GaussianBlur(blur*S)).point(lambda v,al=alpha:int(v*al))
         img.paste((0,8,40,255),(0,0),sh)
     # bloco de páginas (lado direito)
