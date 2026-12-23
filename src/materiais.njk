@@ -241,6 +241,9 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 .mt-vol h3{margin:4px 0 0;font-size:19px;line-height:1.2;font-weight:800;letter-spacing:-0.01em;color:#001250;text-wrap:balance}
 .mt-vol-s{margin:6px 0 0;font-size:13.5px;line-height:1.4;color:#6B7390}
 .mt-vol-d{margin:10px 0 0;font-size:14.5px;line-height:1.55;color:#4B5575}
+.mt-vol-x{margin:12px 0 0;display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:13.5px;font-weight:600;color:#001250}
+.mt-vol-x b{font-size:10.5px;line-height:1;font-weight:700;color:#001250;background:#C4FF00;border-radius:3px;padding:4px 6px 3px}
+.mt-vol-x+.mt-vol-m{margin-top:6px}
 .mt-vol-m{margin:10px 0 0;font-size:13px;color:#6B7390}
 .mt-vol-f{margin-top:auto;padding-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #EDEEF2}
 .mt-vol-m{margin-bottom:16px !important}
@@ -432,7 +435,7 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 <p class="mt-k"><i aria-hidden="true"></i>Em breve</p>
 <h1 class="mt-h" id="mt-t"><span class="w">Lei</span> <span class="w">Seca</span><br><span class="w w3"><span class="tx" tabindex="0" aria-describedby="mt-n1">Esquematizada</span><sup aria-hidden="true">1</sup></span></h1>
 <p class="mt-lede mt-n1" id="mt-n1"><span class="n" aria-hidden="true">1</span><span>A lei inteira, marcada e anotada, para quem estuda, presta concurso ou advoga. Ao lado de cada artigo, as provas em que ele caiu e quantas vezes, a jurisprudência que o interpreta e esquemas para&nbsp;revisar.</span></p>
-<div class="mt-ctas"><a class="mt-b1" href="#avise">Quero ser avisado do lançamento</a><a class="mt-b2" href="#camadas">Ver como funciona</a></div>
+<div class="mt-ctas"><a class="mt-b1" href="#avise">Quero ser avisado do lançamento</a><a class="mt-b2" href="#colecao">Ver os volumes</a></div>
 </div>
 <div class="mt-pags" id="mt-pags">
 <div class="mt-monte" id="mt-monte">
@@ -477,7 +480,7 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,96px)}
 <h3>{{ v.title }}</h3>
 <p class="mt-vol-s">{{ v.sub }}</p>
 <p class="mt-vol-d">{{ v.desc }}</p>
-{% if v.pages %}<p class="mt-vol-m">{{ v.pages }} páginas</p>{% endif %}
+{% if v.exams %}<p class="mt-vol-x"><b>Cai em prova</b>{{ v.exams }}</p>{% endif %}{% if v.pages %}<p class="mt-vol-m">{{ v.pages }} páginas</p>{% endif %}
 <div class="mt-vol-f"><span class="mt-vol-p{% if not v.price %} em-breve{% endif %}">{{ v.price or "Preço em breve" }}</span><a class="mt-vol-b" href="{{ v.link or '#avise' }}"{% if v.link %} target="_blank" rel="noopener"{% endif %} aria-label="Comprar o Vol. {{ v.num }}: {{ v.title }}">Comprar</a></div>
 </article></li>{% endif %}{% endfor %}{% raw %}
 </ul>

@@ -2,8 +2,9 @@
 titulo: "Contratos Empresariais"
 volume: 5
 subtitulo: "11 leis"
-descricao: "Obrigações e contratos do Código Civil, seguro, representação comercial, franquia, leasing, alienação fiduciária, locação empresarial, liberdade econômica e arbitragem."
+descricao: "Contratos do Código Civil, seguro, representação, franquia, leasing, locação e arbitragem."
 paginas: 232
+provas: "55 questões em 35 provas"
 capa: "/assets/img/materiais/capas/vol-5.webp"
 preco: ""
 link_compra: ""

@@ -92,7 +92,7 @@ export default function carregar() {
   // Vitrine da coleção Lei Seca Esquematizada (página Materiais). Preço e link de compra ficam no /admin.
   const volumes = ler("volumes").filter((v) => !v.oculto).sort((a, b) => (a.ordem || 99) - (b.ordem || 99)).map((v) => ({
     slug: v.slug, title: v.titulo, num: v.volume || 0, sub: v.subtitulo || "", desc: v.descricao || "",
-    pages: v.paginas || "", cover: v.capa || "", price: String(v.preco || "").trim(), link: String(v.link_compra || "").trim(), colecao: !!v.colecao,
+    pages: v.paginas || "", exams: String(v.provas || "").trim(), cover: v.capa || "", price: String(v.preco || "").trim(), link: String(v.link_compra || "").trim(), colecao: !!v.colecao,
   }));
 
   const artigos = ler("artigos").filter((a) => !a.rascunho)

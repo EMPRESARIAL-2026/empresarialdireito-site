@@ -2,8 +2,9 @@
 titulo: "Ordem Econômica e Sistema Financeiro"
 volume: 6
 subtitulo: "16 normas"
-descricao: "A ordem econômica da Constituição, defesa da concorrência, Sistema Financeiro Nacional, Banco Central, câmbio, pagamentos, cooperativas de crédito e consórcios."
+descricao: "Ordem econômica da Constituição, concorrência, Sistema Financeiro, Banco Central, câmbio e pagamentos."
 paginas: 269
+provas: ""
 capa: "/assets/img/materiais/capas/vol-6.webp"
 preco: ""
 link_compra: ""
