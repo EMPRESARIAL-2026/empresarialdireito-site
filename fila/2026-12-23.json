@@ -96,12 +96,18 @@
         "arbitragem",
         "mercadodecapitais"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 1851201,
         "autor": "Pexels",
         "pagina": "https://pixabay.com/photos/apartment-living-room-couch-1851201/",
         "url": "https://pixabay.com/get/g210027ea2b4691ec50cf7a54eed45092006e1a93aa4d0ec1aedeb33879605dc434c5e65fff569fe146a7502a07531d4315cc62936a2cb8a09e0ef4cdc6650010_1280.jpg",
+        "busca": "modern living room sofa"
+      },
+      "foto": {
+        "id": 1851201,
+        "autor": "Pexels",
+        "pagina": "https://pixabay.com/photos/apartment-living-room-couch-1851201/",
         "busca": "modern living room sofa"
       }
     }
