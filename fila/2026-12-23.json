@@ -1,0 +1,39 @@
+{
+  "data": "2026-12-23",
+  "criado_em": "2026-12-23 06:44",
+  "posts": [
+    {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-22-casas-bahia-protocola-plano-recuperacao-judicial.md",
+      "manchete": "Casas Bahia apresenta plano de recuperação que pode transformar <em>credores em acionistas</em>",
+      "tema": "Recuperação judicial e falência",
+      "fotos": ["home appliances store", "electronics store aisle", "financial documents desk"],
+      "estilo": "A",
+      "legenda": "Credores da Casas Bahia podem virar sócios da varejista?\n\nA Casas Bahia e nove controladas protocolaram em 21 de dezembro, na 2ª Vara de Falências e Recuperações Judiciais de São Paulo, o plano de recuperação judicial. A proposta prevê debêntures conversíveis e a troca de créditos por ações; no terceiro trimestre, a empresa informou R$ 15,5 bilhões em dívidas sujeitas à recuperação.\n\nNa prática: a conversão não vale automaticamente para todos os credores, e as condições ainda estão em negociação. O plano depende da aprovação em assembleia de credores, ainda sem data, e da homologação judicial.\n\nFonte: Exame.",
+      "hashtags": ["direitoempresarial", "recuperacaojudicial", "casasbahia", "credores"],
+      "status": "pendente"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-22-recurso-especial-stj-custas-dois-por-cento.md",
+      "manchete": "Recurso especial no STJ vai custar 2% da causa, até <em>R$ 107 mil</em>, em 2027",
+      "tema": "Processo",
+      "fotos": ["court documents stack", "law books library", "fountain pen documents"],
+      "estilo": "A",
+      "legenda": "Quanto vai custar recorrer ao STJ a partir de janeiro?\n\nA partir de 1º de janeiro de 2027, as custas do recurso especial deixam de ter valor fixo, hoje de R$ 270,12, e passam a 2% do valor atualizado da causa, com mínimo de R$ 1.325,45 e máximo de R$ 107.332,80. A mudança vem da Lei n.º 15.498/2026, regulamentada pela Resolução STJ/GP n.º 52/2026.\n\nNa prática: num processo de R$ 1 milhão, o recurso especial passa a custar R$ 20 mil. Os mesmos limites valem para o recurso ordinário e o recurso em mandado de segurança, e ficam mantidas a gratuidade da justiça e as isenções legais, como as da União, dos estados e dos municípios.\n\nFonte: Migalhas.",
+      "hashtags": ["direitoempresarial", "stj", "custasjudiciais", "recursoespecial", "advocacia"],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-22-minoritarios-toky-arbitragem-opa-b3.md",
+      "manchete": "Minoritários da dona da Tok&Stok e da Mobly levam briga por <em>OPA</em> à arbitragem",
+      "tema": "Societário",
+      "fotos": ["furniture store interior", "modern living room sofa", "empty boardroom chairs"],
+      "estilo": "B",
+      "legenda": "Quando um grupo de acionistas precisa fazer OPA?\n\nMinoritários da Toky, dona da Tok&Stok e da Mobly, abriram arbitragem na Câmara de Arbitragem do Mercado, da B3, para discutir se Aurora, Soller, Paladino e Domus Aurea atuam em conjunto: segundo eles, os quatro somam cerca de 43% do capital, e o estatuto exige OPA de quem atinge 20%, sozinho ou em grupo. A Aurora nega a atuação conjunta, e a Toky diz que nenhum dos quatro chegou sozinho a 20% e que o tema está em análise na CVM.\n\nE você, como se prova que acionistas atuam em conjunto? Conta aqui nos comentários.\n\nFonte: NeoFeed.",
+      "hashtags": ["direitoempresarial", "societario", "opa", "arbitragem", "mercadodecapitais"],
+      "status": "pendente"
+    }
+  ]
+}
