@@ -94,7 +94,7 @@
         "concorrenciadesleal",
         "tradedress"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 3143604,
         "autor": "Photomat",
@@ -107,7 +107,11 @@
         "autor": "Photomat",
         "pagina": "https://pixabay.com/photos/ice-cream-colour-business-summer-3143604/",
         "busca": "ice cream popsicle"
-      }
+      },
+      "media_id": "18091547819323534",
+      "permalink": "https://www.instagram.com/p/DhWOAgOjwL2/",
+      "publicado_em": "2026-12-24 18:56",
+      "container_id": "18120292199152376"
     }
   ]
 }
