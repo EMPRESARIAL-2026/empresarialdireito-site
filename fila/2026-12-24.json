@@ -57,12 +57,18 @@
         "stj",
         "alienacaofiduciaria"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 1839760,
         "autor": "Pexels",
         "pagina": "https://pixabay.com/photos/filling-station-gas-gas-station-1839760/",
         "url": "https://pixabay.com/get/g61deaa445f4e1e5ac2d0070c4ff93b887b6b880771de65a9f90c309f44b62b563807d067671d67b162bbaed33cfd2432b920fe721451c73d222a0f17792a3613_1280.jpg",
+        "busca": "gas station night"
+      },
+      "foto": {
+        "id": 1839760,
+        "autor": "Pexels",
+        "pagina": "https://pixabay.com/photos/filling-station-gas-gas-station-1839760/",
         "busca": "gas station night"
       }
     },
