@@ -94,12 +94,18 @@
         "concorrenciadesleal",
         "tradedress"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 3143604,
         "autor": "Photomat",
         "pagina": "https://pixabay.com/photos/ice-cream-colour-business-summer-3143604/",
         "url": "https://pixabay.com/get/gf8dd50a3bbb877a87a55ade9ef505de530c8e2f5dce5223e91666cfcee72bcfb63d065ec633bfbf420479e913404a289e1ecb6e0e51460e83757104d015bf54a_1280.jpg",
+        "busca": "ice cream popsicle"
+      },
+      "foto": {
+        "id": 3143604,
+        "autor": "Photomat",
+        "pagina": "https://pixabay.com/photos/ice-cream-colour-business-summer-3143604/",
         "busca": "ice cream popsicle"
       }
     }
