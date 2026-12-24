@@ -20,12 +20,18 @@
         "opa",
         "santander"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 1863880,
         "autor": "3844328",
         "pagina": "https://pixabay.com/photos/stock-trading-monitor-business-1863880/",
         "url": "https://pixabay.com/get/g1f6d0e0f0a82483e6edb305aa5aab533ef7f883eff15de7121995788ed5aa0b7c4fb1361b120b9caab89381dcbf4f4b9f1b732fd6302ecdc7507ffa56188d717_1280.jpg",
+        "busca": "stock exchange trading screen"
+      },
+      "foto": {
+        "id": 1863880,
+        "autor": "3844328",
+        "pagina": "https://pixabay.com/photos/stock-trading-monitor-business-1863880/",
         "busca": "stock exchange trading screen"
       }
     },
