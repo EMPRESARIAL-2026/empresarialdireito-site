@@ -20,7 +20,14 @@
         "opa",
         "santander"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 1863880,
+        "autor": "3844328",
+        "pagina": "https://pixabay.com/photos/stock-trading-monitor-business-1863880/",
+        "url": "https://pixabay.com/get/g1f6d0e0f0a82483e6edb305aa5aab533ef7f883eff15de7121995788ed5aa0b7c4fb1361b120b9caab89381dcbf4f4b9f1b732fd6302ecdc7507ffa56188d717_1280.jpg",
+        "busca": "stock exchange trading screen"
+      }
     },
     {
       "slot": 2,
@@ -40,7 +47,14 @@
         "stj",
         "alienacaofiduciaria"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 1839760,
+        "autor": "Pexels",
+        "pagina": "https://pixabay.com/photos/filling-station-gas-gas-station-1839760/",
+        "url": "https://pixabay.com/get/g61deaa445f4e1e5ac2d0070c4ff93b887b6b880771de65a9f90c309f44b62b563807d067671d67b162bbaed33cfd2432b920fe721451c73d222a0f17792a3613_1280.jpg",
+        "busca": "gas station night"
+      }
     },
     {
       "slot": 3,
@@ -60,7 +74,14 @@
         "concorrenciadesleal",
         "tradedress"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 3143604,
+        "autor": "Photomat",
+        "pagina": "https://pixabay.com/photos/ice-cream-colour-business-summer-3143604/",
+        "url": "https://pixabay.com/get/gf8dd50a3bbb877a87a55ade9ef505de530c8e2f5dce5223e91666cfcee72bcfb63d065ec633bfbf420479e913404a289e1ecb6e0e51460e83757104d015bf54a_1280.jpg",
+        "busca": "ice cream popsicle"
+      }
     }
   ]
 }
