@@ -20,7 +20,7 @@
         "opa",
         "santander"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 1863880,
         "autor": "3844328",
@@ -33,7 +33,11 @@
         "autor": "3844328",
         "pagina": "https://pixabay.com/photos/stock-trading-monitor-business-1863880/",
         "busca": "stock exchange trading screen"
-      }
+      },
+      "media_id": "18119657762594847",
+      "permalink": "https://www.instagram.com/p/DhVGc4vif6U/",
+      "publicado_em": "2026-12-24 08:31",
+      "container_id": "18120249677152376"
     },
     {
       "slot": 2,
