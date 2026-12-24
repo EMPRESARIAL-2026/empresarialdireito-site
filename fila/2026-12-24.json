@@ -1,0 +1,66 @@
+{
+  "data": "2026-12-24",
+  "criado_em": "2026-12-24 06:46",
+  "posts": [
+    {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-23-santander-lanca-opa-permuta-bdrs-espanha.md",
+      "manchete": "Santander lança oferta para trocar ações do Santander Brasil por <em>BDRs</em> da matriz",
+      "tema": "Mercado de capitais",
+      "fotos": [
+        "stock exchange trading screen",
+        "financial charts paper",
+        "bank vault door"
+      ],
+      "estilo": "A",
+      "legenda": "O controlador espanhol quer trocar as ações do Santander Brasil por papéis da matriz.\n\nO Banco Santander S.A. lançou formalmente a oferta voluntária de permuta das ações ordinárias, preferenciais e units do Santander Brasil por BDRs Nível III do banco espanhol, com oferta simultânea nos Estados Unidos para os ADSs. A relação de troca é de 0,4260 ação espanhola por unit e de 0,2130 por ação ordinária ou preferencial, antes de ajustes, e não há adesão mínima.\n\nNa prática: o leilão na B3 está previsto para 28 de janeiro de 2027, e quem não aderir terá mais 30 dias para trocar as ações nas mesmas condições.\n\nFonte: NeoFeed.",
+      "hashtags": [
+        "direitoempresarial",
+        "mercadodecapitais",
+        "opa",
+        "santander"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-23-stj-consolidacao-fiduciaria-stay-period-rj.md",
+      "manchete": "Credor fiduciário pode consolidar imóvel durante a <em>blindagem</em> da recuperação, decide STJ",
+      "tema": "Recuperação judicial e falência",
+      "fotos": [
+        "gas station night",
+        "fuel pump nozzle",
+        "commercial building facade"
+      ],
+      "estilo": "A",
+      "legenda": "O credor fiduciário precisa esperar o fim do stay period para consolidar a propriedade do bem?\n\nPara a 4ª Turma do STJ, não. No REsp 2.057.574, a maioria acompanhou a ministra Isabel Gallotti e autorizou uma distribuidora de combustíveis a consolidar a propriedade do imóvel onde funciona um posto em recuperação judicial, mesmo dentro dos 180 dias de suspensão do art. 6º da Lei 11.101/2005. O relator, ministro Marco Buzzi, ficou vencido.\n\nNa prática: pela decisão, a consolidação pode ocorrer durante a blindagem, mas o devedor continua com a posse e o uso do imóvel, e nem o credor nem quem arrematar o bem podem pedir a reintegração de posse enquanto durar o stay period.\n\nFonte: ConJur.",
+      "hashtags": [
+        "direitoempresarial",
+        "recuperacaojudicial",
+        "stj",
+        "alienacaofiduciaria"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-23-tjsp-embalagem-sorvete-concorrencia-desleal.md",
+      "manchete": "TJ-SP afasta concorrência desleal em embalagens de sorvete com <em>cores comuns</em> ao setor",
+      "tema": "Propriedade intelectual",
+      "fotos": [
+        "ice cream popsicle",
+        "ice cream freezer shop",
+        "ice cream cones"
+      ],
+      "estilo": "B",
+      "legenda": "Embalagem parecida com a do concorrente é sempre cópia?\n\nPor maioria, a 2ª Câmara Reservada de Direito Empresarial do TJ-SP reformou a sentença que havia proibido uma fabricante de sorvetes de vender picolés e potes com visual semelhante ao de uma linha tradicional concorrente e a condenado a pagar R$ 50 mil por danos morais. Para o desembargador Grava Brazil, autor do voto vencedor, cores, formatos e freezers usados pela ré são comuns a várias empresas do setor, e a ré exibe a própria marca nos produtos.\n\nE você, onde fica a linha entre seguir o padrão do mercado e aproveitar a fama do concorrente? Conta aqui nos comentários.\n\nFonte: ConJur.",
+      "hashtags": [
+        "direitoempresarial",
+        "propriedadeintelectual",
+        "concorrenciadesleal",
+        "tradedress"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
