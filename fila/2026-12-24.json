@@ -57,7 +57,7 @@
         "stj",
         "alienacaofiduciaria"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 1839760,
         "autor": "Pexels",
@@ -70,7 +70,11 @@
         "autor": "Pexels",
         "pagina": "https://pixabay.com/photos/filling-station-gas-gas-station-1839760/",
         "busca": "gas station night"
-      }
+      },
+      "media_id": "18158556301548575",
+      "permalink": "https://www.instagram.com/p/DhVl5sAGNxw/",
+      "publicado_em": "2026-12-24 13:06",
+      "container_id": "18120269177152376"
     },
     {
       "slot": 3,
