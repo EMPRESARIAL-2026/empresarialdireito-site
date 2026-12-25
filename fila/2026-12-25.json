@@ -20,12 +20,18 @@
         "tributario",
         "irpj"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 1428230,
         "autor": "cpastrick",
         "pagina": "https://pixabay.com/photos/ledger-accounting-business-money-1428230/",
         "url": "https://pixabay.com/get/g2c2d5fb76f8a8c40c81f8a5c9df5fb561df378fe5e7324b65e717256c2a702a081d25e5a25fc8f9e91bb18ee996076a058007e74252962158d50d6364c587e97_1280.jpg",
+        "busca": "accounting ledger"
+      },
+      "foto": {
+        "id": 1428230,
+        "autor": "cpastrick",
+        "pagina": "https://pixabay.com/photos/ledger-accounting-business-money-1428230/",
         "busca": "accounting ledger"
       }
     },
