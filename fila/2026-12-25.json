@@ -94,12 +94,18 @@
         "csn",
         "mercadocorporativo"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 474792,
         "autor": "Hans",
         "pagina": "https://pixabay.com/photos/iron-rods-reinforcing-bars-474792/",
         "url": "https://pixabay.com/get/gfd9a17ddcbd63be54cb6c8c44d805f6b13d60822f46e7e38188d93a0c44b738e0963c6fd18b27c6341e3798393a409955e6aef5e359d37b7a9e3456136799a90_1280.jpg",
+        "busca": "steel rebar bundle"
+      },
+      "foto": {
+        "id": 474792,
+        "autor": "Hans",
+        "pagina": "https://pixabay.com/photos/iron-rods-reinforcing-bars-474792/",
         "busca": "steel rebar bundle"
       }
     }
