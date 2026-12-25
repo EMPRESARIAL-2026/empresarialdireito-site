@@ -94,7 +94,7 @@
         "csn",
         "mercadocorporativo"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 474792,
         "autor": "Hans",
@@ -107,7 +107,11 @@
         "autor": "Hans",
         "pagina": "https://pixabay.com/photos/iron-rods-reinforcing-bars-474792/",
         "busca": "steel rebar bundle"
-      }
+      },
+      "media_id": "18118260389149743",
+      "permalink": "https://www.instagram.com/p/DhYyimonXC9/",
+      "publicado_em": "2026-12-25 18:54",
+      "container_id": "18120382208152376"
     }
   ]
 }
