@@ -57,7 +57,7 @@
         "irrf",
         "tributario"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 1642989,
         "autor": "Alexas_Fotos",
@@ -70,7 +70,11 @@
         "autor": "Alexas_Fotos",
         "pagina": "https://pixabay.com/photos/cashbox-money-currency-cash-box-1642989/",
         "busca": "euro banknotes close up"
-      }
+      },
+      "media_id": "18129678697720722",
+      "permalink": "https://www.instagram.com/p/DhYJ47xjCO5/",
+      "publicado_em": "2026-12-25 12:59",
+      "container_id": "18120361343152376"
     },
     {
       "slot": 3,
