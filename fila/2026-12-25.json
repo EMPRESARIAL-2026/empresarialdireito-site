@@ -20,7 +20,14 @@
         "tributario",
         "irpj"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 1428230,
+        "autor": "cpastrick",
+        "pagina": "https://pixabay.com/photos/ledger-accounting-business-money-1428230/",
+        "url": "https://pixabay.com/get/g2c2d5fb76f8a8c40c81f8a5c9df5fb561df378fe5e7324b65e717256c2a702a081d25e5a25fc8f9e91bb18ee996076a058007e74252962158d50d6364c587e97_1280.jpg",
+        "busca": "accounting ledger"
+      }
     },
     {
       "slot": 2,
@@ -40,7 +47,14 @@
         "irrf",
         "tributario"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 1642989,
+        "autor": "Alexas_Fotos",
+        "pagina": "https://pixabay.com/photos/cashbox-money-currency-cash-box-1642989/",
+        "url": "https://pixabay.com/get/g27d790c1596041b977db9b1083d045fe07062d4b6054b448ab8787bda4a02c15481807a4f93460db83267e6801a06886d21a2ecc9e9098803f569acd8a9c14b3_1280.jpg",
+        "busca": "euro banknotes close up"
+      }
     },
     {
       "slot": 3,
@@ -60,7 +74,14 @@
         "csn",
         "mercadocorporativo"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 474792,
+        "autor": "Hans",
+        "pagina": "https://pixabay.com/photos/iron-rods-reinforcing-bars-474792/",
+        "url": "https://pixabay.com/get/gfd9a17ddcbd63be54cb6c8c44d805f6b13d60822f46e7e38188d93a0c44b738e0963c6fd18b27c6341e3798393a409955e6aef5e359d37b7a9e3456136799a90_1280.jpg",
+        "busca": "steel rebar bundle"
+      }
     }
   ]
 }
