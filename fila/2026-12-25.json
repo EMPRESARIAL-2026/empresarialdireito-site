@@ -57,12 +57,18 @@
         "irrf",
         "tributario"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 1642989,
         "autor": "Alexas_Fotos",
         "pagina": "https://pixabay.com/photos/cashbox-money-currency-cash-box-1642989/",
         "url": "https://pixabay.com/get/g27d790c1596041b977db9b1083d045fe07062d4b6054b448ab8787bda4a02c15481807a4f93460db83267e6801a06886d21a2ecc9e9098803f569acd8a9c14b3_1280.jpg",
+        "busca": "euro banknotes close up"
+      },
+      "foto": {
+        "id": 1642989,
+        "autor": "Alexas_Fotos",
+        "pagina": "https://pixabay.com/photos/cashbox-money-currency-cash-box-1642989/",
         "busca": "euro banknotes close up"
       }
     },
