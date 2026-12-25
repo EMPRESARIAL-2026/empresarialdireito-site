@@ -1,0 +1,66 @@
+{
+  "data": "2026-12-25",
+  "criado_em": "2026-12-25 06:46",
+  "posts": [
+    {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-24-liminar-suspende-alta-lucro-presumido-irpj-csll.md",
+      "manchete": "Juíza federal de SP suspende em liminar, para duas empresas, a alta das margens do <em>lucro presumido</em>",
+      "tema": "Tributário",
+      "fotos": [
+        "tax form pen",
+        "accounting ledger",
+        "office desk documents"
+      ],
+      "estilo": "A",
+      "legenda": "Lucro presumido é benefício fiscal? Para uma juíza federal de São Paulo, não.\n\nA 7.ª Vara Cível Federal de São Paulo deu liminar a duas empresas e suspendeu a cobrança da parcela de IRPJ e CSLL que resulta dos acréscimos de 10% e de 20% nos percentuais de presunção, trazidos pelas Leis Complementares n.º 224/2025 e n.º 239/2026 para a receita bruta anual acima de R$ 5 milhões. Para a juíza Julia Cavalcante Silva Barbosa, o lucro presumido é um método de apuração da base de cálculo, e não um benefício fiscal.\n\nNa prática: para as duas empresas que impetraram o mandado de segurança, a cobrança dessa parcela fica suspensa até nova deliberação do juízo.\n\nFonte: ConJur.",
+      "hashtags": [
+        "direitoempresarial",
+        "lucropresumido",
+        "tributario",
+        "irpj"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-24-stj-fonte-pagadora-irrf-remessa-exterior-flamengo.md",
+      "manchete": "Fonte pagadora pode contestar IR retido em remessa ao exterior, decide STJ; <em>Flamengo</em> perde no mérito",
+      "tema": "Tribunais",
+      "fotos": [
+        "euro banknotes close up",
+        "football stadium seats",
+        "currency exchange"
+      ],
+      "estilo": "A",
+      "legenda": "Quem paga uma remessa ao exterior pode discutir na Justiça o imposto retido?\n\nPor maioria, a 2.ª Turma do STJ entendeu que sim: prevaleceu o voto do ministro Marco Aurélio Bellizze, para quem a fonte pagadora brasileira, como responsável pela retenção, tem legitimidade para contestar o IRRF; a relatora, ministra Maria Thereza de Assis Moura, ficou vencida nesse ponto. No mérito, por unanimidade, o colegiado negou o pedido do Flamengo contra o IRRF de 15% sobre as remessas ao Olympique de Marselha pela recompra, em 2022, dos direitos do jogador Gerson, vendidos ao clube francês em 2021, por considerar as duas operações autônomas.\n\nNa prática: no AREsp n.º 2.979.334, o Flamengo perdeu a discussão sobre o imposto, mas a 2.ª Turma reconheceu que a fonte pagadora brasileira pode questionar a retenção do IRRF nessas remessas.\n\nFonte: ConJur.",
+      "hashtags": [
+        "direitoempresarial",
+        "stj",
+        "irrf",
+        "tributario"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-24-csn-acordo-venda-swt-megasa.md",
+      "manchete": "CSN fecha acordo para vender siderúrgica na Alemanha por <em>€ 550 milhões</em>",
+      "tema": "Mundo corporativo",
+      "fotos": [
+        "steel rebar bundle",
+        "steel coils factory",
+        "industrial steel structure"
+      ],
+      "estilo": "B",
+      "legenda": "Vender uma siderúrgica na Europa para ajustar a estrutura de capital?\n\nEm fato relevante divulgado na noite de 23 de dezembro, a CSN informou acordo para vender a alemã Stahlwerk Thüringen (SWT), produtora de aços longos, ao grupo espanhol Megasa por € 550 milhões de valor da empresa, sujeitos a ajustes; falta só uma aprovação regulatória para concluir o negócio. Segundo a companhia, a venda é mais um passo no seu programa de desinvestimentos e no ajuste da estrutura de capital. Com a B3 fechada na véspera de Natal, os ADRs da CSN chegaram a subir mais de 6% em Nova York.\n\nE você, acha que vender ativos é o melhor caminho para uma empresa ajustar a estrutura de capital? Conta aqui nos comentários.\n\nFonte: InfoMoney.",
+      "hashtags": [
+        "direitoempresarial",
+        "fusoeseaquisicoes",
+        "csn",
+        "mercadocorporativo"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
