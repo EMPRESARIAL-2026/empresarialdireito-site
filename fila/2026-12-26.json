@@ -1,0 +1,67 @@
+{
+  "data": "2026-12-26",
+  "criado_em": "2026-12-26 07:44",
+  "posts": [
+    {
+      "slot": 1,
+      "tipo": "resumo",
+      "periodo": "21/12 a 25/12",
+      "itens": [
+        {
+          "noticia": "src/noticias/2026-12-21-toffoli-homologa-adiamento-cbs-ibs-marco.md",
+          "tema": "Tributário",
+          "manchete": "Toffoli homologa acordo e adia <em>CBS e IBS</em> para 1º de março de 2027",
+          "resumo": "Até 28/2 seguem as regras atuais de PIS/Pasep, Cofins, IPI, IOF sobre seguros, ICMS e ISS. A decisão já vale em todo o país, mas ainda será submetida ao Plenário do STF.",
+          "fonte": "InfoMoney",
+          "foto_id": 2189800
+        },
+        {
+          "noticia": "src/noticias/2026-12-22-casas-bahia-protocola-plano-recuperacao-judicial.md",
+          "tema": "Recuperação judicial e falência",
+          "manchete": "Casas Bahia apresenta plano de recuperação que prevê troca de créditos por <em>ações</em>",
+          "resumo": "A varejista informou R$ 15,5 bilhões em dívidas sujeitas à recuperação. O plano depende da assembleia de credores, ainda sem data, e da homologação judicial.",
+          "fonte": "Exame",
+          "foto_id": 3341001
+        },
+        {
+          "noticia": "src/noticias/2026-12-23-stj-consolidacao-fiduciaria-stay-period-rj.md",
+          "tema": "Recuperação judicial e falência",
+          "manchete": "Credor fiduciário pode consolidar imóvel durante o <em>stay period</em>, decide STJ",
+          "resumo": "Por maioria, a 4ª Turma separou consolidação de retomada: o devedor segue com a posse e o uso do bem, e a reintegração fica vedada no período.",
+          "fonte": "ConJur",
+          "foto_id": 1839760
+        },
+        {
+          "noticia": "src/noticias/2026-12-22-recurso-especial-stj-custas-dois-por-cento.md",
+          "tema": "Processo",
+          "manchete": "Recurso especial no STJ passará a custar 2% da causa, até <em>R$ 107 mil</em>",
+          "resumo": "A partir de 1º de janeiro, o valor fixo de R$ 270,12 dá lugar a 2% do valor atualizado da causa, com mínimo de R$ 1.325,45. Gratuidade e isenções legais ficam mantidas.",
+          "fonte": "Migalhas",
+          "foto_id": 3324244
+        },
+        {
+          "noticia": "src/noticias/2026-12-21-bc-capital-a-vista-pagamento-consorcios-exchanges.md",
+          "tema": "Bancário e crédito",
+          "manchete": "BC vai exigir capital pago <em>à vista</em> de instituições de pagamento, consórcios e exchanges",
+          "resumo": "Resoluções do CMN e do BC de 21/12 preveem cancelar a autorização por descumprimento contumaz e relevante de requisitos como capital mínimo e sede física. Valem em 15/2/2027.",
+          "fonte": "InfoMoney",
+          "foto_id": 1726618
+        }
+      ],
+      "fotos": [
+        "rolled newspapers",
+        "archive paper files",
+        "vintage letters paper"
+      ],
+      "legenda": "Resumo da semana: as notícias que marcaram o Direito Empresarial de 21/12 a 25/12.\n\n1. Toffoli homologa acordo e adia CBS e IBS para 1º de março de 2027\n2. Casas Bahia apresenta plano de recuperação que prevê troca de créditos por ações\n3. Credor fiduciário pode consolidar imóvel durante o stay period, decide STJ\n4. Recurso especial no STJ passará a custar 2% da causa, até R$ 107 mil\n5. BC vai exigir capital pago à vista de instituições de pagamento, consórcios e exchanges\n\nQual delas mais impacta o seu trabalho? Conta aqui nos comentários.\n\nFontes: InfoMoney, Exame, ConJur, Migalhas.",
+      "hashtags": [
+        "direitoempresarial",
+        "resumodasemana",
+        "reformatributaria",
+        "recuperacaojudicial",
+        "stj"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
