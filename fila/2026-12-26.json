@@ -61,7 +61,14 @@
         "recuperacaojudicial",
         "stj"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 1614223,
+        "autor": "myrfa",
+        "pagina": "https://pixabay.com/photos/files-paper-office-paperwork-stack-1614223/",
+        "url": "https://pixabay.com/get/ga41587babfe73e4f6f0e8bebd73d546ced2d5c5545b3786a50cd077da8f7882209fa66d6bd40dc8fa9356fc1b95bb60c3cb7eb893b96ce8f02b50f935d64213d_1280.jpg",
+        "busca": "archive paper files"
+      }
     }
   ]
 }
