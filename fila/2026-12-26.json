@@ -61,7 +61,7 @@
         "recuperacaojudicial",
         "stj"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 1614223,
         "autor": "myrfa",
@@ -74,7 +74,11 @@
         "autor": "myrfa",
         "pagina": "https://pixabay.com/photos/files-paper-office-paperwork-stack-1614223/",
         "busca": "archive paper files"
-      }
+      },
+      "media_id": "18122813036277340",
+      "permalink": "https://www.instagram.com/p/DhacBKWlD9c/",
+      "publicado_em": "2026-12-26 10:16",
+      "container_id": "18120430241152376"
     }
   ]
 }
