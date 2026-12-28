@@ -1,0 +1,58 @@
+{
+  "data": "2026-12-28",
+  "slot": 1,
+  "assinatura": "[[\"bank vault door\",\"safe deposit boxes\",\"document archive shelves\"],\"DF sanciona lei de estatal temporária que vai liquidar obrigações do <em>BRB</em>\",\"Bancário e crédito\",null,null]",
+  "buscas": [
+    "bank vault door",
+    "safe deposit boxes",
+    "document archive shelves"
+  ],
+  "gerado_em": "2026-12-28 06:46",
+  "candidatas": [
+    {
+      "n": 1,
+      "id": 1144249,
+      "autor": "ahobbit",
+      "pagina": "https://pixabay.com/photos/vault-business-bank-vault-bank-1144249/",
+      "url": "https://pixabay.com/get/g0fa290836809b575f7365effcbfa40a486f82eba6404ab25973f081d9d553ae11d8afc0181f5b3016802fb297f6f2af2583eaa1c17c32b856326a052c99a83ef_1280.jpg",
+      "previa": "https://pixabay.com/get/gc6f3a35765b46d5417258d8c1e797195525dda58b6c9551d43b4eadff4c00afb8ecedecb90101ba6cac92b1ee87bade939ccfc055f04aed1a6570fdd540b6a55_640.jpg",
+      "busca": "bank vault door",
+      "tags": "vault, bank-vault, safe, security, secure, door, steel, metal, circular, lock, protected, banking, office, conference-room, meeting-room, interior, entrance, open, corporate, finance",
+      "curtidas": 37,
+      "downloads": 8493,
+      "largura": 5312,
+      "altura": 2988,
+      "escolha_editores": false
+    },
+    {
+      "n": 2,
+      "id": 7343924,
+      "autor": "Tumisu",
+      "pagina": "https://pixabay.com/photos/safe-treasure-gold-bullion-bank-7343924/",
+      "url": "https://pixabay.com/get/g27cc860ca5f9cafd2f699dd2009ec912c9a39781b506b921d5c664689bf4038532ddedc8f429ca1ab8d00b98768082b663db76aa5a879d62a75767f4b0adcd4d_1280.jpg",
+      "previa": "https://pixabay.com/get/ge47714cb0253e3cbe80d193fddc97cc803fed53fab69361e7ecc9de2ec2a4bfbfdaa5a5daabb023a8c08ff0d0a03ed6f63fdaf40dca2a9202a78eb2dbfe686dc_640.jpg",
+      "busca": "bank vault door",
+      "tags": "vault, safe, gold, gold-bar, bullion, bank, security, wealth, finance, treasure, storage, deposit, precious-metal, metal, vault-door, open, investment, fortune, secure, money",
+      "curtidas": 14,
+      "downloads": 1211,
+      "largura": 3000,
+      "altura": 2000,
+      "escolha_editores": false
+    },
+    {
+      "n": 3,
+      "id": 2069293,
+      "autor": "pablovandenbosch",
+      "pagina": "https://pixabay.com/photos/vault-copper-bank-2069293/",
+      "url": "https://pixabay.com/get/gebc3aa018977a8308dded545d8aaf74ebe358459aaa9a89b49330a35a30edfa00685f0e7369bd3851ec56221a57288052c0aeb3ed313d00445f02be452520ef6_1280.jpg",
+      "previa": "https://pixabay.com/get/g6b26a8bf6b170885e366396c44f67750f92f7fd38568f9cf29909e6bb0d1ad1018fb95faef121dc96b912705c1adf7fcc8edf268c4fecf47ac1627a298ae0090_640.jpg",
+      "busca": "bank vault door",
+      "tags": "vault, bank, door, safe, security, metal, steel, copper, brass, gear, lock, circular, industrial, strongroom, finance, protection, mechanism, secure, round, technology",
+      "curtidas": 10,
+      "downloads": 598,
+      "largura": 3024,
+      "altura": 4032,
+      "escolha_editores": false
+    }
+  ]
+}
