@@ -20,12 +20,18 @@
         "bancos",
         "depositosjudiciais"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 2069293,
         "autor": "pablovandenbosch",
         "pagina": "https://pixabay.com/photos/vault-copper-bank-2069293/",
         "url": "https://pixabay.com/get/gebc3aa018977a8308dded545d8aaf74ebe358459aaa9a89b49330a35a30edfa00685f0e7369bd3851ec56221a57288052c0aeb3ed313d00445f02be452520ef6_1280.jpg",
+        "busca": "bank vault door"
+      },
+      "foto": {
+        "id": 2069293,
+        "autor": "pablovandenbosch",
+        "pagina": "https://pixabay.com/photos/vault-copper-bank-2069293/",
         "busca": "bank vault door"
       }
     },
