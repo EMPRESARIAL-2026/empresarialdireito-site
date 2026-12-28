@@ -96,7 +96,7 @@
         "investimentos",
         "trabalhista"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 1236578,
         "autor": "MustangJoe",
@@ -109,7 +109,11 @@
         "autor": "MustangJoe",
         "pagina": "https://pixabay.com/photos/gears-cogs-machine-machinery-1236578/",
         "busca": "industrial machinery close up"
-      }
+      },
+      "media_id": "18215866603367314",
+      "permalink": "https://www.instagram.com/p/DhghQIWDYBa/",
+      "publicado_em": "2026-12-28 18:57",
+      "container_id": "18120623219152376"
     }
   ]
 }
