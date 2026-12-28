@@ -96,12 +96,18 @@
         "investimentos",
         "trabalhista"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 1236578,
         "autor": "MustangJoe",
         "pagina": "https://pixabay.com/photos/gears-cogs-machine-machinery-1236578/",
         "url": "https://pixabay.com/get/g28929017fe596a6477c53eb8fb57159e04fce75eb92b59c50a092b9b23a4fa3f4d9b1f68b2686ef926ed07bc72ed00e120b1ba89171728a2af581a71a8f18f22_1280.jpg",
+        "busca": "industrial machinery close up"
+      },
+      "foto": {
+        "id": 1236578,
+        "autor": "MustangJoe",
+        "pagina": "https://pixabay.com/photos/gears-cogs-machine-machinery-1236578/",
         "busca": "industrial machinery close up"
       }
     }
