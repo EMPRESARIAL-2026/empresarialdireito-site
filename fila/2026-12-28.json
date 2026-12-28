@@ -20,7 +20,14 @@
         "bancos",
         "depositosjudiciais"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 2069293,
+        "autor": "pablovandenbosch",
+        "pagina": "https://pixabay.com/photos/vault-copper-bank-2069293/",
+        "url": "https://pixabay.com/get/gebc3aa018977a8308dded545d8aaf74ebe358459aaa9a89b49330a35a30edfa00685f0e7369bd3851ec56221a57288052c0aeb3ed313d00445f02be452520ef6_1280.jpg",
+        "busca": "bank vault door"
+      }
     },
     {
       "slot": 2,
@@ -41,7 +48,14 @@
         "stj",
         "tributario"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 107997,
+        "autor": "Efraimstochter",
+        "pagina": "https://pixabay.com/photos/film-reel-16mm-movie-coil-old-107997/",
+        "url": "https://pixabay.com/get/g5fb7a15e7bc45a5e67c6850a3f1572892426229abb289e0a2ddfa3e0509d38764df6691c1c496ec8c66a77a7aa65dc9e92a9aabf137e91795299d9c23bd79193_1280.jpg",
+        "busca": "film reel close up"
+      }
     },
     {
       "slot": 3,
@@ -62,7 +76,14 @@
         "investimentos",
         "trabalhista"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 1236578,
+        "autor": "MustangJoe",
+        "pagina": "https://pixabay.com/photos/gears-cogs-machine-machinery-1236578/",
+        "url": "https://pixabay.com/get/g28929017fe596a6477c53eb8fb57159e04fce75eb92b59c50a092b9b23a4fa3f4d9b1f68b2686ef926ed07bc72ed00e120b1ba89171728a2af581a71a8f18f22_1280.jpg",
+        "busca": "industrial machinery close up"
+      }
     }
   ]
 }
