@@ -58,12 +58,18 @@
         "stj",
         "tributario"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 107997,
         "autor": "Efraimstochter",
         "pagina": "https://pixabay.com/photos/film-reel-16mm-movie-coil-old-107997/",
         "url": "https://pixabay.com/get/g5fb7a15e7bc45a5e67c6850a3f1572892426229abb289e0a2ddfa3e0509d38764df6691c1c496ec8c66a77a7aa65dc9e92a9aabf137e91795299d9c23bd79193_1280.jpg",
+        "busca": "film reel close up"
+      },
+      "foto": {
+        "id": 107997,
+        "autor": "Efraimstochter",
+        "pagina": "https://pixabay.com/photos/film-reel-16mm-movie-coil-old-107997/",
         "busca": "film reel close up"
       }
     },
