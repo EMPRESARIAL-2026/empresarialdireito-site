@@ -1,0 +1,68 @@
+{
+  "data": "2026-12-28",
+  "criado_em": "2026-12-28 06:45",
+  "posts": [
+    {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-25-df-sanciona-lei-estatal-obrigacoes-brb.md",
+      "manchete": "DF sanciona lei de estatal temporária que vai liquidar obrigações do <em>BRB</em>",
+      "tema": "Bancário e crédito",
+      "fotos": [
+        "bank vault door",
+        "safe deposit boxes",
+        "document archive shelves"
+      ],
+      "estilo": "A",
+      "legenda": "Quem vai cuidar dos depósitos judiciais e precatórios que hoje estão no BRB?\n\nA governadora do Distrito Federal, Celina Leão, sancionou em 24 de dezembro a lei que cria uma empresa não financeira, com patrimônio próprio, autonomia administrativa e financeira e atuação temporária, para administrar e liquidar obrigações ligadas a depósitos judiciais, administrativos e precatórios mantidos no banco.\n\nNa prática: sai do patrimônio do BRB um conjunto de obrigações estimado em R$ 24 bilhões, ligado principalmente a depósitos judiciais de tribunais e a passivos das operações com o Banco Master. Depois de quitar essas obrigações com o banco, a nova empresa será dissolvida e liquidada.\n\nFonte: Agência Brasil.",
+      "hashtags": [
+        "direitoempresarial",
+        "brb",
+        "bancos",
+        "depositosjudiciais"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-25-stj-simples-restituicao-iss-sem-prova-encargo.md",
+      "manchete": "Empresa do Simples não precisa provar que arcou com o ISS para pedir <em>restituição</em>, decide STJ",
+      "tema": "Tributário",
+      "fotos": [
+        "film reel close up",
+        "cinema camera",
+        "movie clapperboard"
+      ],
+      "estilo": "A",
+      "legenda": "Empresa do Simples Nacional precisa provar que não repassou o ISS ao cliente para pedir a devolução?\n\nPara a 2ª Turma do STJ, não. Por unanimidade, o colegiado negou recurso do Município de São Paulo e manteve a restituição do ISS pago por uma produtora audiovisual optante do Simples, cuja atividade não está na lista de serviços da LC n.º 116/2003 (REsp n.º 2.282.297). Para o relator, ministro Marco Aurélio Bellizze, no Simples o ISS é calculado sobre a receita bruta e recolhido no DAS com outros tributos, o que o aproxima de um tributo direto e afasta a exigência do art. 166 do CTN.\n\nNa prática: a Prefeitura de São Paulo terá de devolver o ISS à produtora sem exigir prova de que ela assumiu o encargo. Já no ISS cobrado nota a nota, fora do Simples, a restituição continua dependendo dessa prova.\n\nFonte: ConJur.",
+      "hashtags": [
+        "direitoempresarial",
+        "iss",
+        "simplesnacional",
+        "stj",
+        "tributario"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-26-dino-vota-investidor-recuperacao-divida-trabalhista.md",
+      "manchete": "Dino vota contra responsabilizar automaticamente investidor de empresa em <em>recuperação judicial</em>",
+      "tema": "Recuperação judicial e falência",
+      "fotos": [
+        "industrial machinery close up",
+        "factory interior",
+        "steel gears"
+      ],
+      "estilo": "B",
+      "legenda": "Quem investe numa empresa em recuperação deve responder pelas dívidas trabalhistas dela?\n\nNo STF, o ministro Flávio Dino, relator da ADC 100, proposta pela ABVCAP, votou pela validade do art. 50, § 3º, da Lei 11.101/2005, segundo o qual converter créditos em capital, aportar recursos ou trocar administradores não basta para gerar sucessão ou responsabilidade pelas dívidas da empresa. Pelo voto, fraude, confusão patrimonial e abuso da personalidade jurídica continuam permitindo a responsabilização; o julgamento está suspenso por pedido de vista do ministro Gilmar Mendes.\n\nE você, concorda que o investidor só responda nesses casos? Conta aqui nos comentários.\n\nFonte: ConJur.",
+      "hashtags": [
+        "direitoempresarial",
+        "recuperacaojudicial",
+        "stf",
+        "investimentos",
+        "trabalhista"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
