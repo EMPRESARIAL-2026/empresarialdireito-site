@@ -20,7 +20,7 @@
         "heineken",
         "fusoeseaquisicoes"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 1518504,
         "autor": "tiburi",
@@ -33,7 +33,11 @@
         "autor": "tiburi",
         "pagina": "https://pixabay.com/photos/factory-beer-production-brewery-1518504/",
         "busca": "brewery tanks"
-      }
+      },
+      "media_id": "18116005484619483",
+      "permalink": "https://www.instagram.com/p/Dhlfo0gD1GO/",
+      "publicado_em": "2026-12-30 17:19",
+      "container_id": "18120806927152376"
     },
     {
       "slot": 2,
