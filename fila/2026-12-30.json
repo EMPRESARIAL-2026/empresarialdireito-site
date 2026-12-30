@@ -1,34 +1,28 @@
 {
   "data": "2026-12-30",
-  "criado_em": "2026-12-30 17:10",
+  "criado_em": "2026-12-30 17:15",
   "posts": [
     {
-      "slot": 3,
-      "noticia": "src/noticias/2026-12-29-stj-hra-intervalo-suprimido-contribuicao-irrf.md",
-      "manchete": "STJ vai decidir se valor pago por intervalo suprimido sofre <em>contribuição e IR</em>",
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-30-stf-modula-icms-subsidio-energia-baixa-renda.md",
+      "manchete": "STF define a partir de quando o subsídio da conta de luz fica <em>livre de ICMS</em>",
       "tema": "Tribunais",
-      "fotos": [
-        "empty cafeteria tables",
-        "wall clock office",
-        "payroll documents calculator"
-      ],
+      "fotos": ["light bulb filament dark", "power lines dusk", "electricity pylon"],
+      "estilo": "A",
+      "legenda": "A partir de quando o ICMS deixa de incidir sobre o subsídio da conta de luz de baixa renda?\n\nO plenário do STF acolheu em parte embargos do Estado de São Paulo e fixou como marco a publicação da ata do julgamento de mérito (RE 990.115, Tema 1.113). A tese afasta o imposto sobre os valores que a União repassa às distribuidoras de energia para subsidiar a tarifa desses consumidores.\n\nNa prática: não haverá restituição de valores relativos a fatos geradores anteriores ao marco, e ficam ressalvados os processos judiciais e administrativos já pendentes sobre o tema. O pedido de São Paulo para que a União compensasse a perda de arrecadação dos estados foi rejeitado.\n\nFonte: Migalhas.",
+      "hashtags": ["direitoempresarial", "stf", "icms", "energia", "tributario"],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-30-heineken-conclui-compra-better-drinks.md",
+      "manchete": "Heineken conclui compra do controle da <em>Better Drinks</em>, dona de Praya e Baer Mate",
+      "tema": "Societário",
+      "fotos": ["beer glass bar", "brewery tanks", "beer tap"],
       "estilo": "B",
-      "legenda": "O valor pago quando o empregado não tira o intervalo para repouso ou alimentação é salário ou indenização?\n\nA Primeira Seção do STJ vai responder, para fins tributários. No Tema 1.486, decide se a parcela do art. 71, § 4º, da CLT, na redação da reforma trabalhista, entra na base da contribuição previdenciária patronal, do SAT/RAT e das contribuições a terceiros; no Tema 1.492, se sofre Imposto de Renda retido na fonte. O colegiado determinou a suspensão, em todo o país, dos processos sobre a questão.\n\nE você, acha que esse pagamento deve ser tratado como indenização? Conta aqui nos comentários.\n\nFonte: STJ.",
-      "hashtags": [
-        "direitoempresarial",
-        "stj",
-        "tributario",
-        "reformatrabalhista",
-        "folhadepagamento"
-      ],
-      "status": "pendente",
-      "foto_fixa": {
-        "id": 184761,
-        "autor": "wuzzy2301",
-        "pagina": "https://pixabay.com/photos/still-life-black-and-white-chairs-184761/",
-        "url": "https://pixabay.com/get/g57556f06d1879019fed036873dc6af57787ec621e9814418a4fcf622fb85b64aeff78edfdfb3757f732cc70abf0f250c29b0acc62036f95e5579650f1be22cc7_1280.jpg",
-        "busca": "empty cafeteria tables"
-      }
+      "legenda": "Começar como parceira e depois comprar o controle: é um bom caminho?\n\nFoi o da Heineken com a brasileira Better Drinks, dona das marcas Praya, Mamba Water e Baer Mate. A relação entre as duas começou em 2024, e a cervejaria informou ter concluído nesta semana a aquisição do controle. A operação é de cerca de R$ 400 milhões, segundo o InfoMoney, e executivos fundadores seguem como consultores de marketing e inovação.\n\nE você, já viu uma parceria entre empresas terminar em aquisição? Conta aqui nos comentários.\n\nFonte: InfoMoney.",
+      "hashtags": ["direitoempresarial", "societario", "heineken", "fusoeseaquisicoes"],
+      "status": "pendente"
     }
   ]
 }
