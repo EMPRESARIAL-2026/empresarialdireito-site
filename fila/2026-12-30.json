@@ -96,12 +96,18 @@
         "reformatrabalhista",
         "folhadepagamento"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 184761,
         "autor": "wuzzy2301",
         "pagina": "https://pixabay.com/photos/still-life-black-and-white-chairs-184761/",
         "url": "https://pixabay.com/get/g57556f06d1879019fed036873dc6af57787ec621e9814418a4fcf622fb85b64aeff78edfdfb3757f732cc70abf0f250c29b0acc62036f95e5579650f1be22cc7_1280.jpg",
+        "busca": "empty cafeteria tables"
+      },
+      "foto": {
+        "id": 184761,
+        "autor": "wuzzy2301",
+        "pagina": "https://pixabay.com/photos/still-life-black-and-white-chairs-184761/",
         "busca": "empty cafeteria tables"
       }
     }
