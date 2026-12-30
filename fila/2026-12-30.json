@@ -3,6 +3,33 @@
   "criado_em": "2026-12-30 17:15",
   "posts": [
     {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-30-heineken-conclui-compra-better-drinks.md",
+      "manchete": "Heineken conclui compra do controle da <em>Better Drinks</em>, dona de Praya e Baer Mate",
+      "tema": "Societário",
+      "fotos": [
+        "beer glass bar",
+        "brewery tanks",
+        "beer tap"
+      ],
+      "estilo": "B",
+      "legenda": "Começar como parceira e depois comprar o controle: é um bom caminho?\n\nFoi o da Heineken com a brasileira Better Drinks, dona das marcas Praya, Mamba Water e Baer Mate. A relação entre as duas começou em 2024, e a cervejaria informou ter concluído nesta semana a aquisição do controle. A operação é de cerca de R$ 400 milhões, segundo o InfoMoney, e executivos fundadores seguem como consultores de marketing e inovação.\n\nE você, já viu uma parceria entre empresas terminar em aquisição? Conta aqui nos comentários.\n\nFonte: InfoMoney.",
+      "hashtags": [
+        "direitoempresarial",
+        "societario",
+        "heineken",
+        "fusoeseaquisicoes"
+      ],
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 1518504,
+        "autor": "tiburi",
+        "pagina": "https://pixabay.com/photos/factory-beer-production-brewery-1518504/",
+        "url": "https://pixabay.com/get/g96c9281450ae597dd67d348aebdfb8af8fdba0397ec0d53d7fb9592ee9635c726b6dfea12e1f33e7257f568c46e92350f11aa8e7acb9a6eb565cfe04beece48c_1280.jpg",
+        "busca": "brewery tanks"
+      }
+    },
+    {
       "slot": 2,
       "noticia": "src/noticias/2026-12-30-stf-modula-icms-subsidio-energia-baixa-renda.md",
       "manchete": "STF define a partir de quando o subsídio da conta de luz fica <em>livre de ICMS</em>",
@@ -42,29 +69,30 @@
     },
     {
       "slot": 3,
-      "noticia": "src/noticias/2026-12-30-heineken-conclui-compra-better-drinks.md",
-      "manchete": "Heineken conclui compra do controle da <em>Better Drinks</em>, dona de Praya e Baer Mate",
-      "tema": "Societário",
+      "noticia": "src/noticias/2026-12-29-stj-hra-intervalo-suprimido-contribuicao-irrf.md",
+      "manchete": "STJ vai decidir se valor pago por intervalo suprimido sofre <em>contribuição e IR</em>",
+      "tema": "Tribunais",
       "fotos": [
-        "beer glass bar",
-        "brewery tanks",
-        "beer tap"
+        "empty cafeteria tables",
+        "wall clock office",
+        "payroll documents calculator"
       ],
       "estilo": "B",
-      "legenda": "Começar como parceira e depois comprar o controle: é um bom caminho?\n\nFoi o da Heineken com a brasileira Better Drinks, dona das marcas Praya, Mamba Water e Baer Mate. A relação entre as duas começou em 2024, e a cervejaria informou ter concluído nesta semana a aquisição do controle. A operação é de cerca de R$ 400 milhões, segundo o InfoMoney, e executivos fundadores seguem como consultores de marketing e inovação.\n\nE você, já viu uma parceria entre empresas terminar em aquisição? Conta aqui nos comentários.\n\nFonte: InfoMoney.",
+      "legenda": "O valor pago quando o empregado não tira o intervalo para repouso ou alimentação é salário ou indenização?\n\nA Primeira Seção do STJ vai responder, para fins tributários. No Tema 1.486, decide se a parcela do art. 71, § 4º, da CLT, na redação da reforma trabalhista, entra na base da contribuição previdenciária patronal, do SAT/RAT e das contribuições a terceiros; no Tema 1.492, se sofre Imposto de Renda retido na fonte. O colegiado determinou a suspensão, em todo o país, dos processos sobre a questão.\n\nE você, acha que esse pagamento deve ser tratado como indenização? Conta aqui nos comentários.\n\nFonte: STJ.",
       "hashtags": [
         "direitoempresarial",
-        "societario",
-        "heineken",
-        "fusoeseaquisicoes"
+        "stj",
+        "tributario",
+        "reformatrabalhista",
+        "folhadepagamento"
       ],
       "status": "pendente",
       "foto_fixa": {
-        "id": 1518504,
-        "autor": "tiburi",
-        "pagina": "https://pixabay.com/photos/factory-beer-production-brewery-1518504/",
-        "url": "https://pixabay.com/get/g96c9281450ae597dd67d348aebdfb8af8fdba0397ec0d53d7fb9592ee9635c726b6dfea12e1f33e7257f568c46e92350f11aa8e7acb9a6eb565cfe04beece48c_1280.jpg",
-        "busca": "brewery tanks"
+        "id": 184761,
+        "autor": "wuzzy2301",
+        "pagina": "https://pixabay.com/photos/still-life-black-and-white-chairs-184761/",
+        "url": "https://pixabay.com/get/g57556f06d1879019fed036873dc6af57787ec621e9814418a4fcf622fb85b64aeff78edfdfb3757f732cc70abf0f250c29b0acc62036f95e5579650f1be22cc7_1280.jpg",
+        "busca": "empty cafeteria tables"
       }
     }
   ]
