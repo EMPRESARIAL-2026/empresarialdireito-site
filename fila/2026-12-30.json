@@ -96,7 +96,7 @@
         "reformatrabalhista",
         "folhadepagamento"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 184761,
         "autor": "wuzzy2301",
@@ -109,7 +109,11 @@
         "autor": "wuzzy2301",
         "pagina": "https://pixabay.com/photos/still-life-black-and-white-chairs-184761/",
         "busca": "empty cafeteria tables"
-      }
+      },
+      "media_id": "18663679387049322",
+      "permalink": "https://www.instagram.com/p/DhlrFn-jE8Q/",
+      "publicado_em": "2026-12-30 18:59",
+      "container_id": "18120811661152376"
     }
   ]
 }
