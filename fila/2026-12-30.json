@@ -20,12 +20,18 @@
         "heineken",
         "fusoeseaquisicoes"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 1518504,
         "autor": "tiburi",
         "pagina": "https://pixabay.com/photos/factory-beer-production-brewery-1518504/",
         "url": "https://pixabay.com/get/g96c9281450ae597dd67d348aebdfb8af8fdba0397ec0d53d7fb9592ee9635c726b6dfea12e1f33e7257f568c46e92350f11aa8e7acb9a6eb565cfe04beece48c_1280.jpg",
+        "busca": "brewery tanks"
+      },
+      "foto": {
+        "id": 1518504,
+        "autor": "tiburi",
+        "pagina": "https://pixabay.com/photos/factory-beer-production-brewery-1518504/",
         "busca": "brewery tanks"
       }
     },
