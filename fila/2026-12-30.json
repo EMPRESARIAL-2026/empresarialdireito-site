@@ -7,22 +7,55 @@
       "noticia": "src/noticias/2026-12-30-stf-modula-icms-subsidio-energia-baixa-renda.md",
       "manchete": "STF define a partir de quando o subsídio da conta de luz fica <em>livre de ICMS</em>",
       "tema": "Tribunais",
-      "fotos": ["light bulb filament dark", "power lines dusk", "electricity pylon"],
+      "fotos": [
+        "light bulb filament dark",
+        "power lines dusk",
+        "electricity pylon"
+      ],
       "estilo": "A",
       "legenda": "A partir de quando o ICMS deixa de incidir sobre o subsídio da conta de luz de baixa renda?\n\nO plenário do STF acolheu em parte embargos do Estado de São Paulo e fixou como marco a publicação da ata do julgamento de mérito (RE 990.115, Tema 1.113). A tese afasta o imposto sobre os valores que a União repassa às distribuidoras de energia para subsidiar a tarifa desses consumidores.\n\nNa prática: não haverá restituição de valores relativos a fatos geradores anteriores ao marco, e ficam ressalvados os processos judiciais e administrativos já pendentes sobre o tema. O pedido de São Paulo para que a União compensasse a perda de arrecadação dos estados foi rejeitado.\n\nFonte: Migalhas.",
-      "hashtags": ["direitoempresarial", "stf", "icms", "energia", "tributario"],
-      "status": "pendente"
+      "hashtags": [
+        "direitoempresarial",
+        "stf",
+        "icms",
+        "energia",
+        "tributario"
+      ],
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 532720,
+        "autor": "Nikiko",
+        "pagina": "https://pixabay.com/photos/power-lines-fields-sunset-twilight-532720/",
+        "url": "https://pixabay.com/get/g394112dd24c86154e9c0c488427962f7d5eb52b716724eabe509d776de579012a2c49b5b4f8b76f71bfb67f7a4c92cc8ee68281303c95c140bef7f38707409c5_1280.jpg",
+        "busca": "power lines dusk"
+      }
     },
     {
       "slot": 3,
       "noticia": "src/noticias/2026-12-30-heineken-conclui-compra-better-drinks.md",
       "manchete": "Heineken conclui compra do controle da <em>Better Drinks</em>, dona de Praya e Baer Mate",
       "tema": "Societário",
-      "fotos": ["beer glass bar", "brewery tanks", "beer tap"],
+      "fotos": [
+        "beer glass bar",
+        "brewery tanks",
+        "beer tap"
+      ],
       "estilo": "B",
       "legenda": "Começar como parceira e depois comprar o controle: é um bom caminho?\n\nFoi o da Heineken com a brasileira Better Drinks, dona das marcas Praya, Mamba Water e Baer Mate. A relação entre as duas começou em 2024, e a cervejaria informou ter concluído nesta semana a aquisição do controle. A operação é de cerca de R$ 400 milhões, segundo o InfoMoney, e executivos fundadores seguem como consultores de marketing e inovação.\n\nE você, já viu uma parceria entre empresas terminar em aquisição? Conta aqui nos comentários.\n\nFonte: InfoMoney.",
-      "hashtags": ["direitoempresarial", "societario", "heineken", "fusoeseaquisicoes"],
-      "status": "pendente"
+      "hashtags": [
+        "direitoempresarial",
+        "societario",
+        "heineken",
+        "fusoeseaquisicoes"
+      ],
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 1518504,
+        "autor": "tiburi",
+        "pagina": "https://pixabay.com/photos/factory-beer-production-brewery-1518504/",
+        "url": "https://pixabay.com/get/g96c9281450ae597dd67d348aebdfb8af8fdba0397ec0d53d7fb9592ee9635c726b6dfea12e1f33e7257f568c46e92350f11aa8e7acb9a6eb565cfe04beece48c_1280.jpg",
+        "busca": "brewery tanks"
+      }
     }
   ]
 }
