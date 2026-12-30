@@ -21,12 +21,18 @@
         "energia",
         "tributario"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 532720,
         "autor": "Nikiko",
         "pagina": "https://pixabay.com/photos/power-lines-fields-sunset-twilight-532720/",
         "url": "https://pixabay.com/get/g394112dd24c86154e9c0c488427962f7d5eb52b716724eabe509d776de579012a2c49b5b4f8b76f71bfb67f7a4c92cc8ee68281303c95c140bef7f38707409c5_1280.jpg",
+        "busca": "power lines dusk"
+      },
+      "foto": {
+        "id": 532720,
+        "autor": "Nikiko",
+        "pagina": "https://pixabay.com/photos/power-lines-fields-sunset-twilight-532720/",
         "busca": "power lines dusk"
       }
     },
