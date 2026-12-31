@@ -21,7 +21,14 @@
         "audiovisual",
         "regulatorio"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 2559790,
+        "autor": "StockSnap",
+        "pagina": "https://pixabay.com/photos/room-office-modern-lectronic-2559790/",
+        "url": "https://pixabay.com/get/gd1c76d377aadeaee8fdf70339e36dc9b382dee78e06cff613c03a27d550e111e3861334640e5d9b60d8819c6b9e627450d0ca9fe9e20ead0317aa3efaf432670_1280.jpg",
+        "busca": "tv remote control television"
+      }
     },
     {
       "slot": 2,
@@ -42,7 +49,14 @@
         "irpj",
         "tributario"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 428338,
+        "autor": "jarmoluk",
+        "pagina": "https://pixabay.com/photos/document-agreement-documents-sign-428338/",
+        "url": "https://pixabay.com/get/gb3497d0d3943c2ff11afeb2792cedf16524f5b8c0e74b1dabe6f9b672b842e1450fc0126395adb2a0a2b7122d3348a788dac0dacf07e287581ca5aaa455d7e44_1280.jpg",
+        "busca": "contract signing pen desk"
+      }
     },
     {
       "slot": 3,
@@ -63,7 +77,14 @@
         "exportacao",
         "eudr"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 1474601,
+        "autor": "danramirez",
+        "pagina": "https://pixabay.com/photos/coffee-grains-mature-farming-plant-1474601/",
+        "url": "https://pixabay.com/get/gbd6fc1142e3b9334f7f88f59f0deb3a064b8b22804b42b2df16f9dfe0ae0e4ab41e96ea17377fb63633ca5cdb61dc95020e33c40f6129bf0f7eee221d81ae9ec_1280.jpg",
+        "busca": "coffee beans plantation"
+      }
     }
   ]
 }
