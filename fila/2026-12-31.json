@@ -21,7 +21,7 @@
         "audiovisual",
         "regulatorio"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 2559790,
         "autor": "StockSnap",
@@ -34,7 +34,11 @@
         "autor": "StockSnap",
         "pagina": "https://pixabay.com/photos/room-office-modern-lectronic-2559790/",
         "busca": "tv remote control television"
-      }
+      },
+      "media_id": "18133915585637508",
+      "permalink": "https://www.instagram.com/p/DhnILFyFxZ7/",
+      "publicado_em": "2026-12-31 08:32",
+      "container_id": "18120856508152376"
     },
     {
       "slot": 2,
