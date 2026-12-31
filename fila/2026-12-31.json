@@ -1,0 +1,69 @@
+{
+  "data": "2026-12-31",
+  "criado_em": "2026-12-31 06:45",
+  "posts": [
+    {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-30-lei-streaming-sancionada-cota-condecine.md",
+      "manchete": "Lula sanciona lei do streaming com cota de obras brasileiras e <em>Condecine</em> de até 3%",
+      "tema": "Regulatório",
+      "fotos": [
+        "tv remote control television",
+        "cinema empty seats",
+        "film camera vintage"
+      ],
+      "estilo": "A",
+      "legenda": "O que muda para plataformas como Netflix, YouTube e TikTok?\n\nFoi sancionada, com vetos, a Lei n.º 15.616/2026, que regula vídeo sob demanda, plataformas de compartilhamento de vídeo e TV pela internet que atendem usuários no Brasil, mesmo com sede no exterior. Os serviços de vídeo sob demanda terão cota de obras brasileiras no catálogo, que começa em 2% e sobe até 10%, e a lei cria uma Condecine sobre a receita bruta obtida no país, de até 3% para vídeo sob demanda e TV pela internet e de até 0,8% para plataformas de compartilhamento.\n\nNa prática: a lei entra em vigor um ano após a publicação; vídeo sob demanda e TV pela internet poderão abater até 60% da Condecine com o licenciamento de obras brasileiras independentes, e os vetos ainda serão analisados pelo Congresso.\n\nFonte: Agência Senado.",
+      "hashtags": [
+        "direitoempresarial",
+        "streaming",
+        "condecine",
+        "audiovisual",
+        "regulatorio"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-30-stj-venda-participacao-societaria-presuncao-32.md",
+      "manchete": "Venda de participação societária no lucro presumido tem presunção de <em>32%</em>, decide Turma do STJ",
+      "tema": "Tributário",
+      "fotos": [
+        "share certificate vintage",
+        "contract signing pen desk",
+        "corporate office building"
+      ],
+      "estilo": "A",
+      "legenda": "Venda de participação societária no lucro presumido é cessão de direitos?\n\nPara a 1.ª Turma do STJ, sim. O colegiado negou recurso de uma empresa de investimentos e participações e enquadrou a alienação de participações societárias como cessão de direitos de qualquer natureza (art. 15, § 1.º, III, \"c\", da Lei n.º 9.249/1995). A empresa defendia os percentuais gerais de 8% para o IRPJ e 12% para a CSLL, mas, para o relator, ministro Gurgel de Faria, a lei não diferencia cessão definitiva de provisória (REsp n.º 2.212.795).\n\nNa prática: no caso julgado, a receita com a venda das participações entra na base de cálculo do IRPJ e da CSLL pelo percentual de presunção de 32%, e não pelos de 8% e 12%.\n\nFonte: ConJur.",
+      "hashtags": [
+        "direitoempresarial",
+        "stj",
+        "lucropresumido",
+        "irpj",
+        "tributario"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-30-regras-antidesmatamento-ue-entram-em-vigor.md",
+      "manchete": "UE passa a exigir prova de <em>origem sem desmatamento</em> de soja, café e carne",
+      "tema": "Agronegócio",
+      "fotos": [
+        "coffee beans plantation",
+        "soybean field harvest",
+        "cattle pasture"
+      ],
+      "estilo": "B",
+      "legenda": "O que muda para quem exporta soja, café ou carne para a Europa?\n\nDesde 30 de dezembro, médias e grandes empresas que vendem à União Europeia carne bovina, soja, café, cacau, óleo de palma, madeira e borracha precisam comprovar que os produtos não vêm de áreas desmatadas a partir de 1.º de janeiro de 2021, mesmo que o desmatamento tenha sido legal; micro e pequenas têm até 30 de junho de 2027. A CNA contesta as exigências, e o governo aponta como resposta o programa Agro Brasil + Sustentável.\n\nE você, como avalia as novas exigências europeias para o agro? Conta aqui nos comentários.\n\nFonte: Agência Brasil.",
+      "hashtags": [
+        "direitoempresarial",
+        "agronegocio",
+        "uniaoeuropeia",
+        "exportacao",
+        "eudr"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
