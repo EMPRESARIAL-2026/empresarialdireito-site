@@ -59,12 +59,18 @@
         "irpj",
         "tributario"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 428338,
         "autor": "jarmoluk",
         "pagina": "https://pixabay.com/photos/document-agreement-documents-sign-428338/",
         "url": "https://pixabay.com/get/gb3497d0d3943c2ff11afeb2792cedf16524f5b8c0e74b1dabe6f9b672b842e1450fc0126395adb2a0a2b7122d3348a788dac0dacf07e287581ca5aaa455d7e44_1280.jpg",
+        "busca": "contract signing pen desk"
+      },
+      "foto": {
+        "id": 428338,
+        "autor": "jarmoluk",
+        "pagina": "https://pixabay.com/photos/document-agreement-documents-sign-428338/",
         "busca": "contract signing pen desk"
       }
     },
