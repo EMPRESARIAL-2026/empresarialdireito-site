@@ -21,12 +21,18 @@
         "audiovisual",
         "regulatorio"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 2559790,
         "autor": "StockSnap",
         "pagina": "https://pixabay.com/photos/room-office-modern-lectronic-2559790/",
         "url": "https://pixabay.com/get/gd1c76d377aadeaee8fdf70339e36dc9b382dee78e06cff613c03a27d550e111e3861334640e5d9b60d8819c6b9e627450d0ca9fe9e20ead0317aa3efaf432670_1280.jpg",
+        "busca": "tv remote control television"
+      },
+      "foto": {
+        "id": 2559790,
+        "autor": "StockSnap",
+        "pagina": "https://pixabay.com/photos/room-office-modern-lectronic-2559790/",
         "busca": "tv remote control television"
       }
     },
