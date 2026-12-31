@@ -97,7 +97,7 @@
         "exportacao",
         "eudr"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 1474601,
         "autor": "danramirez",
@@ -110,7 +110,11 @@
         "autor": "danramirez",
         "pagina": "https://pixabay.com/photos/coffee-grains-mature-farming-plant-1474601/",
         "busca": "coffee beans plantation"
-      }
+      },
+      "media_id": "18106898765451145",
+      "permalink": "https://www.instagram.com/p/DhoPeeeDSLx/",
+      "publicado_em": "2026-12-31 18:55",
+      "container_id": "18120918848152376"
     }
   ]
 }
