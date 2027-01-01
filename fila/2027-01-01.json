@@ -95,7 +95,7 @@
         "supremotribunalfederal",
         "decisoesmonocraticas"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "revisado_em": "2027-01-01 17:35",
       "substituiu": "src/noticias/2026-12-31-stj-pauta-2027-fracking-airbnb-precatorios.md",
       "foto_fixa": {
@@ -110,7 +110,11 @@
         "autor": "Joergelman",
         "pagina": "https://pixabay.com/photos/bookcase-chancellery-attorney-335849/",
         "busca": "law books library shelf"
-      }
+      },
+      "media_id": "17949790881092050",
+      "permalink": "https://www.instagram.com/p/Dhqz-zDGa_H/",
+      "publicado_em": "2027-01-01 18:53",
+      "container_id": "18121028972152376"
     }
   ]
 }
