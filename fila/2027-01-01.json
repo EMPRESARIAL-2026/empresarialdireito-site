@@ -58,7 +58,7 @@
         "cnj",
         "processocivil"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 4706713,
         "autor": "mari_di_ann",
@@ -71,7 +71,11 @@
         "autor": "mari_di_ann",
         "pagina": "https://pixabay.com/photos/architecture-old-historically-4706713/",
         "busca": "classical columns detail"
-      }
+      },
+      "media_id": "17898200823619886",
+      "permalink": "https://www.instagram.com/p/DhqL_exjgtm/",
+      "publicado_em": "2027-01-01 13:03",
+      "container_id": "18121007216152376"
     },
     {
       "slot": 3,
