@@ -21,12 +21,18 @@
         "tributario",
         "empreendedorismo"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 1083796,
         "autor": "dbreen",
         "pagina": "https://pixabay.com/photos/tools-awl-pliers-antique-equipment-1083796/",
         "url": "https://pixabay.com/get/g9cac7ee529dcae7cecd9a986b79ffa771b0f07b042cd57780fc1ee35bee3cf2130f6e4650a0b43848dead0a9c2a623eaad67b5435d64b8f6cb624a93f1770225_1280.jpg",
+        "busca": "artisan workshop tools"
+      },
+      "foto": {
+        "id": 1083796,
+        "autor": "dbreen",
+        "pagina": "https://pixabay.com/photos/tools-awl-pliers-antique-equipment-1083796/",
         "busca": "artisan workshop tools"
       }
     },
