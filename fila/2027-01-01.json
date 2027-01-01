@@ -1,0 +1,68 @@
+{
+  "data": "2027-01-01",
+  "criado_em": "2027-01-01 06:45",
+  "posts": [
+    {
+      "slot": 1,
+      "noticia": "src/noticias/2026-12-31-mei-remissao-dividas-automatica-janeiro.md",
+      "manchete": "Perdão automático de dívidas previdenciárias do MEI começa hoje; PGFN estima <em>4 milhões</em> de beneficiados",
+      "tema": "Tributário",
+      "fotos": [
+        "small shop storefront",
+        "artisan workshop tools",
+        "calculator invoices desk"
+      ],
+      "estilo": "A",
+      "legenda": "Sua dívida previdenciária de MEI pode ter sido zerada?\n\nA partir de hoje, 1º de janeiro, débitos previdenciários de microempreendedores individuais com a União vencidos até 13 de outubro de 2026 são extintos sem necessidade de pedido, com principal, multas, juros e encargos. A remissão vem da Lei Complementar 238/2026, e a PGFN estima cerca de 4 milhões de beneficiados.\n\nNa prática: quem discute o débito na Justiça precisa desistir da ação, e quem mantiver o MEI ativo tem de pagar em dia as guias DAS de janeiro a junho de 2027; o atraso pode levar ao cancelamento do perdão e à retomada da cobrança. Valores já pagos não são devolvidos. Como os sistemas podem levar alguns dias para atualizar, a orientação é consultar o Portal Regularize, da PGFN, a partir de 10 de janeiro.\n\nFonte: Agência Brasil.",
+      "hashtags": [
+        "direitoempresarial",
+        "mei",
+        "pgfn",
+        "tributario",
+        "empreendedorismo"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-31-fachin-cnj-suspende-precatorios-1-2-bi.md",
+      "manchete": "Fachin suspende <em>R$ 1,2 bilhão</em> em precatórios no primeiro incidente de conformidade do CNJ",
+      "tema": "Processo",
+      "fotos": [
+        "archive folders shelves",
+        "stacked paper documents office",
+        "classical columns detail"
+      ],
+      "estilo": "A",
+      "legenda": "O CNJ já pode travar o pagamento de precatórios suspeitos?\n\nO presidente do CNJ, ministro Edson Fachin, admitiu o primeiro incidente de conformidade de precatórios, instrumento criado pela Emenda Constitucional 143/2026. O pedido foi da AGU, em nome da União e da Funai, e envolve sete precatórios da Justiça Federal de Mato Grosso que somam R$ 1,2 bilhão; segundo a AGU, eles foram expedidos antes do trânsito em julgado da fase de execução.\n\nNa prática: os pagamentos ficam suspensos até o julgamento pela Câmara de Conformidade de Precatórios do CNJ. O TRF-1 tem cinco dias úteis para prestar informações, e credores e advogados entram no caso como terceiros interessados.\n\nFonte: ConJur.",
+      "hashtags": [
+        "direitoempresarial",
+        "precatorios",
+        "cnj",
+        "processocivil"
+      ],
+      "status": "pendente"
+    },
+    {
+      "slot": 3,
+      "noticia": "src/noticias/2026-12-31-stj-pauta-2027-fracking-airbnb-precatorios.md",
+      "manchete": "<em>Airbnb</em> em condomínio está entre os casos que o STJ pode julgar em 2027",
+      "tema": "Tribunais",
+      "fotos": [
+        "apartment building balconies",
+        "apartment door keys",
+        "residential building facade"
+      ],
+      "estilo": "B",
+      "legenda": "Condomínio residencial pode proibir aluguel de curta temporada, no modelo Airbnb?\n\nA pergunta está entre os casos que o STJ pode julgar em 2027, segundo levantamento do ConJur: a 2ª Seção vai fixar tese vinculante sobre o tema em recursos relatados pelo ministro Raul Araújo. A lista inclui ainda o fracking em fontes não convencionais, na 1ª Seção, e a validade da citação por aplicativo de mensagens, na Corte Especial. O STJ encerra o recesso em 1º de fevereiro.\n\nE você, acha que o condomínio deve poder vetar esse tipo de locação? Conta aqui nos comentários.\n\nFonte: ConJur.",
+      "hashtags": [
+        "direitoempresarial",
+        "stj",
+        "condominio",
+        "locacao",
+        "airbnb"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
