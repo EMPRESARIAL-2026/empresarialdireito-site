@@ -79,31 +79,25 @@
     },
     {
       "slot": 3,
-      "noticia": "src/noticias/2026-12-31-stj-pauta-2027-fracking-airbnb-precatorios.md",
-      "manchete": "<em>Airbnb</em> em condomínio está entre os casos que o STJ pode julgar em 2027",
+      "noticia": "src/noticias/2027-01-01-fux-proposta-extinguir-turmas-stf-regimento.md",
+      "manchete": "Fux propõe acabar com as <em>turmas do STF</em> e limitar liminares individuais",
       "tema": "Tribunais",
       "fotos": [
-        "apartment building balconies",
-        "apartment door keys",
-        "residential building facade"
+        "law books library shelf",
+        "empty conference room chairs",
+        "old documents archive"
       ],
       "estilo": "B",
-      "legenda": "Condomínio residencial pode proibir aluguel de curta temporada, no modelo Airbnb?\n\nA pergunta está entre os casos que o STJ pode julgar em 2027, segundo levantamento do ConJur: a 2ª Seção vai fixar tese vinculante sobre o tema em recursos relatados pelo ministro Raul Araújo. A lista inclui ainda o fracking em fontes não convencionais, na 1ª Seção, e a validade da citação por aplicativo de mensagens, na Corte Especial. O STJ encerra o recesso em 1º de fevereiro.\n\nE você, acha que o condomínio deve poder vetar esse tipo de locação? Conta aqui nos comentários.\n\nFonte: ConJur.",
+      "legenda": "O STF deveria julgar só em plenário?\n\nO ministro Luiz Fux, presidente da Comissão de Regimento, apresentou proposta de emenda ao Regimento Interno do STF que parte de iniciativa do presidente Edson Fachin e amplia as mudanças: extingue a 1ª e a 2ª Turmas e deixa o plenário como único órgão colegiado, com maioria absoluta como regra nas deliberações. Pelo texto, liminares passariam, em regra, pelo colegiado antes de concedidas; decisões individuais de urgência iriam a referendo, com julgamento iniciado em até cinco dias, e a concessão de medidas de urgência pelo plenário exigiria oito votos. A proposta ainda será instruída na comissão e depois votada pelo plenário em sessão administrativa.\n\nE você, acha que acabar com as turmas e limitar as liminares individuais fortalece o Supremo? Conta aqui nos comentários.\n\nFonte: Migalhas.",
       "hashtags": [
         "direitoempresarial",
-        "stj",
-        "condominio",
-        "locacao",
-        "airbnb"
+        "stf",
+        "supremotribunalfederal",
+        "decisoesmonocraticas"
       ],
       "status": "pendente",
-      "foto_fixa": {
-        "id": 2914860,
-        "autor": "Blackout_Photography",
-        "pagina": "https://pixabay.com/photos/keychain-key-metal-glittering-2914860/",
-        "url": "https://pixabay.com/get/gb917ecec7a5b731251333ad06ff451a58c4c5865dc1b2e1caeaffe1b087f3b75cf0510f3abbd804e01f62a5a8a51fdb659765fe39d7d70487396464a313c29ef_1280.jpg",
-        "busca": "apartment door keys"
-      }
+      "revisado_em": "2027-01-01 17:37",
+      "substituiu": "src/noticias/2026-12-31-stj-pauta-2027-fracking-airbnb-precatorios.md"
     }
   ]
 }
