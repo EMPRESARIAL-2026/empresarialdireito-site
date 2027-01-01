@@ -96,8 +96,15 @@
         "decisoesmonocraticas"
       ],
       "status": "pendente",
-      "revisado_em": "2027-01-01 17:37",
-      "substituiu": "src/noticias/2026-12-31-stj-pauta-2027-fracking-airbnb-precatorios.md"
+      "revisado_em": "2027-01-01 17:35",
+      "substituiu": "src/noticias/2026-12-31-stj-pauta-2027-fracking-airbnb-precatorios.md",
+      "foto_fixa": {
+        "id": 335849,
+        "autor": "Joergelman",
+        "pagina": "https://pixabay.com/photos/bookcase-chancellery-attorney-335849/",
+        "url": "https://pixabay.com/get/g2c480bc5184ca9e379c170359783b17e7fe6fae1d6b031511634cfe101caec537cb445526b268d064397d4ccfc744f35fa491fc444e79b82f29cf7fe5b27b673_1280.jpg",
+        "busca": "law books library shelf"
+      }
     }
   ]
 }
