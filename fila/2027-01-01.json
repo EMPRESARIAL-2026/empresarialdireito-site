@@ -21,7 +21,14 @@
         "tributario",
         "empreendedorismo"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 1083796,
+        "autor": "dbreen",
+        "pagina": "https://pixabay.com/photos/tools-awl-pliers-antique-equipment-1083796/",
+        "url": "https://pixabay.com/get/g9cac7ee529dcae7cecd9a986b79ffa771b0f07b042cd57780fc1ee35bee3cf2130f6e4650a0b43848dead0a9c2a623eaad67b5435d64b8f6cb624a93f1770225_1280.jpg",
+        "busca": "artisan workshop tools"
+      }
     },
     {
       "slot": 2,
@@ -41,7 +48,14 @@
         "cnj",
         "processocivil"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 4706713,
+        "autor": "mari_di_ann",
+        "pagina": "https://pixabay.com/photos/architecture-old-historically-4706713/",
+        "url": "https://pixabay.com/get/gadff9e0ae80e5b1a586d2de1703e1d0929dc2a4f1665c4caa5bed462f41212317a94ff7c03f2d179b6b885706fe7296a4fb0691525b38a281e752e2aa0d6f34c_1280.jpg",
+        "busca": "classical columns detail"
+      }
     },
     {
       "slot": 3,
@@ -62,7 +76,14 @@
         "locacao",
         "airbnb"
       ],
-      "status": "pendente"
+      "status": "pendente",
+      "foto_fixa": {
+        "id": 2914860,
+        "autor": "Blackout_Photography",
+        "pagina": "https://pixabay.com/photos/keychain-key-metal-glittering-2914860/",
+        "url": "https://pixabay.com/get/gb917ecec7a5b731251333ad06ff451a58c4c5865dc1b2e1caeaffe1b087f3b75cf0510f3abbd804e01f62a5a8a51fdb659765fe39d7d70487396464a313c29ef_1280.jpg",
+        "busca": "apartment door keys"
+      }
     }
   ]
 }
