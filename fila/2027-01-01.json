@@ -58,12 +58,18 @@
         "cnj",
         "processocivil"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 4706713,
         "autor": "mari_di_ann",
         "pagina": "https://pixabay.com/photos/architecture-old-historically-4706713/",
         "url": "https://pixabay.com/get/gadff9e0ae80e5b1a586d2de1703e1d0929dc2a4f1665c4caa5bed462f41212317a94ff7c03f2d179b6b885706fe7296a4fb0691525b38a281e752e2aa0d6f34c_1280.jpg",
+        "busca": "classical columns detail"
+      },
+      "foto": {
+        "id": 4706713,
+        "autor": "mari_di_ann",
+        "pagina": "https://pixabay.com/photos/architecture-old-historically-4706713/",
         "busca": "classical columns detail"
       }
     },
