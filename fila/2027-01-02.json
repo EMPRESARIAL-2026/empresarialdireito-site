@@ -1,0 +1,67 @@
+{
+  "data": "2027-01-02",
+  "criado_em": "2027-01-02 07:47",
+  "posts": [
+    {
+      "slot": 1,
+      "tipo": "resumo",
+      "periodo": "28/12 a 01/01",
+      "itens": [
+        {
+          "noticia": "src/noticias/2026-12-30-gpa-acordo-pgfn-divida-tributaria-10-bi.md",
+          "tema": "Tributário",
+          "manchete": "GPA reduz em 76% dívida de <em>R$ 10,2 bilhões</em> com o Fisco",
+          "resumo": "Transação com PGFN e Receita tem o Assaí como garantidor; em troca, o GPA lhe deu garantias, como a alienação fiduciária da marca Pão de Açúcar, com prioridade do Fisco.",
+          "fonte": "Brazil Journal",
+          "foto_id": 2789216
+        },
+        {
+          "noticia": "src/noticias/2026-12-30-lei-streaming-sancionada-cota-condecine.md",
+          "tema": "Regulatório",
+          "manchete": "Lei do streaming é sancionada com cota nacional e <em>Condecine</em> para plataformas",
+          "resumo": "A Lei n.º 15.616/2026 teve vetos, que o Congresso ainda vai analisar, e entra em vigor um ano após a publicação.",
+          "fonte": "Agência Senado",
+          "foto_id": 2559790
+        },
+        {
+          "noticia": "src/noticias/2026-12-31-mei-remissao-dividas-automatica-janeiro.md",
+          "tema": "Tributário",
+          "manchete": "Dívidas previdenciárias de MEIs passam a ser <em>perdoadas</em> automaticamente",
+          "resumo": "Vale para débitos vencidos até 13/10/2026, sem pedido; a PGFN estima 4 milhões de beneficiados. Quem tem ação na Justiça precisa desistir.",
+          "fonte": "Agência Brasil",
+          "foto_id": 1083796
+        },
+        {
+          "noticia": "src/noticias/2026-12-30-stf-modula-icms-subsidio-energia-baixa-renda.md",
+          "tema": "Tribunais",
+          "manchete": "STF limita no tempo decisão que tirou o <em>ICMS</em> do subsídio da conta de luz",
+          "resumo": "A tese do Tema 1.113 vale desde a publicação da ata do julgamento de mérito, sem restituição de fatos anteriores, ressalvados os processos já em curso.",
+          "fonte": "Migalhas",
+          "foto_id": 532720
+        },
+        {
+          "noticia": "src/noticias/2026-12-30-heineken-conclui-compra-better-drinks.md",
+          "tema": "Societário",
+          "manchete": "Heineken conclui compra do controle da <em>Better Drinks</em>, dona de Praya e Baer Mate",
+          "resumo": "A operação é de cerca de R$ 400 milhões, segundo a companhia. As duas empresas eram parceiras desde 2024.",
+          "fonte": "InfoMoney",
+          "foto_id": 1518504
+        }
+      ],
+      "fotos": [
+        "newspaper pages detail",
+        "paper documents stack desk",
+        "notebook fountain pen"
+      ],
+      "legenda": "Resumo da semana: as notícias que marcaram o Direito Empresarial de 28/12 a 01/01.\n\n1. GPA reduz em 76% dívida de R$ 10,2 bilhões com o Fisco\n2. Lei do streaming é sancionada com cota nacional e Condecine para plataformas\n3. Dívidas previdenciárias de MEIs passam a ser perdoadas automaticamente\n4. STF limita no tempo decisão que tirou o ICMS do subsídio da conta de luz\n5. Heineken conclui compra do controle da Better Drinks, dona de Praya e Baer Mate\n\nQual delas mais impacta o seu trabalho? Conta aqui nos comentários.\n\nFontes: Brazil Journal, Agência Senado, Agência Brasil, Migalhas, InfoMoney.",
+      "hashtags": [
+        "direitoempresarial",
+        "resumodasemana",
+        "tributario",
+        "stf",
+        "mei"
+      ],
+      "status": "pendente"
+    }
+  ]
+}
