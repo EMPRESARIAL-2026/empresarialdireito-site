@@ -99,12 +99,18 @@
         "marcas",
         "tributario"
       ],
-      "status": "pendente",
+      "status": "gerado",
       "foto_fixa": {
         "id": 2789216,
         "autor": "maxmann",
         "pagina": "https://pixabay.com/photos/shopping-to-buy-shopping-mall-2789216/",
         "url": "https://pixabay.com/get/g0b60d011f86f6943637b672397863968d3bd3a02310ca64f4c9aa7625edbd6658ac4d47b2ba4861b8c9f96a72b5500b04e5ebcbd10711d418b4e9684f88a1983_1280.jpg",
+        "busca": "shopping cart supermarket"
+      },
+      "foto": {
+        "id": 2789216,
+        "autor": "maxmann",
+        "pagina": "https://pixabay.com/photos/shopping-to-buy-shopping-mall-2789216/",
         "busca": "shopping cart supermarket"
       }
     }
