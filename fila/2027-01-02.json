@@ -99,7 +99,7 @@
         "marcas",
         "tributario"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 2789216,
         "autor": "maxmann",
@@ -112,7 +112,11 @@
         "autor": "maxmann",
         "pagina": "https://pixabay.com/photos/shopping-to-buy-shopping-mall-2789216/",
         "busca": "shopping cart supermarket"
-      }
+      },
+      "media_id": "17977014018226940",
+      "permalink": "https://www.instagram.com/p/DhstP1fjQfK/",
+      "publicado_em": "2027-01-02 12:32",
+      "container_id": "18121087736152376"
     }
   ]
 }
