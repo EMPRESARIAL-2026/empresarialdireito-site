@@ -1,0 +1,17 @@
+{
+  "data": "2099-01-02",
+  "criado_em": "2027-01-02 03:45",
+  "posts": [
+    {
+      "slot": 2,
+      "noticia": "src/noticias/2026-12-30-gpa-acordo-pgfn-divida-tributaria-10-bi.md",
+      "manchete": "GPA corta em 76% dívida com o Fisco e dá a marca <em>Pão de Açúcar</em> em garantia",
+      "tema": "Tributário",
+      "fotos": ["supermarket aisle", "grocery store shelves", "shopping cart supermarket"],
+      "estilo": "A",
+      "legenda": "Uma marca pode garantir uma dívida bilionária com o Fisco?\n\nNo acordo do GPA, sim. Em transação firmada com a PGFN e a Receita Federal e anunciada em 30 de dezembro, o dono do Pão de Açúcar reduziu de R$ 10,2 bilhões para R$ 2,47 bilhões uma dívida tributária. A marca entrou em alienação fiduciária, com prioridade do Fisco, e o Assaí ficou como garantidor de R$ 2,42 bilhões.\n\nNa prática: o saldo será pago em 85 parcelas mensais, e a parte previdenciária em 58, corrigidas pela Selic. Se uma parcela deixar de ser paga, o acordo perde efeito e a dívida volta ao valor original.\n\nFonte: Brazil Journal.",
+      "hashtags": ["direitoempresarial", "gpa", "transacaotributaria", "marcas", "tributario"],
+      "status": "pendente"
+    }
+  ]
+}
