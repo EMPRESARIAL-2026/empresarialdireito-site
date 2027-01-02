@@ -61,7 +61,7 @@
         "stf",
         "mei"
       ],
-      "status": "gerado",
+      "status": "publicado",
       "foto_fixa": {
         "id": 1458998,
         "autor": "JPetrat",
@@ -74,7 +74,11 @@
         "autor": "JPetrat",
         "pagina": "https://pixabay.com/photos/newspaper-newspaper-blur-1458998/",
         "busca": "newspaper pages detail"
-      }
+      },
+      "media_id": "18666319366048906",
+      "permalink": "https://www.instagram.com/p/DhsdqNFJaRY/",
+      "publicado_em": "2027-01-02 10:16",
+      "container_id": "18121077473152376"
     }
   ]
 }
